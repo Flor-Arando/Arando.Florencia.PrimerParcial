@@ -7,14 +7,27 @@
   "targets": {
     ".NETCoreApp,Version=v6.0": {
       "FrmElectroCRUD/1.0.0": {
+        "dependencies": {
+          "ClassLibraryElectro": "1.0.0"
+        },
         "runtime": {
           "FrmElectroCRUD.dll": {}
+        }
+      },
+      "ClassLibraryElectro/1.0.0": {
+        "runtime": {
+          "ClassLibraryElectro.dll": {}
         }
       }
     }
   },
   "libraries": {
     "FrmElectroCRUD/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "ClassLibraryElectro/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

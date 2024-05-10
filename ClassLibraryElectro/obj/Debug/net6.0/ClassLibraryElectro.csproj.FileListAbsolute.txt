@@ -1,0 +1,12 @@
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\bin\Debug\net6.0\ClassLibraryElectro.deps.json
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\bin\Debug\net6.0\ClassLibraryElectro.dll
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\bin\Debug\net6.0\ClassLibraryElectro.pdb
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.AssemblyInfoInputs.cache
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.AssemblyInfo.cs
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.csproj.CoreCompileInputs.cache
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.sourcelink.json
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.dll
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\refint\ClassLibraryElectro.dll
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ClassLibraryElectro.pdb
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ref\ClassLibraryElectro.dll

@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ClassLibraryElectro")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+01d3311378356a5e9cb90f312b45aee154b3a2ef")]
 [assembly: System.Reflection.AssemblyProductAttribute("ClassLibraryElectro")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ClassLibraryElectro")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
