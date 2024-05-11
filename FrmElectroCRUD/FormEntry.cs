@@ -59,8 +59,11 @@ namespace FrmElectroCRUD
                     Debug.WriteLine($"{item.clave} es igual a {this.claveIngresada}");
                     Debug.WriteLine($"{item.correo} es igual a {this.correoIngresado}");
                     MessageBox.Show("Bienvenido");
-                    
-                    
+                    FormMenu formMenu = new FormMenu();
+                    formMenu.StartPosition = FormStartPosition.CenterScreen;
+                    formMenu.ShowDialog();
+
+
                 }               
             }
         }

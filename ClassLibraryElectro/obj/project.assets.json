@@ -13,9 +13,9 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj",
-      "projectName": "ClassLibraryElectro",
-      "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj",
+      "projectUniqueName": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj",
+      "projectName": "Entidades",
+      "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj",
       "packagesPath": "C:\\Users\\FlorGamer\\.nuget\\packages\\",
       "outputPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\obj\\",
       "projectStyle": "PackageReference",

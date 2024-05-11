@@ -3,11 +3,11 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.9.34728.123
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ClassLibraryElectro", "ClassLibraryElectro\ClassLibraryElectro.csproj", "{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Entidades", "ClassLibraryElectro\Entidades.csproj", "{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}"
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FrmElectroCRUD", "FrmElectroCRUD\FrmElectroCRUD.csproj", "{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ConsoleAppTest", "ConsoleAppTest\ConsoleAppTest.csproj", "{C883E06A-61D5-4B06-83E7-35C069F626E3}"
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ConsoleAppTest", "ConsoleAppTest\ConsoleAppTest.csproj", "{C883E06A-61D5-4B06-83E7-35C069F626E3}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

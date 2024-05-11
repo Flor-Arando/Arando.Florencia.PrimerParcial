@@ -4,12 +4,12 @@
     "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmElectroCRUD.csproj": {}
   },
   "projects": {
-    "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj": {
+    "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj",
-        "projectName": "ClassLibraryElectro",
-        "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj",
+        "projectUniqueName": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj",
+        "projectName": "Entidades",
+        "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj",
         "packagesPath": "C:\\Users\\FlorGamer\\.nuget\\packages\\",
         "outputPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\obj\\",
         "projectStyle": "PackageReference",
@@ -88,8 +88,8 @@
           "net6.0-windows7.0": {
             "targetAlias": "net6.0-windows",
             "projectReferences": {
-              "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj": {
-                "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\ClassLibraryElectro.csproj"
+              "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj": {
+                "projectPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Entidades.csproj"
               }
             }
           }

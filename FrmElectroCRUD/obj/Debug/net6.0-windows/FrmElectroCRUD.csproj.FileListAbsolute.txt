@@ -16,7 +16,7 @@ C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.sourcelink.json
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FormEntry.resources
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FormMenu.resources
-C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\bin\Debug\net6.0-windows\ClassLibraryElectro.dll
-C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\bin\Debug\net6.0-windows\ClassLibraryElectro.pdb
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.csproj.AssemblyReference.cache
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElect.2BCB514E.Up2Date
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\bin\Debug\net6.0-windows\Entidades.dll
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\bin\Debug\net6.0-windows\Entidades.pdb
