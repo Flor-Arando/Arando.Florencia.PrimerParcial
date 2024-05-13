@@ -61,6 +61,7 @@
             textBoxPass.Name = "textBoxPass";
             textBoxPass.Size = new Size(239, 23);
             textBoxPass.TabIndex = 3;
+            textBoxPass.Text = "12345678";
             textBoxPass.TextChanged += textBoxPass_TextChanged;
             // 
             // labelPassword
@@ -79,6 +80,7 @@
             txtBoxCorreo.Name = "txtBoxCorreo";
             txtBoxCorreo.Size = new Size(239, 23);
             txtBoxCorreo.TabIndex = 5;
+            txtBoxCorreo.Text = "admin@admin.com";
             txtBoxCorreo.TextChanged += txtBoxCorreo_TextChanged;
             // 
             // FormEntry

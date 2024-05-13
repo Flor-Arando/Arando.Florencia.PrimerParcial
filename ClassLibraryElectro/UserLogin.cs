@@ -30,20 +30,19 @@ namespace ClassLibraryElectro
         {
             return $"{this.apellido} - {this.nombre} - {this.legajo} - {this.correo}- {this.clave} - {this.perfil}";
         }
-        
-     
-        public static bool operator ==(UserLogin person1, string value)
-        {
 
-            // Compara
-            return person1.correo == value;
-        }
-      
-        public static bool operator !=(UserLogin person1, string value)
+        // Sobrecargas que se validan por correo y clave del usuario ingresado
+        public static bool operator ==(UserLogin usuarioA, UserLogin usuarioB)
         {
-            return !(person1 == value);
+            return (usuarioA.correo == usuarioB.correo) && (usuarioA.clave == usuarioB.clave);
         }
-      
+
+        public static bool operator !=(UserLogin usuarioA, UserLogin usuarioB)
+        {
+            return (usuarioA.correo != usuarioB.correo) || (usuarioA.clave != usuarioB.clave);
+        }
+
+
     }
-    
+
 }

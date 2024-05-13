@@ -14,11 +14,12 @@ namespace FrmElectroCRUD
         {
             InitializeComponent();
         }
-        public FormEntry(UserLogin userLogin): this()
-        {                
+        public FormEntry(UserLogin userLogin) : this()
+        {
             user = userLogin;
             this.txtBoxCorreo.Text = user.correo;
             this.textBoxPass.Text = user.clave;
+
 
             this.StartPosition = FormStartPosition.CenterScreen;
             //this.btnLogin.Click -= new EventHandler(this.btnLogin_Click);
@@ -36,40 +37,52 @@ namespace FrmElectroCRUD
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
+            this.claveIngresada = this.textBoxPass.Text;
+            this.correoIngresado = this.txtBoxCorreo.Text;
             this.DialogResult = DialogResult.OK;
-            AcessoAlUsuario();
-            
+            AcessoAlUsuario();           
         }
         private void txtBoxCorreo_TextChanged(object sender, EventArgs e)
         {
-            this.correoIngresado = this.txtBoxCorreo.Text;
+            
+            
+
+        }
+        private void textBoxPass_TextChanged(object sender, EventArgs e)
+        {
+            //TODO: 
         }
 
         private void AcessoAlUsuario()
         {
-            
             FileManager fileManager = new FileManager();
 
             List<UserLogin> listUser = fileManager.DeserializarJSON();
+            UserLogin usuarioIngresado = new UserLogin();
+            usuarioIngresado.correo = this.correoIngresado;
+            usuarioIngresado.clave = this.claveIngresada;
 
             foreach (UserLogin item in listUser)
             {
-                if ((item.clave == this.claveIngresada) && (item.correo == this.correoIngresado))
-                {
-                    Debug.WriteLine($"{item.clave} es igual a {this.claveIngresada}");
-                    Debug.WriteLine($"{item.correo} es igual a {this.correoIngresado}");
+                //if ((item.clave == this.claveIngresada) && (item.correo == this.correoIngresado)
+                if (item == usuarioIngresado)
+                {                   
                     MessageBox.Show("Bienvenido");
                     FormMenu formMenu = new FormMenu();
                     formMenu.StartPosition = FormStartPosition.CenterScreen;
-                    formMenu.ShowDialog();
-
-
-                }               
+                    formMenu.ShowDialog();                   
+                }
+                else if (this.correoIngresado == string.Empty || this.claveIngresada == string.Empty)
+                {
+                    MessageBox.Show("Ingrese los datos nuevamente.");
+                    break;
+                }
+                
             }
         }
-        private void textBoxPass_TextChanged(object sender, EventArgs e)
-        {
-            this.claveIngresada = this.textBoxPass.Text;
-        }
+        
+
+    
+        
     }
 }
