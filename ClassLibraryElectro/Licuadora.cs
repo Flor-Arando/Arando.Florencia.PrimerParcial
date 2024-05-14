@@ -7,15 +7,17 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public class Licuadora : Electrodomestico
+    public sealed class Licuadora : Electrodomestico
     {
         public bool tienePulsador;
+        public int nivel;
 
         public Licuadora() { }
 
-        public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad, nivel)
+        public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
         {
            this.tienePulsador = tienePulsador;
+           this.nivel = nivel;
         }
 
         public string MostrarLicuadora()
@@ -24,7 +26,8 @@ namespace Entidades
 
             sb.Append(base.Mostrar()); // reutiliza el metodo de padre
             sb.AppendLine("Tiene Pulsador:" + this.tienePulsador);
-            
+            sb.AppendLine("Nivel:" + this.nivel);
+
             return sb.ToString();
         }
 

@@ -10,12 +10,14 @@ namespace Entidades
     public class Tostadora : Electrodomestico
     {
         public bool tieneRanuras;
+        public int nivel;
 
         public Tostadora() { }
 
-        public Tostadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tieneRanuras) : base(nombre, precio, potencia, capacidad, nivel)
+        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivel) : base(nombre, precio, potencia, capacidad)
         {
             this.tieneRanuras = tieneRanuras;
+            this.nivel = nivel;
         }
         public string MostrarTostadora()
         {
@@ -23,12 +25,11 @@ namespace Entidades
 
             sb.Append(base.Mostrar()); // reutilizo código
             sb.AppendLine("Tiene Ranuras:" + this.tieneRanuras);
+            sb.AppendLine("Nivel:" + this.nivel);
 
             return sb.ToString();
         }
 
-        public void Calentar() { } // TODO: definir su ubicación
-        public void Descongelar() { } // TODO: definir su ubicación
         public void Tostar() { }
     }
 }
