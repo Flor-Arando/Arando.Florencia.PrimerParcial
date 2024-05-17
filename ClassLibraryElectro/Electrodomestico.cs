@@ -2,7 +2,7 @@
 
 namespace ClassLibraryElectro
 {
-    public class Electrodomestico
+    public abstract class Electrodomestico
     {
         public string nombre;
         public double precio;
@@ -21,7 +21,7 @@ namespace ClassLibraryElectro
             this.potencia = potencia;
             this.capacidad = capacidad;
         }      
-        public string Mostrar()
+        public virtual string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 
@@ -33,14 +33,15 @@ namespace ClassLibraryElectro
             return sb.ToString();
         }
 
-        public void Encender()
-        {
-
+        // TODO: 2 métodos abstractos y 2 virutales.  
+        /* 
+        public void Encender() // ej: nombreProd enciende utilizando electricidad, nombreProd prende utilizando gas.  
+        {           
         }
 
         public void Apagar()
         {
 
-        }
+        }*/
     }
 }

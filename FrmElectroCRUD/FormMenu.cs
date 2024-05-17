@@ -16,5 +16,10 @@ namespace FrmElectroCRUD
         {
             InitializeComponent();
         }
+
+        private void productosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+
+        }
     }
 }

@@ -20,7 +20,7 @@ namespace Entidades
            this.nivel = nivel;
         }
 
-        public string MostrarLicuadora()
+        public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 

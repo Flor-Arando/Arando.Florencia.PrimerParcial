@@ -20,7 +20,7 @@ namespace Entidades
             this.grillElectrico = grillElectrico;
         }
 
-        public string MostrarMicroondas()
+        public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 

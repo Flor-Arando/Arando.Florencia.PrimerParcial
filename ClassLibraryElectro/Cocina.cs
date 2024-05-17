@@ -39,16 +39,29 @@ namespace Entidades
 
         // Sobrecarga que recibe menos parametros que el anterior:
         // sin quemadores, sin tieneHorno para utilizarse en horno 
-        public Cocina(string nombre, double precio, int potencia, double capacidad,
-           EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : base(nombre, precio, potencia, capacidad)
+        public Cocina(string nombre, double precio, int potencia, double capacidad, 
+            EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : base(nombre, precio, potencia, capacidad)
         {           
             this.etipoDeUso = etipoDeUso;
             this.etipoDeConexion = etipoDeConexion;
         }
 
+        public override string Mostrar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append(base.Mostrar());
+            sb.AppendLine("Cantidad De Quemadores: " + this.cantidadQuemadores);
+            sb.AppendLine("Contiene horno: " + this.tieneHorno);
+            sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
+            sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
+
+            return sb.ToString();
+        }
+
+        // TODO: podrían ser virtuales para horno y sino sobre cargados.
         public void calentar() { }
         public void cocer() { }
 
-        // TODO: pendiente método mostrar() según el criterio elegido desde forms.  
     }
 }

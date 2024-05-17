@@ -28,7 +28,19 @@ namespace Entidades
             this.luzInterior = luzInterior;
         }
 
-        public string Enfriar() 
+        public override string Mostrar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append(base.Mostrar());
+            sb.AppendLine("Contiene Congelador: " + this.tieneCongelador);
+            sb.AppendLine("Contiene Dispenser De Agua: " + this.tieneDispenserDeAgua);
+            sb.AppendLine("Contiene Luz Interior: " + this.luzInterior);
+           
+            return sb.ToString();
+        }
+
+        public string Enfriar() // TODO: sobrecargar método ?
         {
             StringBuilder stringBuilder = new StringBuilder();
             stringBuilder.AppendLine("Funcionalidad: Enfriar ");

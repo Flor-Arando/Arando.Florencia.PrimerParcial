@@ -18,6 +18,23 @@ namespace Entidades
             this.fabricaHielo = fabricaHielo;
         }
 
+        public override string Mostrar()
+        {
+            StringBuilder sb = new StringBuilder();
+            sb.Append(base.Mostrar());
+            
+            if (this.fabricaHielo)
+            {
+                sb.AppendLine("Fabrica hielo: SI");
+            }
+            else
+            {
+                sb.AppendLine("Fabrica hielo: NO");
+            }
+
+            return sb.ToString();
+        }
+
         public string Congelar()
         {
             StringBuilder sb = new StringBuilder();

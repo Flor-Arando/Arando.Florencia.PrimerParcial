@@ -1,13 +1,13 @@
-﻿enum EtipoDeConexion
+﻿public enum EtipoDeConexion
 {
     Gas,
     MultiGas,
-    Electrico
+    Eléctrico
 }
 
-enum EtipoDeUso
+public enum EtipoDeUso
 {
-    Domestico,
+    Doméstico,
     Profesional,
     Industrial
 }

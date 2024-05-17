@@ -95,6 +95,7 @@
             Controls.Add(btnLogin);
             Name = "FormEntry";
             Text = "Form1";
+            Load += FormEntry_Load;
             ResumeLayout(false);
             PerformLayout();
         }

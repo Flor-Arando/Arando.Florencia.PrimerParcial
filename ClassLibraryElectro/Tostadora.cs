@@ -19,13 +19,13 @@ namespace Entidades
             this.tieneRanuras = tieneRanuras;
             this.nivel = nivel;
         }
-        public string MostrarTostadora()
+        public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar()); // reutilizo código
-            sb.AppendLine("Tiene Ranuras:" + this.tieneRanuras);
-            sb.AppendLine("Nivel:" + this.nivel);
+            sb.AppendLine("Tiene Ranuras: " + this.tieneRanuras);
+            sb.AppendLine("Cantidad De Niveles: " + this.nivel);
 
             return sb.ToString();
         }

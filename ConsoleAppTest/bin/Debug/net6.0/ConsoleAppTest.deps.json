@@ -8,15 +8,15 @@
     ".NETCoreApp,Version=v6.0": {
       "ConsoleAppTest/1.0.0": {
         "dependencies": {
-          "ClassLibraryElectro": "1.0.0"
+          "Entidades": "1.0.0"
         },
         "runtime": {
           "ConsoleAppTest.dll": {}
         }
       },
-      "ClassLibraryElectro/1.0.0": {
+      "Entidades/1.0.0": {
         "runtime": {
-          "ClassLibraryElectro.dll": {}
+          "Entidades.dll": {}
         }
       }
     }
@@ -27,7 +27,7 @@
       "serviceable": false,
       "sha512": ""
     },
-    "ClassLibraryElectro/1.0.0": {
+    "Entidades/1.0.0": {
       "type": "project",
       "serviceable": false,
       "sha512": ""

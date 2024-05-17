@@ -33,19 +33,19 @@ namespace FrmElectroCRUD
 
             // labelEmail.Text = UserLogin.email.ToString(); ?
         }
-        
+
 
         private void btnLogin_Click(object sender, EventArgs e)
         {
             this.claveIngresada = this.textBoxPass.Text;
             this.correoIngresado = this.txtBoxCorreo.Text;
             this.DialogResult = DialogResult.OK;
-            AcessoAlUsuario();           
+            AcessoAlUsuario();
         }
         private void txtBoxCorreo_TextChanged(object sender, EventArgs e)
         {
-            
-            
+
+
 
         }
         private void textBoxPass_TextChanged(object sender, EventArgs e)
@@ -64,25 +64,26 @@ namespace FrmElectroCRUD
 
             foreach (UserLogin item in listUser)
             {
-                //if ((item.clave == this.claveIngresada) && (item.correo == this.correoIngresado)
+               // if ((item.clave == this.claveIngresada) && (item.correo == this.correoIngresado))
                 if (item == usuarioIngresado)
-                {                   
+                {
                     MessageBox.Show("Bienvenido");
                     FormMenu formMenu = new FormMenu();
                     formMenu.StartPosition = FormStartPosition.CenterScreen;
-                    formMenu.ShowDialog();                   
+                    formMenu.ShowDialog();
                 }
                 else if (this.correoIngresado == string.Empty || this.claveIngresada == string.Empty)
                 {
                     MessageBox.Show("Ingrese los datos nuevamente.");
                     break;
                 }
-                
+
             }
         }
-        
 
-    
-        
+        private void FormEntry_Load(object sender, EventArgs e)
+        {
+           
+        }
     }
 }
