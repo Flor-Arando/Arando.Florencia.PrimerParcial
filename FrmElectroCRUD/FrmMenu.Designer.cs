@@ -1,0 +1,169 @@
+﻿namespace FrmElectroCRUD
+{
+    partial class FrmMenu
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            btnCrear = new Button();
+            btnEditar = new Button();
+            btnEliminar = new Button();
+            listBox1 = new ListBox();
+            btnDetalle = new Button();
+            menuStrip1 = new MenuStrip();
+            archivoToolStripMenuItem = new ToolStripMenuItem();
+            guardarToolStripMenuItem = new ToolStripMenuItem();
+            guardarToolStripMenuItem1 = new ToolStripMenuItem();
+            menuStrip1.SuspendLayout();
+            SuspendLayout();
+            // 
+            // btnCrear
+            // 
+            btnCrear.AutoSizeMode = AutoSizeMode.GrowAndShrink;
+            btnCrear.BackColor = Color.FromArgb(0, 192, 0);
+            btnCrear.ForeColor = Color.Black;
+            btnCrear.Location = new Point(593, 84);
+            btnCrear.Margin = new Padding(3, 2, 3, 2);
+            btnCrear.Name = "btnCrear";
+            btnCrear.Size = new Size(99, 34);
+            btnCrear.TabIndex = 0;
+            btnCrear.Text = "Agregar";
+            btnCrear.UseVisualStyleBackColor = false;
+            btnCrear.Click += btnCrear_Click;
+            // 
+            // btnEditar
+            // 
+            btnEditar.BackColor = Color.Orange;
+            btnEditar.Location = new Point(594, 161);
+            btnEditar.Margin = new Padding(3, 2, 3, 2);
+            btnEditar.Name = "btnEditar";
+            btnEditar.Size = new Size(98, 34);
+            btnEditar.TabIndex = 1;
+            btnEditar.Text = "Modificar";
+            btnEditar.UseVisualStyleBackColor = false;
+            // 
+            // btnEliminar
+            // 
+            btnEliminar.BackColor = Color.Red;
+            btnEliminar.Location = new Point(594, 240);
+            btnEliminar.Margin = new Padding(3, 2, 3, 2);
+            btnEliminar.Name = "btnEliminar";
+            btnEliminar.Size = new Size(98, 34);
+            btnEliminar.TabIndex = 2;
+            btnEliminar.Text = "Eliminar";
+            btnEliminar.UseVisualStyleBackColor = false;
+            // 
+            // listBox1
+            // 
+            listBox1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox1.ForeColor = SystemColors.InfoText;
+            listBox1.FormattingEnabled = true;
+            listBox1.ItemHeight = 21;
+            listBox1.Items.AddRange(new object[] { "Cocina", "Heladera con Freezer", "Heladera sin Freezer", "Horno", "Licuadora", "Microondas", "Tostadora" });
+            listBox1.Location = new Point(377, 84);
+            listBox1.Margin = new Padding(3, 2, 3, 2);
+            listBox1.Name = "listBox1";
+            listBox1.Size = new Size(156, 151);
+            listBox1.Sorted = true;
+            listBox1.TabIndex = 3;
+            listBox1.SelectedIndexChanged += listBox1_SelectedIndexChanged;
+            // 
+            // btnDetalle
+            // 
+            btnDetalle.BackColor = Color.DodgerBlue;
+            btnDetalle.Location = new Point(594, 323);
+            btnDetalle.Margin = new Padding(3, 2, 3, 2);
+            btnDetalle.Name = "btnDetalle";
+            btnDetalle.Size = new Size(98, 34);
+            btnDetalle.TabIndex = 4;
+            btnDetalle.Text = "Ver Producto";
+            btnDetalle.UseVisualStyleBackColor = false;
+            // 
+            // menuStrip1
+            // 
+            menuStrip1.ImageScalingSize = new Size(20, 20);
+            menuStrip1.Items.AddRange(new ToolStripItem[] { archivoToolStripMenuItem });
+            menuStrip1.Location = new Point(0, 0);
+            menuStrip1.Name = "menuStrip1";
+            menuStrip1.Padding = new Padding(5, 2, 0, 2);
+            menuStrip1.Size = new Size(785, 24);
+            menuStrip1.TabIndex = 6;
+            menuStrip1.Text = "menuStrip1";
+            // 
+            // archivoToolStripMenuItem
+            // 
+            archivoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { guardarToolStripMenuItem, guardarToolStripMenuItem1 });
+            archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
+            archivoToolStripMenuItem.Size = new Size(60, 20);
+            archivoToolStripMenuItem.Text = "Archivo";
+            // 
+            // guardarToolStripMenuItem
+            // 
+            guardarToolStripMenuItem.Name = "guardarToolStripMenuItem";
+            guardarToolStripMenuItem.Size = new Size(116, 22);
+            guardarToolStripMenuItem.Text = "Abrir";
+            // 
+            // guardarToolStripMenuItem1
+            // 
+            guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
+            guardarToolStripMenuItem1.Size = new Size(116, 22);
+            guardarToolStripMenuItem1.Text = "Guardar";
+            // 
+            // FrmMenu
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.ButtonFace;
+            ClientSize = new Size(785, 511);
+            Controls.Add(btnDetalle);
+            Controls.Add(listBox1);
+            Controls.Add(btnEliminar);
+            Controls.Add(btnEditar);
+            Controls.Add(btnCrear);
+            Controls.Add(menuStrip1);
+            MainMenuStrip = menuStrip1;
+            MaximizeBox = false;
+            Name = "FrmMenu";
+            Text = "Gestión de Electrodomésticos";
+            menuStrip1.ResumeLayout(false);
+            menuStrip1.PerformLayout();
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Button btnCrear;
+        private Button btnEditar;
+        private Button btnEliminar;
+        private ListBox listBox1;
+        private Button btnDetalle;
+        private MenuStrip menuStrip1;
+        private ToolStripMenuItem archivoToolStripMenuItem;
+        private ToolStripMenuItem guardarToolStripMenuItem;
+        private ToolStripMenuItem guardarToolStripMenuItem1;
+    }
+}

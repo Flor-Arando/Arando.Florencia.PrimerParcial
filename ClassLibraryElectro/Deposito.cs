@@ -1,4 +1,5 @@
-﻿using ClassLibraryElectro;
+﻿//using ClassLibraryElectro;
+using Entidades;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,92 +10,102 @@ namespace Entidades
 {
     public class Deposito
     {
-        private List<Electrodomestico> electrodomesticos;
-        private int capacidad;
+        public List<Electrodomestico> electrodomesticos { get; set; }
 
+        public int capacidad { get; set; }
+
+        public List<Electrodomestico> Electrodomesticos
+        {
+            get { return this.electrodomesticos; }
+            set { this.electrodomesticos = value; }
+        }
+        public int Capacidad
+        {
+            get { return this.capacidad; }
+            set { this.capacidad = value; }
+        }
+        public Deposito() { }
+
+        /*
         public Deposito()
         {
             this.electrodomesticos = new List<Electrodomestico>();
             this.capacidad = 5;                 
-        }
-        public Deposito(int capacidad) : this()
+        }*/
+        public Deposito(int capacidad)
         {
+            this.electrodomesticos = new List<Electrodomestico>();
             this.capacidad = capacidad;
         }
 
+      
+
+
         // adicion:---------------------------
-        public static Deposito operator +(Deposito d, Electrodomestico e)
+        public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
         {
-       
-            if (d.electrodomesticos.Count < d.capacidad) 
-            {               
-                //for (int i = 0; i < d.electrodomesticos.Count; i++)               
-                if (d != e)
+            bool esta = false;          
+            if (deposito.electrodomesticos.Count < deposito.capacidad) 
+            {              
+                foreach (Electrodomestico item in deposito.electrodomesticos)
+                {                  
+                    if (item == electrodomestico)
+                    {
+                        esta = true;                    
+                        break;                        
+                    }
+                }
+                if(!esta)
                 {
-                    // d.electrodomesticos[i] = e;
-                    d.electrodomesticos.Add(e);               
-                }                              
+                    deposito.electrodomesticos.Add(electrodomestico);
+                }                     
             }
             else
             {
                 Console.WriteLine("¡No se puede agregar más.!\n");
             }
-            return d;
+            return deposito;
         }
 
-        // validamos si está en la colección:
-        public static bool operator ==(Deposito d, Electrodomestico e)
+        //sustración----------------------------------------
+        public static Deposito operator -(Deposito deposito, Electrodomestico electrodomestico)
         {
-            bool estaRepetido = false;
+            deposito.electrodomesticos.Remove(electrodomestico);
+
+            return deposito;
+        }
+
+        // validamos si está en la colección con ==:
+        public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
+        {
+            bool repetido = false;
       
-            foreach (Electrodomestico item in d.electrodomesticos)
+            foreach (Electrodomestico item in deposito.electrodomesticos)
             {
-                if (item == e)
+                if (item == electrodomestico)
                 {
-                    estaRepetido = true;
+                    repetido = true;
                     Console.WriteLine("Está repetido");
                     break;
                 }
             }
-            return estaRepetido;
+            return repetido;
         }
-
-        //-----------------------------------
-
-        public static bool operator !=(Deposito d, Electrodomestico e)
+        
+        public static bool operator !=(Deposito deposito, Electrodomestico electrodomestico)
         {
-            return !(d == e);
+            return !(deposito == electrodomestico);
         }
-        public string MostrarEscuela() // chequea el objeto
+        public string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.AppendLine("Cantidad de prod: " + this.electrodomesticos.Count);        
+            sb.AppendLine("Cantidad de productos: " + this.electrodomesticos.Count);        
 
             foreach (Electrodomestico item in this.electrodomesticos)
             {
-                if (item is Cocina)
-                    sb.AppendLine(((Cocina)item).Mostrar());
-                
-                if (item is Horno)
-                    sb.AppendLine(((Horno)item).Mostrar());
-
-                if (item is Heladera)
-                    sb.AppendLine(((Heladera)item).Mostrar());
-
-                if (item is HeladeraConFreezer)
-                    sb.AppendLine(((HeladeraConFreezer)item).Mostrar());
-
-                if (item is Licuadora)
-                    sb.AppendLine(((Licuadora)item).Mostrar());
-               
-                if (item is Tostadora)
-                    sb.AppendLine(((Tostadora)item).Mostrar());
-
-                if (item is Microondas)
-                    sb.AppendLine(((Microondas)item).Mostrar());
+                sb.AppendLine(item.Mostrar());
             }
-
             return sb.ToString();
         }
 
@@ -107,5 +118,7 @@ namespace Entidades
         {
             return base.Equals(obj);
         }
+
+        
     }
 }

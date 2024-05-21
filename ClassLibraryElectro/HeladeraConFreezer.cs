@@ -8,7 +8,12 @@ namespace Entidades
 {
     public class HeladeraConFreezer : Heladera
     {
-        public bool fabricaHielo;
+        public bool fabricaHielo { get; set; }
+        public bool FabricaHielo
+        {
+            get { return this.fabricaHielo;}
+            set { this.fabricaHielo = value;}
+        }
         public HeladeraConFreezer() { }
 
         public HeladeraConFreezer(string nombre, double precio, int potencia, double capacidad, 
@@ -17,6 +22,7 @@ namespace Entidades
         {
             this.fabricaHielo = fabricaHielo;
         }
+
 
         public override string Mostrar()
         {

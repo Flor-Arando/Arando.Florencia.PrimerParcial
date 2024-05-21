@@ -12,3 +12,10 @@ public enum EtipoDeUso
     Industrial
 }
 
+public enum  Enivel
+{
+    A_Mas ,
+    A_DobleMas,
+    A_TripleMas
+}
+

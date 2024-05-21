@@ -4,7 +4,25 @@
     <Compile Update="FormEntry.cs">
       <SubType>Form</SubType>
     </Compile>
-    <Compile Update="FormMenu.cs">
+    <Compile Update="FrmElectrodomestico.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmCocina.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmHeladera.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmHeladeraConFreezer.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmHorno.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmLicuadora.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmMenu.cs">
       <SubType>Form</SubType>
     </Compile>
   </ItemGroup>

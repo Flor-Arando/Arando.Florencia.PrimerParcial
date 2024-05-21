@@ -10,16 +10,11 @@ using System.Windows.Forms;
 
 namespace FrmElectroCRUD
 {
-    public partial class FormMenu : Form
+    public partial class FrmLicuadora : FrmElectrodomestico
     {
-        public FormMenu()
+        public FrmLicuadora()
         {
             InitializeComponent();
-        }
-
-        private void productosToolStripMenuItem_Click(object sender, EventArgs e)
-        {
-
         }
     }
 }

@@ -1,4 +1,5 @@
-﻿using ClassLibraryElectro;
+﻿//using ClassLibraryElectro;
+using Entidades;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,9 +10,20 @@ namespace Entidades
 {
     public class Tostadora : Electrodomestico
     {
-        public bool tieneRanuras;
-        public int nivel;
+        public bool tieneRanuras { get; set; } // puede descongelar
+        public int nivel { get; set; } // cantNiveles
 
+        public bool TieneRanuras
+        {
+            get { return this.tieneRanuras; }
+            set { this.tieneRanuras = value;}
+        }
+
+        public int Nivel
+        {
+            get { return this.nivel;}
+            set { this.nivel = value;}
+        }
         public Tostadora() { }
 
         public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivel) : base(nombre, precio, potencia, capacidad)
@@ -19,6 +31,7 @@ namespace Entidades
             this.tieneRanuras = tieneRanuras;
             this.nivel = nivel;
         }
+
         public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();

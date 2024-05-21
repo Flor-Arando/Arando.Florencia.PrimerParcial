@@ -1,4 +1,5 @@
-using ClassLibraryElectro;
+//using ClassLibraryElectro;
+using Entidades;
 using System.Diagnostics;
 using System.Text.Json;
 
@@ -56,31 +57,31 @@ namespace FrmElectroCRUD
         private void AcessoAlUsuario()
         {
             FileManager fileManager = new FileManager();
-
             List<UserLogin> listUser = fileManager.DeserializarJSON();
             UserLogin usuarioIngresado = new UserLogin();
             usuarioIngresado.correo = this.correoIngresado;
             usuarioIngresado.clave = this.claveIngresada;
+            
+            bool esta = false;
 
             foreach (UserLogin item in listUser)
             {
-               // if ((item.clave == this.claveIngresada) && (item.correo == this.correoIngresado))
                 if (item == usuarioIngresado)
                 {
                     MessageBox.Show("Bienvenido");
-                    FormMenu formMenu = new FormMenu();
+                    FrmMenu formMenu = new FrmMenu();
                     formMenu.StartPosition = FormStartPosition.CenterScreen;
                     formMenu.ShowDialog();
-                }
-                else if (this.correoIngresado == string.Empty || this.claveIngresada == string.Empty)
-                {
-                    MessageBox.Show("Ingrese los datos nuevamente.");
+                    esta = true;
                     break;
-                }
-
+                }                        
             }
+            if (!esta)
+            {
+                MessageBox.Show("Ingrese los datos nuevamente!");
+            }            
         }
-
+    
         private void FormEntry_Load(object sender, EventArgs e)
         {
            

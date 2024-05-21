@@ -1,4 +1,5 @@
-﻿using ClassLibraryElectro;
+﻿//using ClassLibraryElectro;
+using Entidades;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -9,11 +10,13 @@ namespace Entidades
 {
     public class Cocina : Electrodomestico
     {
-        public int cantidadQuemadores;
-        public bool tieneHorno;
-        private EtipoDeUso etipoDeUso;
-        private EtipoDeConexion etipoDeConexion;
+       // private int cantidadQuemadores { get; set; }
+      //  private bool tieneHorno { get; set; }
+        private EtipoDeUso etipoDeUso { get; set; }
+        private EtipoDeConexion etipoDeConexion { get; set; }
 
+    
+       
         public EtipoDeUso EtipoDeUso
         {
             get { return this.etipoDeUso; }
@@ -25,23 +28,11 @@ namespace Entidades
             get { return this.etipoDeConexion; }
             set { this.etipoDeConexion = value; }
         }
-
         public Cocina() { }
 
-        public Cocina(string nombre, double precio, int potencia, double capacidad, int cantidadQuemadores, 
-            bool tieneHorno, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion):base(nombre, precio, potencia, capacidad)
+        public Cocina(string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion):base(nombre, precio, potencia, capacidad)
         {
-            this.cantidadQuemadores = cantidadQuemadores;
-            this.tieneHorno = tieneHorno;
-            this.etipoDeUso = etipoDeUso;
-            this.etipoDeConexion = etipoDeConexion;
-        }
-
-        // Sobrecarga que recibe menos parametros que el anterior:
-        // sin quemadores, sin tieneHorno para utilizarse en horno 
-        public Cocina(string nombre, double precio, int potencia, double capacidad, 
-            EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : base(nombre, precio, potencia, capacidad)
-        {           
+        
             this.etipoDeUso = etipoDeUso;
             this.etipoDeConexion = etipoDeConexion;
         }
@@ -51,8 +42,6 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
-            sb.AppendLine("Cantidad De Quemadores: " + this.cantidadQuemadores);
-            sb.AppendLine("Contiene horno: " + this.tieneHorno);
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
 
@@ -63,5 +52,11 @@ namespace Entidades
         public void calentar() { }
         public void cocer() { }
 
+
+        // para el xml
+        public override string ToString()
+        {
+            return $"{base.ToString()} -{this.etipoDeConexion} conexion";
+        }
     }
 }

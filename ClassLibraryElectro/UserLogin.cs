@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace ClassLibraryElectro
+namespace Entidades //  ClassLibraryElectro
 {
     public class UserLogin
     {

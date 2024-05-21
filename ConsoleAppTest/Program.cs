@@ -1,39 +1,101 @@
-﻿using ClassLibraryElectro;
+﻿//using ClassLibraryElectro;
 using Entidades;
-using System.Diagnostics;
-
-internal class Program
+using System.Collections.Generic;
+using System.Runtime.CompilerServices;
+using System.Text.Json;
+public class Program
 {
     // SE AGREGO REFERENCIA AL PROYECTO, DESPUES DE TESTEAR DESVINCULAR Y BORRAR TEST APP!
     private static void Main(string[] args)
     {
+
+
         Deposito deposito = new Deposito(7);
 
-        Cocina cocina = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-      //  Cocina cocina2 = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-
+      
+       // Cocina cocina = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+        //  Cocina cocina2 = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
         Heladera heladera = new Heladera("Heladera", 100.5, 220, 150, true, false);
-        HeladeraConFreezer heladeraConFreezer = new HeladeraConFreezer("Heladera", 100.5, 220, 150, true, false, true);  
-        Horno horno = new Horno("Horno", 2200, 10, 15.5, EtipoDeUso.Doméstico, EtipoDeConexion.Gas, true, true, true);
-        Licuadora licuadora = new Licuadora();
-        Microondas microondas = new Microondas("Micro", 20,1,15.7,false,true);
+        HeladeraConFreezer heladeraConFreezer = new HeladeraConFreezer("Heladera con freezer", 100.5, 220, 150, true, false, true);
+      //  Horno horno = new Horno("Horno", 2200, 10,100, EtipoDeUso.Doméstico, EtipoDeConexion.Gas, true, true);
+        Licuadora licuadora = new Licuadora("Licuadora", 9000, 220, 3, 2, true);
+        Microondas microondas = new Microondas("Micro", 20, 1, 15.7, false, true);
         Tostadora tostadora = new Tostadora("Tostadora", 23.4, 220, 35, true, 3);
 
-
-        deposito += cocina;
+        
+       /*deposito += cocina;
         deposito += horno;
         deposito += heladera;
-        deposito += heladeraConFreezer;      
-        deposito +=  licuadora;     
+        deposito += heladeraConFreezer;
+        deposito += licuadora;
         deposito += tostadora;
-        deposito += microondas;
+        deposito += microondas;*/
 
         // 2 veces horno y 3 heladeras      
-        Console.WriteLine(deposito.MostrarEscuela());
-        Console.ReadKey();
+        Console.WriteLine(deposito.Mostrar());
+        /*
+               if( deposito == cocina)
+               {
+                    Console.WriteLine("Esta");
+               }
+        */
 
 
 
+        Console.WriteLine("**********************************");
+        // Deposito deposito2 = new Deposito(7);
+        //  deposito2 = deposito;
+
+        //deposito -= cocina;
+        /*  deposito2 -= horno;
+          deposito2 -= heladera;
+          deposito2 -= heladeraConFreezer;
+          deposito2 -= licuadora;
+          deposito2 -= tostadora;*/
+        //deposito2 -= microondas;*/
+        //Console.WriteLine(deposito2.Mostrar());
+
+        // Console.WriteLine(deposito.Mostrar());
+
+
+        /* Serelizar JSON:
+        FileManager fileManager1 = new FileManager("electrodomesticos");
+        fileManager1.SerializarJSON(deposito.electrodomesticos);*/
+
+        /*Deserializar JSON:
+        FileManager fileManager2 = new FileManager();
+        List<Electrodomestico> listaElectro = fileManager2.DeserializarElectroJSON();
+        foreach (Electrodomestico item in listaElectro)
+        {
+            Console.WriteLine(item.Mostrar());
+        }*/
+
+
+        //------------ serializar xml-------------------------------------------------------
+
+        string rutaEscritorio = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+        string rutaArchivo = Path.Combine(rutaEscritorio, "electrodomesticos.json");
+        FileManager fileManager1 = new FileManager();
+
+       // fileManager1.SerializarAXML(rutaArchivo, deposito); // No importa que la instancia sea Electrodomestico
+                                                            // o de su propia clase como "Cocina cocina..."
+                                                            // al instanciarse, porque lo guarda "igual".
+                                                            // TODO: repite
+
+
+        //--------------------- deserializar xml -------------------------
+        
+       
+       
+
+        /*
+        FileManager fileManager2 = new FileManager();
+        Deposito electrodomestico = fileManager2.DeserializarAXML<Deposito>(rutaArchivo);
+
+        Console.WriteLine(electrodomestico);
+
+
+        */
 
 
 

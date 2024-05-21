@@ -1,7 +1,14 @@
-﻿using System.Text;
+﻿using Entidades;
+using System.Text;
+using System.Xml.Serialization;
 
-namespace ClassLibraryElectro
+
+
+namespace Entidades //  ClassLibraryElectro
 {
+    //lo incluyo para trabajar con instancias derivadas bajo una referencia de clase base.
+    [XmlInclude(typeof(Cocina))]
+    [XmlInclude(typeof(Horno))]
     public abstract class Electrodomestico
     {
         public string nombre;
@@ -9,6 +16,26 @@ namespace ClassLibraryElectro
         public int potencia;
         public double capacidad;
 
+        public string Nombre
+        {
+            get { return this.nombre; }
+            set { this.nombre = value; }
+        }
+        public double Precio
+        {
+            get { return this.precio; }
+            set { this.precio = value; }
+        }
+        public int Potencia
+        {
+            get { return this.potencia; }
+            set { this.potencia = value; } 
+        }
+        public double Capacidad
+        {
+            get { return this.capacidad; }
+            set { this.capacidad = value; }
+        }
         public Electrodomestico() { }
 
         public Electrodomestico(string nombre, double precio)
@@ -31,6 +58,10 @@ namespace ClassLibraryElectro
             sb.AppendLine("Capacidad:" + this.capacidad);
            
             return sb.ToString();
+        }
+        public override string ToString()
+        {
+            return $"{this.nombre} - {this.precio} - {this.potencia}- {this.capacidad}";
         }
 
         // TODO: 2 métodos abstractos y 2 virutales.  

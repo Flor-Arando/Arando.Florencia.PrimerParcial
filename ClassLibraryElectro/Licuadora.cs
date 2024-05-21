@@ -1,4 +1,5 @@
-﻿using ClassLibraryElectro;
+﻿//using ClassLibraryElectro;
+using Entidades;
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -7,11 +8,23 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public sealed class Licuadora : Electrodomestico
+    public class Licuadora : Electrodomestico
     {
-        public bool tienePulsador;
-        public int nivel;
+        public bool tienePulsador { get; set; }
+        public int nivel { get; set; } // modificar a enum A+ A++ A+++
 
+        public bool TienePulsador
+        {
+            get { return tienePulsador; }
+            set { this.tienePulsador = value; }
+        }
+
+        public int Nivel
+        {
+            get { return this.nivel; }
+            set { this.nivel = value; }
+        }
+        
         public Licuadora() { }
 
         public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
@@ -19,6 +32,7 @@ namespace Entidades
            this.tienePulsador = tienePulsador;
            this.nivel = nivel;
         }
+
 
         public override string Mostrar()
         {
