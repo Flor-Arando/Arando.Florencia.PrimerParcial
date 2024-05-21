@@ -38,13 +38,13 @@ namespace Entidades //  ClassLibraryElectro
         }
         public Electrodomestico() { }
 
-        public Electrodomestico(string nombre, double precio)
+        public Electrodomestico(string nombre)
         {
-            this.nombre = nombre;
-            this.precio = precio;
+            this.nombre = nombre;           
         }
-        public Electrodomestico(string nombre, double precio, int potencia, double capacidad) : this(nombre, precio)
+        public Electrodomestico(string nombre, double precio, int potencia, double capacidad) : this(nombre)
         {
+            this.precio = precio;
             this.potencia = potencia;
             this.capacidad = capacidad;
         }      

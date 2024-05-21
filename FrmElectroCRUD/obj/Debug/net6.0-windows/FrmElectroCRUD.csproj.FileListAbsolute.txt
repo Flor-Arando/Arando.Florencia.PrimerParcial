@@ -27,3 +27,5 @@ C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmHeladera.resources
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmHeladeraConFreezer.resources
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmLicuadora.resources
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmMicroondas.resources
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmTostadora.resources

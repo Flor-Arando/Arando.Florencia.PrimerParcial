@@ -55,9 +55,9 @@
             lblNombre.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblNombre.Location = new Point(51, 31);
             lblNombre.Name = "lblNombre";
-            lblNombre.Size = new Size(63, 19);
+            lblNombre.Size = new Size(72, 19);
             lblNombre.TabIndex = 2;
-            lblNombre.Text = "Nombre";
+            lblNombre.Text = "Nombre:\r\n";
             // 
             // txtNombre
             // 
@@ -73,9 +73,9 @@
             LblPrecio.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             LblPrecio.Location = new Point(51, 113);
             LblPrecio.Name = "LblPrecio";
-            LblPrecio.Size = new Size(63, 19);
+            LblPrecio.Size = new Size(72, 19);
             LblPrecio.TabIndex = 4;
-            LblPrecio.Text = "Precio";
+            LblPrecio.Text = "Precio:";
             // 
             // txtPrecio
             // 
@@ -91,9 +91,9 @@
             lblPotencia.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblPotencia.Location = new Point(51, 201);
             lblPotencia.Name = "lblPotencia";
-            lblPotencia.Size = new Size(81, 19);
+            lblPotencia.Size = new Size(90, 19);
             lblPotencia.TabIndex = 6;
-            lblPotencia.Text = "Potencia";
+            lblPotencia.Text = "Potencia:";
             // 
             // txtPotencia
             // 
@@ -117,9 +117,9 @@
             lblCapacidad.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCapacidad.Location = new Point(51, 288);
             lblCapacidad.Name = "lblCapacidad";
-            lblCapacidad.Size = new Size(90, 19);
+            lblCapacidad.Size = new Size(99, 19);
             lblCapacidad.TabIndex = 9;
-            lblCapacidad.Text = "Capacidad";
+            lblCapacidad.Text = "Capacidad:";
             // 
             // FrmElectrodomestico
             // 

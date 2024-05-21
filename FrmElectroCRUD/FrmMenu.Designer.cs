@@ -37,6 +37,7 @@
             archivoToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem1 = new ToolStripMenuItem();
+            listBox2 = new ListBox();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -45,7 +46,7 @@
             btnCrear.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             btnCrear.BackColor = Color.FromArgb(0, 192, 0);
             btnCrear.ForeColor = Color.Black;
-            btnCrear.Location = new Point(593, 84);
+            btnCrear.Location = new Point(70, 419);
             btnCrear.Margin = new Padding(3, 2, 3, 2);
             btnCrear.Name = "btnCrear";
             btnCrear.Size = new Size(99, 34);
@@ -57,7 +58,7 @@
             // btnEditar
             // 
             btnEditar.BackColor = Color.Orange;
-            btnEditar.Location = new Point(594, 161);
+            btnEditar.Location = new Point(610, 131);
             btnEditar.Margin = new Padding(3, 2, 3, 2);
             btnEditar.Name = "btnEditar";
             btnEditar.Size = new Size(98, 34);
@@ -68,7 +69,7 @@
             // btnEliminar
             // 
             btnEliminar.BackColor = Color.Red;
-            btnEliminar.Location = new Point(594, 240);
+            btnEliminar.Location = new Point(610, 203);
             btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
             btnEliminar.Size = new Size(98, 34);
@@ -78,15 +79,15 @@
             // 
             // listBox1
             // 
-            listBox1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
             listBox1.ForeColor = SystemColors.InfoText;
             listBox1.FormattingEnabled = true;
-            listBox1.ItemHeight = 21;
+            listBox1.ItemHeight = 20;
             listBox1.Items.AddRange(new object[] { "Cocina", "Heladera con Freezer", "Heladera sin Freezer", "Horno", "Licuadora", "Microondas", "Tostadora" });
-            listBox1.Location = new Point(377, 84);
+            listBox1.Location = new Point(48, 153);
             listBox1.Margin = new Padding(3, 2, 3, 2);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(156, 151);
+            listBox1.Size = new Size(162, 164);
             listBox1.Sorted = true;
             listBox1.TabIndex = 3;
             listBox1.SelectedIndexChanged += listBox1_SelectedIndexChanged;
@@ -94,7 +95,7 @@
             // btnDetalle
             // 
             btnDetalle.BackColor = Color.DodgerBlue;
-            btnDetalle.Location = new Point(594, 323);
+            btnDetalle.Location = new Point(610, 283);
             btnDetalle.Margin = new Padding(3, 2, 3, 2);
             btnDetalle.Name = "btnDetalle";
             btnDetalle.Size = new Size(98, 34);
@@ -132,12 +133,23 @@
             guardarToolStripMenuItem1.Size = new Size(116, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
             // 
+            // listBox2
+            // 
+            listBox2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox2.FormattingEnabled = true;
+            listBox2.ItemHeight = 20;
+            listBox2.Location = new Point(257, 62);
+            listBox2.Name = "listBox2";
+            listBox2.Size = new Size(307, 324);
+            listBox2.TabIndex = 7;
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 511);
+            Controls.Add(listBox2);
             Controls.Add(btnDetalle);
             Controls.Add(listBox1);
             Controls.Add(btnEliminar);
@@ -165,5 +177,6 @@
         private ToolStripMenuItem archivoToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
+        private ListBox listBox2;
     }
 }

@@ -28,35 +28,61 @@
         /// </summary>
         private void InitializeComponent()
         {
-            checkBox1 = new CheckBox();
+            checkBoxPulsador = new CheckBox();
+            label1 = new Label();
+            txtBoxNivelLicuadora = new TextBox();
             SuspendLayout();
             // 
-            // checkBox1
+            // checkBoxPulsador
             // 
-            checkBox1.AutoSize = true;
-            checkBox1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            checkBox1.Location = new Point(469, 80);
-            checkBox1.Name = "checkBox1";
-            checkBox1.Size = new Size(109, 23);
-            checkBox1.TabIndex = 10;
-            checkBox1.Text = "checkBox1";
-            checkBox1.UseVisualStyleBackColor = true;
+            checkBoxPulsador.AutoSize = true;
+            checkBoxPulsador.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxPulsador.Location = new Point(458, 155);
+            checkBoxPulsador.Name = "checkBoxPulsador";
+            checkBoxPulsador.Size = new Size(136, 23);
+            checkBoxPulsador.TabIndex = 10;
+            checkBoxPulsador.Text = "Con Pulsador";
+            checkBoxPulsador.UseVisualStyleBackColor = true;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Location = new Point(443, 31);
+            label1.Name = "label1";
+            label1.Size = new Size(171, 19);
+            label1.TabIndex = 11;
+            label1.Text = "Cantidad De Nivel:";
+            // 
+            // txtBoxNivelLicuadora
+            // 
+            txtBoxNivelLicuadora.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxNivelLicuadora.Location = new Point(458, 66);
+            txtBoxNivelLicuadora.Name = "txtBoxNivelLicuadora";
+            txtBoxNivelLicuadora.Size = new Size(136, 26);
+            txtBoxNivelLicuadora.TabIndex = 12;
             // 
             // FrmLicuadora
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(checkBox1);
+            Controls.Add(txtBoxNivelLicuadora);
+            Controls.Add(label1);
+            Controls.Add(checkBoxPulsador);
             Name = "FrmLicuadora";
             Text = "FrmLicuadora";
-            Controls.SetChildIndex(checkBox1, 0);
+            Controls.SetChildIndex(checkBoxPulsador, 0);
+            Controls.SetChildIndex(label1, 0);
+            Controls.SetChildIndex(txtBoxNivelLicuadora, 0);
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
 
-        private CheckBox checkBox1;
+        private CheckBox checkBoxPulsador;
+        private Label label1;
+        private TextBox txtBoxNivelLicuadora;
     }
 }

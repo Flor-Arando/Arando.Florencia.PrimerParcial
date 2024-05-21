@@ -22,41 +22,52 @@ namespace FrmElectroCRUD
 
         private void btnCrear_Click(object sender, EventArgs e)
         {
-            
-            switch (listBox1.SelectedItem)
+            if (listBox1.SelectedIndex != -1)
             {
-                case "Cocina":                   
-                    FrmCocina frmCocina = new FrmCocina();
-                    frmCocina.Show();
-                    break;
+                switch (listBox1.SelectedItem)
+                {
+                    case "Cocina":
+                        FrmCocina frmCocina = new FrmCocina();
+                        frmCocina.Show();
+                        break;
 
-                case "Horno":                  
-                    FrmHorno frmHorno = new FrmHorno();
-                    frmHorno.Show();
-                    break;
+                    case "Horno":
+                        FrmHorno frmHorno = new FrmHorno();
+                        frmHorno.Show();
+                        break;
 
-                case "Heladera sin Freezer":
-                    FrmHeladera frmHeladera = new FrmHeladera();
-                    frmHeladera.Show();
-                    break;
+                    case "Heladera sin Freezer":
+                        FrmHeladera frmHeladera = new FrmHeladera();
+                        frmHeladera.Show();
+                        break;
 
-                case "Heladera con Freezer":
-                    FrmHeladeraConFreezer frmHeladeraFreezer = new FrmHeladeraConFreezer();
-                    frmHeladeraFreezer.Show();                   
-                    break;
+                    case "Heladera con Freezer":
+                        FrmHeladeraConFreezer frmHeladeraFreezer = new FrmHeladeraConFreezer();
+                        frmHeladeraFreezer.Show();
+                        break;
 
-                case "Licuadora":
-                   
-                    break;
+                    case "Licuadora":
+                        FrmLicuadora frmLicuadora = new FrmLicuadora();
+                        frmLicuadora.Show();
 
-                case "Microondas":
-                  
-                    break;
+                        break;
 
-                default:
-                    Debug.WriteLine("DEFAULT TOSTADORA");
-                    break;
+                    case "Microondas":
+                        FrmMicroondas frmMicroondas = new FrmMicroondas();
+                        frmMicroondas.Show();
+                        break;
+
+                    case "Tostadora":
+                        FrmTostadora frmTostadora = new FrmTostadora();
+                        frmTostadora.Show();
+                        break;
+                }
             }
+            else
+            {
+                MessageBox.Show("No seleccionó ningún producto ");
+            }
+           
             /* Abrir un formulario secundario
             FrmElectrodomestico frmAgregar = new FrmElectrodomestico();
             frmAgregar.Show();*/

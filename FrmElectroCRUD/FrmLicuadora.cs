@@ -12,9 +12,14 @@ namespace FrmElectroCRUD
 {
     public partial class FrmLicuadora : FrmElectrodomestico
     {
+        private bool tienePulsador; // { get; set; }
+        private int CantNiveles; // { get; set; }
+
         public FrmLicuadora()
         {
             InitializeComponent();
         }
+
+       
     }
 }

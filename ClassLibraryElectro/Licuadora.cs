@@ -11,7 +11,7 @@ namespace Entidades
     public class Licuadora : Electrodomestico
     {
         public bool tienePulsador { get; set; }
-        public int nivel { get; set; } // modificar a enum A+ A++ A+++
+        public int CantNiveles { get; set; } 
 
         public bool TienePulsador
         {
@@ -21,8 +21,8 @@ namespace Entidades
 
         public int Nivel
         {
-            get { return this.nivel; }
-            set { this.nivel = value; }
+            get { return this.CantNiveles; }
+            set { this.CantNiveles = value; }
         }
         
         public Licuadora() { }
@@ -30,7 +30,7 @@ namespace Entidades
         public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
         {
            this.tienePulsador = tienePulsador;
-           this.nivel = nivel;
+           this.CantNiveles = nivel;
         }
 
 
@@ -40,11 +40,12 @@ namespace Entidades
 
             sb.Append(base.Mostrar()); // reutiliza el metodo de padre
             sb.AppendLine("Tiene Pulsador:" + this.tienePulsador);
-            sb.AppendLine("Nivel:" + this.nivel);
+            sb.AppendLine("Nivel:" + this.CantNiveles);
 
             return sb.ToString();
         }
 
+        // TODO: crear enum A+ A++ A+++ para metodo
         public void Picar() { }
         public void Licuar() { }
         public void Mezclar() { }

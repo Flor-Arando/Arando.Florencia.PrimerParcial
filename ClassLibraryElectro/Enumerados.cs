@@ -12,7 +12,7 @@ public enum EtipoDeUso
     Industrial
 }
 
-public enum  Enivel
+public enum  Enivel // TODO: como parametro de un método
 {
     A_Mas ,
     A_DobleMas,

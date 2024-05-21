@@ -1,0 +1,89 @@
+﻿namespace FrmElectroCRUD
+{
+    partial class FrmTostadora
+    {
+        /// <summary>
+        /// Required designer variable.
+        /// </summary>
+        private System.ComponentModel.IContainer components = null;
+
+        /// <summary>
+        /// Clean up any resources being used.
+        /// </summary>
+        /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing && (components != null))
+            {
+                components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        /// <summary>
+        /// Required method for Designer support - do not modify
+        /// the contents of this method with the code editor.
+        /// </summary>
+        private void InitializeComponent()
+        {
+            lblCantNivel = new Label();
+            checkBoxRanuras = new CheckBox();
+            txtBoxCantNiveles = new TextBox();
+            SuspendLayout();
+            // 
+            // lblCantNivel
+            // 
+            lblCantNivel.AutoSize = true;
+            lblCantNivel.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblCantNivel.Location = new Point(466, 31);
+            lblCantNivel.Name = "lblCantNivel";
+            lblCantNivel.Size = new Size(171, 19);
+            lblCantNivel.TabIndex = 10;
+            lblCantNivel.Text = "Cantidad de Nivel:\r\n";
+            // 
+            // checkBoxRanuras
+            // 
+            checkBoxRanuras.AutoSize = true;
+            checkBoxRanuras.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxRanuras.Location = new Point(466, 158);
+            checkBoxRanuras.Name = "checkBoxRanuras";
+            checkBoxRanuras.Size = new Size(127, 23);
+            checkBoxRanuras.TabIndex = 11;
+            checkBoxRanuras.Text = "Con Ranuras";
+            checkBoxRanuras.UseVisualStyleBackColor = true;
+            // 
+            // txtBoxCantNiveles
+            // 
+            txtBoxCantNiveles.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxCantNiveles.Location = new Point(466, 63);
+            txtBoxCantNiveles.Name = "txtBoxCantNiveles";
+            txtBoxCantNiveles.RightToLeft = RightToLeft.Yes;
+            txtBoxCantNiveles.Size = new Size(157, 26);
+            txtBoxCantNiveles.TabIndex = 12;
+            // 
+            // FrmTostadora
+            // 
+            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleMode = AutoScaleMode.Font;
+            ClientSize = new Size(800, 450);
+            Controls.Add(txtBoxCantNiveles);
+            Controls.Add(checkBoxRanuras);
+            Controls.Add(lblCantNivel);
+            Name = "FrmTostadora";
+            Text = "FrmTostadora";
+            Controls.SetChildIndex(lblCantNivel, 0);
+            Controls.SetChildIndex(checkBoxRanuras, 0);
+            Controls.SetChildIndex(txtBoxCantNiveles, 0);
+            ResumeLayout(false);
+            PerformLayout();
+        }
+
+        #endregion
+
+        private Label lblCantNivel;
+        private CheckBox checkBoxRanuras;
+        private TextBox txtBoxCantNiveles;
+    }
+}

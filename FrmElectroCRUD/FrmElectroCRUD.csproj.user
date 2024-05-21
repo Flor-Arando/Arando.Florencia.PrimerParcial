@@ -25,5 +25,11 @@
     <Compile Update="FrmMenu.cs">
       <SubType>Form</SubType>
     </Compile>
+    <Compile Update="FrmMicroondas.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Update="FrmTostadora.cs">
+      <SubType>Form</SubType>
+    </Compile>
   </ItemGroup>
 </Project>
