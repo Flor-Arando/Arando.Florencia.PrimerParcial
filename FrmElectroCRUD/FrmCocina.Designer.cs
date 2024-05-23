@@ -28,68 +28,83 @@
         /// </summary>
         private void InitializeComponent()
         {
-            button3 = new Button();
             cmbBoxTipoUso = new ComboBox();
             cmbBoxConexion = new ComboBox();
+            label1 = new Label();
+            label2 = new Label();
             SuspendLayout();
-            // 
-            // button3
-            // 
-            button3.Location = new Point(194, 453);
-            button3.Name = "button3";
-            button3.Size = new Size(75, 23);
-            button3.TabIndex = 14;
-            button3.Text = "button3";
-            button3.UseVisualStyleBackColor = true;
             // 
             // cmbBoxTipoUso
             // 
             cmbBoxTipoUso.ForeColor = SystemColors.WindowText;
             cmbBoxTipoUso.FormattingEnabled = true;
-            cmbBoxTipoUso.Items.AddRange(new object[] { "Doméstico", "Industrial", "Profesional" });
-            cmbBoxTipoUso.Location = new Point(483, 63);
+            cmbBoxTipoUso.Location = new Point(474, 66);
             cmbBoxTipoUso.MaxDropDownItems = 3;
             cmbBoxTipoUso.Name = "cmbBoxTipoUso";
             cmbBoxTipoUso.Size = new Size(121, 23);
             cmbBoxTipoUso.Sorted = true;
             cmbBoxTipoUso.TabIndex = 18;
-            cmbBoxTipoUso.Text = "Tipo de uso:";
             cmbBoxTipoUso.SelectedIndexChanged += cmbBoxTipoUso_SelectedIndexChanged;
             // 
             // cmbBoxConexion
             // 
             cmbBoxConexion.ForeColor = SystemColors.WindowText;
             cmbBoxConexion.FormattingEnabled = true;
-            cmbBoxConexion.Items.AddRange(new object[] { "Eléctrico", "Gas", "Multigas" });
-            cmbBoxConexion.Location = new Point(483, 155);
+            cmbBoxConexion.Location = new Point(474, 158);
             cmbBoxConexion.MaxDropDownItems = 3;
             cmbBoxConexion.Name = "cmbBoxConexion";
             cmbBoxConexion.Size = new Size(121, 23);
             cmbBoxConexion.Sorted = true;
             cmbBoxConexion.TabIndex = 19;
-            cmbBoxConexion.Text = "Tipo de conexión:";
             cmbBoxConexion.SelectedIndexChanged += cmbBoxConexion_SelectedIndexChanged;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Location = new Point(482, 31);
+            label1.Name = "label1";
+            label1.Size = new Size(117, 19);
+            label1.TabIndex = 20;
+            label1.Text = "Tipo De Uso:\r\n";
+            // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label2.Location = new Point(474, 113);
+            label2.Name = "label2";
+            label2.Size = new Size(162, 19);
+            label2.TabIndex = 21;
+            label2.Text = "Tipo De Conexión:\r\n";
             // 
             // FrmCocina
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
+            Controls.Add(label2);
+            Controls.Add(label1);
             Controls.Add(cmbBoxConexion);
             Controls.Add(cmbBoxTipoUso);
-            Controls.Add(button3);
             Name = "FrmCocina";
             Text = "FrmCocina";
-            Controls.SetChildIndex(button3, 0);
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(cmbBoxTipoUso, 0);
             Controls.SetChildIndex(cmbBoxConexion, 0);
+            Controls.SetChildIndex(label1, 0);
+            Controls.SetChildIndex(label2, 0);
             ResumeLayout(false);
             PerformLayout();
         }
 
         #endregion
-        private Button button3;
         private ComboBox cmbBoxTipoUso;
         private ComboBox cmbBoxConexion;
+        private Label label1;
+        private Label label2;
     }
 }

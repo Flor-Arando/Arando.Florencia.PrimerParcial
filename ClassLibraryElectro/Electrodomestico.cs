@@ -61,7 +61,7 @@ namespace Entidades //  ClassLibraryElectro
         }
         public override string ToString()
         {
-            return $"{this.nombre} - {this.precio} - {this.potencia}- {this.capacidad}";
+            return $"{this.nombre} - {this.precio} $";
         }
 
         // TODO: 2 métodos abstractos y 2 virutales.  

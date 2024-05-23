@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FrmElectroCRUD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+56d818db035e66863c099f27e0f0d5cc9bbfab5f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3031f4af3d3d35ebc440d9e89f582832d4a88d20")]
 [assembly: System.Reflection.AssemblyProductAttribute("FrmElectroCRUD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FrmElectroCRUD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

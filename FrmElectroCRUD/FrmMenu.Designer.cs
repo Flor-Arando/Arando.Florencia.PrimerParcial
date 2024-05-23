@@ -38,6 +38,7 @@
             guardarToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem1 = new ToolStripMenuItem();
             listBox2 = new ListBox();
+            label1 = new Label();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -65,6 +66,7 @@
             btnEditar.TabIndex = 1;
             btnEditar.Text = "Modificar";
             btnEditar.UseVisualStyleBackColor = false;
+            btnEditar.Click += btnEditar_Click;
             // 
             // btnEliminar
             // 
@@ -76,6 +78,7 @@
             btnEliminar.TabIndex = 2;
             btnEliminar.Text = "Eliminar";
             btnEliminar.UseVisualStyleBackColor = false;
+            btnEliminar.Click += btnEliminar_Click;
             // 
             // listBox1
             // 
@@ -90,7 +93,6 @@
             listBox1.Size = new Size(162, 164);
             listBox1.Sorted = true;
             listBox1.TabIndex = 3;
-            listBox1.SelectedIndexChanged += listBox1_SelectedIndexChanged;
             // 
             // btnDetalle
             // 
@@ -142,6 +144,18 @@
             listBox2.Name = "listBox2";
             listBox2.Size = new Size(307, 324);
             listBox2.TabIndex = 7;
+            listBox2.SelectedIndexChanged += listBox2_SelectedIndexChanged;
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.BackColor = SystemColors.Control;
+            label1.ForeColor = Color.Red;
+            label1.Location = new Point(342, 403);
+            label1.Name = "label1";
+            label1.Size = new Size(119, 15);
+            label1.TabIndex = 8;
+            label1.Text = "Cantidad Máxima: 14";
             // 
             // FrmMenu
             // 
@@ -149,6 +163,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 511);
+            Controls.Add(label1);
             Controls.Add(listBox2);
             Controls.Add(btnDetalle);
             Controls.Add(listBox1);
@@ -177,6 +192,7 @@
         private ToolStripMenuItem archivoToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
-        private ListBox listBox2;
+        public ListBox listBox2; // cambiar
+        private Label label1;
     }
 }

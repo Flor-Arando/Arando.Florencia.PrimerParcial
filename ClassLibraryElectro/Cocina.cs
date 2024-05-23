@@ -10,12 +10,18 @@ namespace Entidades
 {
     public class Cocina : Electrodomestico
     {
-       // private int cantidadQuemadores { get; set; }
-      //  private bool tieneHorno { get; set; }
+        // private int cantidadQuemadores { get; set; }
+        //  private bool tieneHorno { get; set; }
         private EtipoDeUso etipoDeUso { get; set; }
         private EtipoDeConexion etipoDeConexion { get; set; }
 
-    
+        
+        protected List<Electrodomestico> electrodomesticos;
+
+        public List<Electrodomestico> Electrodomesticos
+        {
+            get { return this.electrodomesticos;}
+        }
        
         public EtipoDeUso EtipoDeUso
         {
@@ -56,7 +62,7 @@ namespace Entidades
         // para el xml
         public override string ToString()
         {
-            return $"{base.ToString()} -{this.etipoDeConexion} conexion";
+            return $"Cocina: {base.ToString()}";
         }
     }
 }

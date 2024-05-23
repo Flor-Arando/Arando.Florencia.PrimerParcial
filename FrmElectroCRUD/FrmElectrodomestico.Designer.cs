@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            btnGuardar = new Button();
+            btnAceptar = new Button();
             lblNombre = new Label();
             txtNombre = new TextBox();
             LblPrecio = new Label();
@@ -37,17 +37,20 @@
             txtPotencia = new TextBox();
             txtCapacidad = new TextBox();
             lblCapacidad = new Label();
+            button1 = new Button();
             SuspendLayout();
             // 
-            // btnGuardar
+            // btnAceptar
             // 
-            btnGuardar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            btnGuardar.Location = new Point(51, 453);
-            btnGuardar.Name = "btnGuardar";
-            btnGuardar.Size = new Size(75, 23);
-            btnGuardar.TabIndex = 0;
-            btnGuardar.Text = "Guardar";
-            btnGuardar.UseVisualStyleBackColor = true;
+            btnAceptar.BackColor = Color.Silver;
+            btnAceptar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnAceptar.Location = new Point(103, 430);
+            btnAceptar.Name = "btnAceptar";
+            btnAceptar.Size = new Size(90, 31);
+            btnAceptar.TabIndex = 0;
+            btnAceptar.Text = "Aceptar\r\n";
+            btnAceptar.UseVisualStyleBackColor = false;
+            btnAceptar.Click += btnAceptar_Click;
             // 
             // lblNombre
             // 
@@ -121,11 +124,24 @@
             lblCapacidad.TabIndex = 9;
             lblCapacidad.Text = "Capacidad:";
             // 
+            // button1
+            // 
+            button1.BackColor = Color.Silver;
+            button1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            button1.Location = new Point(242, 430);
+            button1.Name = "button1";
+            button1.Size = new Size(90, 31);
+            button1.TabIndex = 10;
+            button1.Text = "Cancelar";
+            button1.UseVisualStyleBackColor = false;
+            button1.Click += button1_Click;
+            // 
             // FrmElectrodomestico
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(454, 530);
+            ClientSize = new Size(546, 555);
+            Controls.Add(button1);
             Controls.Add(lblCapacidad);
             Controls.Add(txtCapacidad);
             Controls.Add(txtPotencia);
@@ -134,7 +150,7 @@
             Controls.Add(LblPrecio);
             Controls.Add(txtNombre);
             Controls.Add(lblNombre);
-            Controls.Add(btnGuardar);
+            Controls.Add(btnAceptar);
             Font = new Font("Consolas", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
             Margin = new Padding(3, 2, 3, 2);
             Name = "FrmElectrodomestico";
@@ -147,14 +163,15 @@
 
         #endregion
 
-        private Button btnGuardar;
+        private Button btnAceptar;
         private Label lblNombre;
-        private TextBox txtNombre;
+        protected TextBox txtNombre;
         private Label LblPrecio;
-        private TextBox txtPrecio;
+        protected TextBox txtPrecio;
         private Label lblPotencia;
-        private TextBox txtPotencia;
-        private TextBox txtCapacidad;
+        protected TextBox txtPotencia;
+        protected TextBox txtCapacidad;
         private Label lblCapacidad;
+        private Button button1;
     }
 }
