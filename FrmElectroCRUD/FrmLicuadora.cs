@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Entidades;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,14 +13,43 @@ namespace FrmElectroCRUD
 {
     public partial class FrmLicuadora : FrmElectrodomestico
     {
-        private bool tienePulsador; // { get; set; }
-        private int CantNiveles; // { get; set; }
-
+        protected Licuadora licuadora;
+        public Licuadora Licuadora
+        {
+            get { return this.licuadora; }
+        }
         public FrmLicuadora()
         {
             InitializeComponent();
         }
 
-       
+        public FrmLicuadora(Licuadora lic) : this()
+        {
+            licuadora = lic;
+            this.txtNombre.Text = lic.nombre;
+            this.txtPrecio.Text = lic.precio.ToString();
+            this.txtPotencia.Text = lic.potencia.ToString();
+            this.txtCapacidad.Text = lic.capacidad.ToString();
+            this.checkBoxPulsador.Checked = false;
+
+        }
+        protected override void btnAceptar_Click(object sender, EventArgs e)
+        {
+            string nombre = this.txtNombre.Text;
+
+            double precio = double.Parse(this.txtPrecio.Text);
+
+            int potencia = int.Parse(this.txtPotencia.Text);
+
+            double capacidad = double.Parse(this.txtCapacidad.Text);
+
+            this.licuadora = new Licuadora(nombre, precio, potencia, capacidad, int.Parse(txtBoxNivelLicuadora.Text), checkBoxPulsador.Checked);
+
+            base.btnAceptar_Click(sender, e);
+        }
+
+
+
+
     }
 }

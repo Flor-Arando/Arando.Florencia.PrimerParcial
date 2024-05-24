@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Entidades;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,12 +13,41 @@ namespace FrmElectroCRUD
 {
     public partial class FrmTostadora : FrmElectrodomestico
     {
-        private bool tieneRanuras;
-        private int cantNiveles;
-
+        protected Tostadora tostadora;
+        public Tostadora Tostadora
+        {
+            get { return this.tostadora; }
+        }
         public FrmTostadora()
         {
             InitializeComponent();
         }
+
+        public FrmTostadora(Tostadora t) : this()
+        {
+            tostadora = t;
+            this.txtNombre.Text = t.nombre;
+            this.txtPrecio.Text = t.precio.ToString();
+            this.txtPotencia.Text = t.potencia.ToString();
+            this.txtCapacidad.Text = t.capacidad.ToString();
+            this.checkBoxRanuras.Checked = t.tieneRanuras;
+            this.txtBoxCantNiveles.Text = t.cantNiveles.ToString();
+        }
+
+        protected override void btnAceptar_Click(object sender, EventArgs e)
+        {
+            string nombre = this.txtNombre.Text;
+
+            double precio = double.Parse(this.txtPrecio.Text);
+
+            int potencia = int.Parse(this.txtPotencia.Text);
+
+            double capacidad = double.Parse(this.txtCapacidad.Text);
+
+            this.tostadora = new Tostadora(nombre, precio, potencia, capacidad, this.checkBoxRanuras.Checked, int.Parse(this.txtBoxCantNiveles.Text));
+
+            base.btnAceptar_Click(sender, e);   
+        }
+
     }
 }

@@ -97,17 +97,31 @@ namespace FrmElectroCRUD
                     case "Licuadora":
                         FrmLicuadora frmLicuadora = new FrmLicuadora();
                         frmLicuadora.ShowDialog();
-
-                        break;
+                        if (frmLicuadora.DialogResult == DialogResult.OK)
+                        {
+                            this.deposito += frmLicuadora.Licuadora;
+                            Actualizar();
+                        }
+                         break;
 
                     case "Microondas":
                         FrmMicroondas frmMicroondas = new FrmMicroondas();
                         frmMicroondas.ShowDialog();
+                        if (frmMicroondas.DialogResult == DialogResult.OK)
+                        {
+                            this.deposito += frmMicroondas.Microondas;
+                            Actualizar();
+                        }
                         break;
 
                     case "Tostadora":
                         FrmTostadora frmTostadora = new FrmTostadora();
                         frmTostadora.ShowDialog();
+                        if (frmTostadora.DialogResult == DialogResult.OK)
+                        {
+                            this.deposito += frmTostadora.Tostadora;
+                            Actualizar();
+                        }
                         break;
                 }
             }

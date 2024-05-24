@@ -8,10 +8,10 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public class Tostadora : Electrodomestico
+    public sealed class Tostadora : Electrodomestico
     {
         public bool tieneRanuras { get; set; } // puede descongelar()
-        public int cantNiveles { get; set; } // cantNiveles
+        public int cantNiveles { get; set; }
 
         public bool TieneRanuras
         {

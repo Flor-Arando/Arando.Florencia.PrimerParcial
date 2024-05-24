@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Entidades;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,11 +13,40 @@ namespace FrmElectroCRUD
 {
     public partial class FrmMicroondas : FrmElectrodomestico
     {
-        private bool tieneLuzInterior;
-        private bool grillElectrico;
+        protected Microondas microondas;
+        public Microondas Microondas
+        {
+            get { return this.microondas; }
+        }
         public FrmMicroondas()
         {
             InitializeComponent();
+        }
+
+        public FrmMicroondas(Microondas micro) : this ()
+        {
+            microondas = micro;
+            this.txtNombre.Text = micro.nombre;
+            this.txtPrecio.Text = micro.precio.ToString();
+            this.txtPotencia.Text = micro.potencia.ToString();
+            this.txtCapacidad.Text = micro.capacidad.ToString();
+            this.checkBoxTieneLuz.Checked = micro.tieneLuzInterior;
+            this.checkBoxGrill.Checked = micro.grillElectrico;
+        }
+
+        protected override void btnAceptar_Click(object sender, EventArgs e)
+        {
+            string nombre = this.txtNombre.Text;
+
+            double precio = double.Parse(this.txtPrecio.Text);
+
+            int potencia = int.Parse(this.txtPotencia.Text);
+
+            double capacidad = double.Parse(this.txtCapacidad.Text);
+
+            this.microondas = new Microondas(nombre, precio, potencia, capacidad, this.checkBoxTieneLuz.Checked, this.checkBoxGrill.Checked);
+
+            base.btnAceptar_Click(sender, e);
         }
     }
 }
