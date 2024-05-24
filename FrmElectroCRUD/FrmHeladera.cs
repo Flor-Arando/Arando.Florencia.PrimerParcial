@@ -1,4 +1,5 @@
-﻿using System;
+﻿using Entidades;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,9 +13,50 @@ namespace FrmElectroCRUD
 {
     public partial class FrmHeladera : FrmElectrodomestico
     {
+        protected Heladera heladera;
+        public Heladera Heladera
+        {
+            get { return this.heladera; }
+        }
+
+        public CheckBox GetCheckBoxDispenser()
+        {
+            return this.checkBoxDispenser;
+        }
+        
+        public CheckBox GetCheckBoxLuzI()
+        {
+            return this.checkBoxTieneLuz;
+        }
         public FrmHeladera()
         {
             InitializeComponent();
+        }
+
+        public FrmHeladera(Heladera hel) : this()
+        {
+            heladera = hel;
+            this.txtNombre.Text = hel.nombre;
+            this.txtPrecio.Text = hel.precio.ToString();
+            this.txtPotencia.Text = hel.potencia.ToString();
+            this.txtCapacidad.Text = hel.capacidad.ToString();
+            this.checkBoxDispenser.Checked = hel.tieneDispenserDeAgua;
+            this.checkBoxTieneLuz.Checked = hel.luzInterior;
+        }
+
+        protected override void btnAceptar_Click(object sender, EventArgs e)
+        {
+            string nombre = this.txtNombre.Text;
+
+            double precio = double.Parse(this.txtPrecio.Text);
+
+            int potencia = int.Parse(this.txtPotencia.Text);
+
+            double capacidad = double.Parse(this.txtCapacidad.Text);
+
+            this.heladera = new Heladera(nombre, precio, potencia, capacidad, this.checkBoxDispenser.Checked, this.checkBoxTieneLuz.Checked);
+
+            base.btnAceptar_Click(sender, e);
         }
     }
 }

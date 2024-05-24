@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             checkBoxTemporizador = new CheckBox();
-            checkBox1 = new CheckBox();
+            checkBoxLuz = new CheckBox();
             SuspendLayout();
             // 
             // checkBoxTemporizador
@@ -43,28 +43,32 @@
             checkBoxTemporizador.Text = "Temporizador";
             checkBoxTemporizador.UseVisualStyleBackColor = true;
             // 
-            // checkBox1
+            // checkBoxLuz
             // 
-            checkBox1.AutoSize = true;
-            checkBox1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            checkBox1.Location = new Point(483, 335);
-            checkBox1.Name = "checkBox1";
-            checkBox1.Size = new Size(136, 23);
-            checkBox1.TabIndex = 11;
-            checkBox1.Text = "Luz Interior";
-            checkBox1.UseVisualStyleBackColor = true;
+            checkBoxLuz.AutoSize = true;
+            checkBoxLuz.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxLuz.Location = new Point(483, 335);
+            checkBoxLuz.Name = "checkBoxLuz";
+            checkBoxLuz.Size = new Size(136, 23);
+            checkBoxLuz.TabIndex = 11;
+            checkBoxLuz.Text = "Luz Interior";
+            checkBoxLuz.UseVisualStyleBackColor = true;
             // 
             // FrmHorno
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(800, 450);
-            Controls.Add(checkBox1);
+            Controls.Add(checkBoxLuz);
             Controls.Add(checkBoxTemporizador);
             Name = "FrmHorno";
             Text = "FrmHorno";
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxTemporizador, 0);
-            Controls.SetChildIndex(checkBox1, 0);
+            Controls.SetChildIndex(checkBoxLuz, 0);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -72,6 +76,6 @@
         #endregion
 
         private CheckBox checkBoxTemporizador;
-        private CheckBox checkBox1;
+        private CheckBox checkBoxLuz;
     }
 }

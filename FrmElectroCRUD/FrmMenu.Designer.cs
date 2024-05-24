@@ -192,7 +192,7 @@
         private ToolStripMenuItem archivoToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
-        public ListBox listBox2; // cambiar
+        private ListBox listBox2; // cambiar
         private Label label1;
     }
 }

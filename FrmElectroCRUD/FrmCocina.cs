@@ -15,25 +15,35 @@ namespace FrmElectroCRUD
 {
     public partial class FrmCocina : FrmElectrodomestico
     {
-     
-        protected List<Electrodomestico> electros;
 
-        public List<Electrodomestico> Electros
-        {
-            get { return this.electros; }
-        }
+
         //+++++++++++++++++++++++++++++++++++++++++++++++++++++
+        private Deposito deposito;
 
-        protected Cocina miCocina;
-        public Cocina MiCocina
+        public Deposito Deposito
+        { 
+            get { return deposito; } set {  deposito = value; }
+        }   
+
+        protected Cocina cocina;
+        public Cocina Cocina
         {
-            get { return this.miCocina; }
+            get { return this.cocina; }
         }
         
+        public ComboBox GetComboBoxConex()
+        {
+            return this.cmbBoxConexion;
+        }
+
+        public ComboBox GetComboBoxUso()
+        {
+            return this.cmbBoxTipoUso;
+        }
+
         public FrmCocina()
         {
             InitializeComponent();
-            this.electros = new List<Electrodomestico>();
             foreach (EtipoDeConexion conexion in Enum.GetValues(typeof(EtipoDeConexion)))
             {
                 this.cmbBoxConexion.Items.Add(conexion);
@@ -45,7 +55,17 @@ namespace FrmElectroCRUD
                 this.cmbBoxTipoUso.Items.Add(uso);
             }
             this.cmbBoxTipoUso.SelectedItem = EtipoDeUso.Doméstico;
+        }
 
+        public FrmCocina(Cocina c) : this()
+        {
+            cocina = c;
+            this.txtNombre.Text = c.nombre;
+            this.txtPrecio.Text = c.precio.ToString();
+            this.txtPotencia.Text = c.potencia.ToString();
+            this.txtCapacidad.Text = c.capacidad.ToString();
+            this.cmbBoxTipoUso.SelectedItem = c.EtipoDeUso;
+            this.cmbBoxConexion.SelectedItem = c.EtipoDeConexion;
         }
 
         private void cmbBoxTipoUso_SelectedIndexChanged(object sender, EventArgs e)
@@ -73,9 +93,9 @@ namespace FrmElectroCRUD
             double capacidad = double.Parse(this.txtCapacidad.Text);
 
             // recuper info del textbox y luego generar un obj que desp se agrega al listado del formprinc
-            this.miCocina = new Cocina(nombre, capacidad, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem, (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
-            
-            
+            this.cocina = new Cocina(nombre, precio, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem, 
+                                        (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
+                        
             base.btnAceptar_Click(sender, e);
 
           // ((FrmMenu)Owner).listBox2.Items.Add(cocina);

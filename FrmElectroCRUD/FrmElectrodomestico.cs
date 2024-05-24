@@ -24,12 +24,11 @@ namespace FrmElectroCRUD
         protected virtual void btnAceptar_Click(object sender, EventArgs e)
         {
             this.DialogResult = DialogResult.OK;
-          // para checkbox es .Checked
         }
 
-        private void button1_Click(object sender, EventArgs e)
+        private void btnCancelar_Click(object sender, EventArgs e)
         {
-            this.DialogResult= DialogResult.Cancel; // mensajito?, no se quiso hacer virtual
+            this.DialogResult= DialogResult.Cancel;
         }
     }
 }

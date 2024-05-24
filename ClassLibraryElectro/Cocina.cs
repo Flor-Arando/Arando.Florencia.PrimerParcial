@@ -10,8 +10,6 @@ namespace Entidades
 {
     public class Cocina : Electrodomestico
     {
-        // private int cantidadQuemadores { get; set; }
-        //  private bool tieneHorno { get; set; }
         private EtipoDeUso etipoDeUso { get; set; }
         private EtipoDeConexion etipoDeConexion { get; set; }
 

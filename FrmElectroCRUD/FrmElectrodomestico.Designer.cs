@@ -37,7 +37,7 @@
             txtPotencia = new TextBox();
             txtCapacidad = new TextBox();
             lblCapacidad = new Label();
-            button1 = new Button();
+            btnCancelar = new Button();
             SuspendLayout();
             // 
             // btnAceptar
@@ -124,24 +124,24 @@
             lblCapacidad.TabIndex = 9;
             lblCapacidad.Text = "Capacidad:";
             // 
-            // button1
+            // btnCancelar
             // 
-            button1.BackColor = Color.Silver;
-            button1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            button1.Location = new Point(242, 430);
-            button1.Name = "button1";
-            button1.Size = new Size(90, 31);
-            button1.TabIndex = 10;
-            button1.Text = "Cancelar";
-            button1.UseVisualStyleBackColor = false;
-            button1.Click += button1_Click;
+            btnCancelar.BackColor = Color.Silver;
+            btnCancelar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnCancelar.Location = new Point(242, 430);
+            btnCancelar.Name = "btnCancelar";
+            btnCancelar.Size = new Size(90, 31);
+            btnCancelar.TabIndex = 10;
+            btnCancelar.Text = "Cancelar";
+            btnCancelar.UseVisualStyleBackColor = false;
+            btnCancelar.Click += btnCancelar_Click;
             // 
             // FrmElectrodomestico
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(546, 555);
-            Controls.Add(button1);
+            Controls.Add(btnCancelar);
             Controls.Add(lblCapacidad);
             Controls.Add(txtCapacidad);
             Controls.Add(txtPotencia);
@@ -172,6 +172,6 @@
         protected TextBox txtPotencia;
         protected TextBox txtCapacidad;
         private Label lblCapacidad;
-        private Button button1;
+        private Button btnCancelar;
     }
 }
