@@ -66,12 +66,16 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(688, 557);
             Controls.Add(txtBoxNivelLicuadora);
             Controls.Add(label1);
             Controls.Add(checkBoxPulsador);
             Name = "FrmLicuadora";
             Text = "FrmLicuadora";
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxPulsador, 0);
             Controls.SetChildIndex(label1, 0);
             Controls.SetChildIndex(txtBoxNivelLicuadora, 0);

@@ -67,12 +67,16 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(688, 557);
             Controls.Add(txtBoxCantNiveles);
             Controls.Add(checkBoxRanuras);
             Controls.Add(lblCantNivel);
             Name = "FrmTostadora";
             Text = "FrmTostadora";
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(lblCantNivel, 0);
             Controls.SetChildIndex(checkBoxRanuras, 0);
             Controls.SetChildIndex(txtBoxCantNiveles, 0);

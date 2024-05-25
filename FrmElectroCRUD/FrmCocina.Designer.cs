@@ -44,7 +44,7 @@
             cmbBoxTipoUso.Size = new Size(121, 23);
             cmbBoxTipoUso.Sorted = true;
             cmbBoxTipoUso.TabIndex = 18;
-            cmbBoxTipoUso.SelectedIndexChanged += cmbBoxTipoUso_SelectedIndexChanged;
+
             // 
             // cmbBoxConexion
             // 
@@ -56,7 +56,7 @@
             cmbBoxConexion.Size = new Size(121, 23);
             cmbBoxConexion.Sorted = true;
             cmbBoxConexion.TabIndex = 19;
-            cmbBoxConexion.SelectedIndexChanged += cmbBoxConexion_SelectedIndexChanged;
+
             // 
             // label1
             // 

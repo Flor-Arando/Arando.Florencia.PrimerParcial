@@ -34,7 +34,7 @@ public class Program
         // 2 veces horno y 3 heladeras      
         Console.WriteLine(deposito.Mostrar());
         /*
-               if( deposito == cocina)
+               if( deposito.inlude == cocina)
                {
                     Console.WriteLine("Esta");
                }

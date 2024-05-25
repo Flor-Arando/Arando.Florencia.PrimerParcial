@@ -44,26 +44,27 @@ namespace Entidades
         // adicion:---------------------------
         public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
         {
-            bool esta = false;          
-            if (deposito.electrodomesticos.Count < deposito.capacidad) 
-            {              
-                foreach (Electrodomestico item in deposito.electrodomesticos)
-                {                  
-                    if (item == electrodomestico)
-                    {
-                        esta = true;                    
-                        break;                        
-                    }
-                }
-                if(!esta)
-                {
-                    deposito.electrodomesticos.Add(electrodomestico);
-                }                     
-            }
-            else
+            bool esta = false;
+
+            if (deposito.electrodomesticos.Count == deposito.capacidad)
             {
                 Console.WriteLine("¡No se puede agregar más.!\n");
+                return deposito;
             }
+
+            foreach (Electrodomestico item in deposito.electrodomesticos)
+            {                  
+                if (item == electrodomestico)
+                {
+                    esta = true;                    
+                    break;                        
+                }
+            }
+            if(!esta)
+            {
+                deposito.electrodomesticos.Add(electrodomestico);
+            }                     
+                        
             return deposito;
         }
 
@@ -75,27 +76,7 @@ namespace Entidades
             return deposito;
         }
 
-        // validamos si está en la colección con ==:
-        public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
-        {
-            bool repetido = false;
-      
-            foreach (Electrodomestico item in deposito.electrodomesticos)
-            {
-                if (item == electrodomestico)
-                {
-                    repetido = true;
-                    Console.WriteLine("Está repetido");
-                    break;
-                }
-            }
-            return repetido;
-        }
         
-        public static bool operator !=(Deposito deposito, Electrodomestico electrodomestico)
-        {
-            return !(deposito == electrodomestico);
-        }
         public string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
@@ -113,11 +94,11 @@ namespace Entidades
         {
             return base.GetHashCode();
         }
-
+        /*
         public override bool Equals(object obj)
         {
             return base.Equals(obj);
-        }
+        }*/
 
         
     }

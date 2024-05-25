@@ -88,7 +88,23 @@ namespace Entidades //  ClassLibraryElectro
         /// </summary>
         public abstract string Operar();
 
-        
-     
+        // validamos si está en la colección con ==:
+        public static bool operator ==(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
+        {
+            return electrodomesticoA.Equals(electrodomesticoB); 
+        }
+
+        public override bool Equals(object obj)
+        {
+            Electrodomestico electrodomestico = obj as Electrodomestico;
+            return electrodomestico is not null && this.nombre  == electrodomestico.nombre;
+        }
+        public static bool operator !=(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
+        {
+            return !(electrodomesticoA == electrodomesticoB);
+        }
+
+
+
     }
 }

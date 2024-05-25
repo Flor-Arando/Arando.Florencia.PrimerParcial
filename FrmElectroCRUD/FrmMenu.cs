@@ -17,31 +17,26 @@ namespace FrmElectroCRUD
 {
     public partial class FrmMenu : Form
     {
+
         protected Deposito deposito;
-
-
-        //*+++++++++++++++++++++++++++++++++++++++++
-
         public Deposito Deposito
         {
             get { return deposito; }
             set { deposito = value; }
         }
 
-        protected List<Electrodomestico> electros;
-
-        public List<Electrodomestico> Electros
+        public ListBox GetListBoxAgregados()
         {
-            get { return this.electros; }
+            return this.listBox2;
         }
         public FrmMenu()
         {
-            InitializeComponent();
-            this.electros = new List<Electrodomestico>();
+            InitializeComponent();          
             this.StartPosition = FormStartPosition.CenterScreen;
-            this.deposito = new Deposito(10);
+            this.deposito = new Deposito(3);
         }
 
+        string mensaje = "No seleccionó ningún producto";
         private void btnCrear_Click(object sender, EventArgs e)
         {
             if (listBox1.SelectedIndex != -1)
@@ -52,24 +47,26 @@ namespace FrmElectroCRUD
                         FrmCocina frmCocina = new FrmCocina();
                         frmCocina.ShowDialog();
                         if (frmCocina.DialogResult == DialogResult.OK)
-                        {
-                            this.deposito.Electrodomesticos.Add(frmCocina.Cocina); // lo agregra ok pero si esta repetido lo agrega igual
-                            this.deposito += frmCocina.Cocina; 
-                            Actualizar();
-                            //this.listBox2.Items.Add(frmCocina.MiCocina.ToString());
+                        {                         
+                            this.deposito += frmCocina.Cocina;
+                            Actualizar();                         
                             MessageBox.Show($"{this.deposito.Mostrar()}");
+                            /*
+                            if(this.deposito.electrodomesticos.Contains(frmCocina.Cocina))
+                            {
+                                // un msjito de repetido. si usa auto ya estaria , y sino recorrer. metodo en deposito q haga eso.
+                                MessageBox.Show("Repetido");
+                            }*/
                         }
                         break;
 
                     case "Horno":
                         FrmHorno frmHorno = new FrmHorno();
                         frmHorno.ShowDialog();
-                        if(frmHorno.DialogResult == DialogResult.OK)
-                        {                            
-                            this.deposito += frmHorno.Horno;
-                            //this.deposito.Electrodomesticos.Add(frmHorno.Horno);
-                            Actualizar();
-                            //this.listBox2.Items.Add(frmCocina.MiCocina.ToString());
+                        if (frmHorno.DialogResult == DialogResult.OK)
+                        {
+                            this.deposito += frmHorno.Horno;                         
+                            Actualizar();                            
                             MessageBox.Show($"{this.deposito.Mostrar()}");
                         }
                         break;
@@ -102,7 +99,7 @@ namespace FrmElectroCRUD
                             this.deposito += frmLicuadora.Licuadora;
                             Actualizar();
                         }
-                         break;
+                        break;
 
                     case "Microondas":
                         FrmMicroondas frmMicroondas = new FrmMicroondas();
@@ -127,120 +124,151 @@ namespace FrmElectroCRUD
             }
             else
             {
-                MessageBox.Show("No seleccionó ningún producto ");
+                MessageBox.Show($"{mensaje}");
             }
 
         }
-
-
-
-        private void listBox2_SelectedIndexChanged(object sender, EventArgs e)
-        {
         
-        }
-
         private void btnEditar_Click(object sender, EventArgs e)
         {
-            int i = this.listBox2.SelectedIndex;
-            /*
-            if (i != -1)
-            {
-                FrmCocina frmCocina = new FrmCocina((Cocina)this.deposito.Electrodomesticos[i]);
-                frmCocina.ShowDialog();
-                if(frmCocina.ShowDialog() == DialogResult.OK)
-                {
-                    this.deposito.electrodomesticos[i] = frmCocina.Cocina;
-                    this.listBox2.Items.Clear();
-                    foreach (Cocina c in this.deposito.Electrodomesticos)
-                    {
-                        this.listBox2.Items.Add(c);
-                    }
-                }
+            int indice = this.listBox2.SelectedIndex;
 
-            }*/
-            
-            if (i != -1)
+            if (indice != -1)
             {
-                FrmHorno frmHorno = new FrmHorno((Horno)this.deposito.Electrodomesticos[i]);
-                frmHorno.ShowDialog();
-                if (frmHorno.ShowDialog() == DialogResult.OK)
+                switch (this.listBox2.SelectedItem)
                 {
-                    this.deposito.electrodomesticos[i] = frmHorno.Horno;
-                    this.listBox2.Items.Clear();
-                    foreach (Horno h in this.deposito.Electrodomesticos)
-                    {
-                        this.listBox2.Items.Add(h);
-                    }
-                }
+                    case HeladeraConFreezer:
+                        FrmHeladeraConFreezer frmHeladeraConFreezer = new FrmHeladeraConFreezer((HeladeraConFreezer)this.deposito.Electrodomesticos[indice]);
+                        frmHeladeraConFreezer.ShowDialog();
+                        if (frmHeladeraConFreezer.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmHeladeraConFreezer.HeladeraConFreezer;
+                            Actualizar();
+                        }
+                        break;
 
+                    case Horno:
+                        FrmHorno frmHorno = new FrmHorno((Horno)this.deposito.Electrodomesticos[indice]);
+                        frmHorno.ShowDialog();
+                        if (frmHorno.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmHorno.Horno;
+                            Actualizar();
+                        }
+                        break;
+
+                    case Cocina:
+                        FrmCocina frmCocina = new FrmCocina((Cocina)this.deposito.Electrodomesticos[indice]);
+                        frmCocina.ShowDialog();
+                        if (frmCocina.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmCocina.Cocina;
+                            Actualizar();
+                        }
+                        break;
+
+                    case Heladera:
+                        FrmHeladera frmHeladera = new FrmHeladera((Heladera)this.deposito.Electrodomesticos[indice]);
+                        frmHeladera.ShowDialog();
+                        if (frmHeladera.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmHeladera.Heladera;
+                            Actualizar();
+                        }
+                        break;
+
+                    case Microondas:
+                        FrmMicroondas frmMicroondas = new FrmMicroondas((Microondas)this.deposito.Electrodomesticos[indice]);
+                        frmMicroondas.ShowDialog();
+                        if (frmMicroondas.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmMicroondas.Microondas;
+                            Actualizar();
+                        }
+                        break;
+
+                    case Licuadora:
+                        FrmLicuadora frmLicuadora = new FrmLicuadora((Licuadora)this.deposito.Electrodomesticos[indice]);
+                        frmLicuadora.ShowDialog();
+                        if (frmLicuadora.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.electrodomesticos[indice] = frmLicuadora.Licuadora;
+                            Actualizar();
+                        }
+                        break;
+
+                    case Tostadora:
+                        FrmTostadora frmTostadora = new FrmTostadora((Tostadora)this.deposito.Electrodomesticos[indice]);
+                        frmTostadora.ShowDialog();
+                        if (frmTostadora.ShowDialog() == DialogResult.OK)
+                        {
+                            this.deposito.Electrodomesticos[indice] = frmTostadora.Tostadora;
+                            Actualizar();
+                        }
+                        break;
+                }
             }
             else
             {
-                MessageBox.Show("..");
-            }
-            /*
-            if (i != -1)
-            {
-                FrmHeladera frmHeladera= new FrmHeladera((Heladera)this.deposito.Electrodomesticos[i]);
-                frmHeladera.ShowDialog();
-                if (frmHeladera.ShowDialog() == DialogResult.OK)
-                {
-                    this.deposito.electrodomesticos[i] = frmHeladera.Heladera;
-                    this.listBox2.Items.Clear();
-                    foreach (Heladera heladera in this.deposito.Electrodomesticos)
-                    {
-                        this.listBox2.Items.Add(heladera);
-                       // MessageBox.Show($"editado: {this.deposito.Mostrar()}");
-                        MessageBox.Show($"editado: {frmHeladera.Heladera.Operar()}");
-                    }
-                }
-
-            }
-            else
-            {
-                MessageBox.Show("..");
-            }*/
-          
+                MessageBox.Show($"{mensaje}");
+            }           
         }
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             int itemSeleccionado = this.listBox2.SelectedIndex;
+            
             if (itemSeleccionado != -1)
             {
                 DialogResult result = MessageBox.Show("¿Desea eliminar?", "Eliminar producto", MessageBoxButtons.OKCancel);
 
                 if (result == DialogResult.OK)
                 {
-                    this.deposito.electrodomesticos.RemoveAt(itemSeleccionado);
-                   // this.deposito -= frmCocina.MiCocina;
-                    //ActualizarVisor();
-                    this.listBox2.Items.Clear();
-
-                    foreach(Electrodomestico c in this.deposito.Electrodomesticos)
-                    {
-                        this.listBox2.Items.Add(c);
-                        MessageBox.Show($"{this.deposito.Mostrar()}");
-                    }
+                    this.deposito.electrodomesticos.RemoveAt(itemSeleccionado);                  
+                    Actualizar();
                 }
             }
             else
             {
-                MessageBox.Show("No seleccionó ningún producto para eliminar");
+                MessageBox.Show($"{mensaje}");
             }
+
+            /* Ejemplo para sobrecarga de resta: sin usar el metodo RemoAt()
+            if (itemSeleccionado != -1)
+            {
+                FrmHeladera frmHeladera = new FrmHeladera((Heladera)this.deposito.Electrodomesticos[itemSeleccionado]);
+                frmHeladera.ShowDialog();
+                if (frmHeladera.ShowDialog() == DialogResult.OK)
+                {
+                    this.deposito -= frmHeladera.Heladera;
+                    Actualizar();
+                }
+            }*/
+           
         }
 
         public void Actualizar()
         {
             this.listBox2.Items.Clear();
-           /* foreach (Electrodomestico electro in this.electros)
-            {
-                this.listBox2.Items.Add(electro);
-            }*/
 
             foreach (Electrodomestico item in this.deposito.Electrodomesticos)
             {
                 this.listBox2.Items.Add(item);
+            }
+        }
+
+        private void btnDetalle_Click(object sender, EventArgs e)
+        {
+            if (this.listBox2.SelectedIndex != -1)
+            {
+                Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
+
+                FrmDetalles frmDetalles = new FrmDetalles(electro.Operar()+electro.Mostrar()+electro);
+                frmDetalles.Show();
+            }
+            else
+            {
+                MessageBox.Show($"{mensaje}");
             }
         }
     }

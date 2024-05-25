@@ -6,6 +6,7 @@ using System.Data;
 using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography.X509Certificates;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -16,15 +17,6 @@ namespace FrmElectroCRUD
 {
     public partial class FrmCocina : FrmElectrodomestico
     {
-
-
-        //+++++++++++++++++++++++++++++++++++++++++++++++++++++
-        private Deposito deposito;
-
-        public Deposito Deposito
-        { 
-            get { return deposito; } set {  deposito = value; }
-        }   
 
         protected Cocina cocina;
         public Cocina Cocina
@@ -69,20 +61,6 @@ namespace FrmElectroCRUD
             this.cmbBoxConexion.SelectedItem = c.EtipoDeConexion;
         }
 
-        private void cmbBoxTipoUso_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            
-            Debug.WriteLine($"Soy {this.cmbBoxTipoUso.SelectedItem}");
-
-        }
-
-        private void cmbBoxConexion_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            
-            Debug.WriteLine($"Soy {this.cmbBoxConexion.SelectedItem}");
-        }
-       
-
         //Si EsValido devuelve false, mostrar el MessageBox
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
@@ -96,15 +74,11 @@ namespace FrmElectroCRUD
 
                 double capacidad = double.Parse(this.txtCapacidad.Text);
 
-                // recuper info del textbox y luego generar un obj que desp se agrega al listado del formprinc
                 this.cocina = new Cocina(nombre, precio, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem,
                                             (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
 
-                base.btnAceptar_Click(sender, e);
-               // this.cocina.prender((EtipoDeConexion)this.cmbBoxConexion.SelectedItem); para form ver detalles coc y hor
+                base.btnAceptar_Click(sender, e);              
             }
-            
-
           // ((FrmMenu)Owner).listBox2.Items.Add(cocina);
         }
 

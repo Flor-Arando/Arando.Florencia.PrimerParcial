@@ -36,7 +36,7 @@ namespace FrmElectroCRUD
         }
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if (ValidarTextBoxes() == true)
+            if (ValidarTextBoxes() && ValidarNiveles())
             {
                 string nombre = this.txtNombre.Text;
 
@@ -50,8 +50,21 @@ namespace FrmElectroCRUD
 
                 base.btnAceptar_Click(sender, e);
                 
+            }           
+        }
+
+        public bool ValidarNiveles()
+        {
+            bool esValido = true;
+            int i;
+            string mensaje = "no puede estar vacío, ser un texto ó un número negativo.";
+
+            if ((!int.TryParse(txtBoxNivelLicuadora.Text, out i)) || int.Parse(txtBoxNivelLicuadora.Text) < 0)
+            {
+                MessageBox.Show($"Nivel {mensaje}");
+                esValido = false;
             }
-            
+            return esValido;
         }
 
 

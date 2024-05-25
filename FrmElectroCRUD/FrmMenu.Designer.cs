@@ -46,6 +46,7 @@
             // 
             btnCrear.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             btnCrear.BackColor = Color.FromArgb(0, 192, 0);
+            btnCrear.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnCrear.ForeColor = Color.Black;
             btnCrear.Location = new Point(70, 419);
             btnCrear.Margin = new Padding(3, 2, 3, 2);
@@ -59,6 +60,7 @@
             // btnEditar
             // 
             btnEditar.BackColor = Color.Orange;
+            btnEditar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnEditar.Location = new Point(610, 131);
             btnEditar.Margin = new Padding(3, 2, 3, 2);
             btnEditar.Name = "btnEditar";
@@ -71,6 +73,7 @@
             // btnEliminar
             // 
             btnEliminar.BackColor = Color.Red;
+            btnEliminar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnEliminar.Location = new Point(610, 203);
             btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
@@ -82,28 +85,30 @@
             // 
             // listBox1
             // 
-            listBox1.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             listBox1.ForeColor = SystemColors.InfoText;
             listBox1.FormattingEnabled = true;
-            listBox1.ItemHeight = 20;
+            listBox1.ItemHeight = 19;
             listBox1.Items.AddRange(new object[] { "Cocina", "Heladera con Freezer", "Heladera sin Freezer", "Horno", "Licuadora", "Microondas", "Tostadora" });
             listBox1.Location = new Point(48, 153);
             listBox1.Margin = new Padding(3, 2, 3, 2);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(162, 164);
+            listBox1.Size = new Size(162, 156);
             listBox1.Sorted = true;
             listBox1.TabIndex = 3;
             // 
             // btnDetalle
             // 
             btnDetalle.BackColor = Color.DodgerBlue;
+            btnDetalle.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnDetalle.Location = new Point(610, 283);
             btnDetalle.Margin = new Padding(3, 2, 3, 2);
             btnDetalle.Name = "btnDetalle";
             btnDetalle.Size = new Size(98, 34);
             btnDetalle.TabIndex = 4;
-            btnDetalle.Text = "Ver Producto";
+            btnDetalle.Text = "Detalle";
             btnDetalle.UseVisualStyleBackColor = false;
+            btnDetalle.Click += btnDetalle_Click;
             // 
             // menuStrip1
             // 
@@ -137,23 +142,23 @@
             // 
             // listBox2
             // 
-            listBox2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox2.Font = new Font("Consolas", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
             listBox2.FormattingEnabled = true;
-            listBox2.ItemHeight = 20;
+            listBox2.ItemHeight = 18;
             listBox2.Location = new Point(257, 62);
             listBox2.Name = "listBox2";
-            listBox2.Size = new Size(307, 324);
+            listBox2.Size = new Size(307, 310);
             listBox2.TabIndex = 7;
-            listBox2.SelectedIndexChanged += listBox2_SelectedIndexChanged;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.BackColor = SystemColors.Control;
+            label1.Font = new Font("Consolas", 9F, FontStyle.Regular, GraphicsUnit.Point);
             label1.ForeColor = Color.Red;
             label1.Location = new Point(342, 403);
             label1.Name = "label1";
-            label1.Size = new Size(119, 15);
+            label1.Size = new Size(140, 14);
             label1.TabIndex = 8;
             label1.Text = "Cantidad Máxima: 14";
             // 

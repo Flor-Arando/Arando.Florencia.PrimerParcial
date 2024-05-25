@@ -15,10 +15,10 @@ namespace FrmElectroCRUD
 {
     public partial class FrmElectrodomestico : Form
     {
-      
+
         public FrmElectrodomestico()
         {
-            InitializeComponent();          
+            InitializeComponent();
         }
 
         protected virtual void btnAceptar_Click(object sender, EventArgs e)
@@ -28,7 +28,7 @@ namespace FrmElectroCRUD
 
         private void btnCancelar_Click(object sender, EventArgs e)
         {
-            this.DialogResult= DialogResult.Cancel;
+            this.DialogResult = DialogResult.Cancel;
         }
 
         public bool ValidarTextBoxes()
@@ -49,7 +49,7 @@ namespace FrmElectroCRUD
             // Validar textBox2
             if ((!double.TryParse(txtPrecio.Text, out e)) || (double.IsNegative(double.Parse(txtPrecio.Text))))
             {
-               
+
                 MessageBox.Show($"Precio {mensaje}");
                 esValido = false;
             }

@@ -58,11 +58,15 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(688, 557);
             Controls.Add(checkBoxGrill);
             Controls.Add(checkBoxTieneLuz);
             Name = "FrmMicroondas";
             Text = "FrmMicroondas";
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxTieneLuz, 0);
             Controls.SetChildIndex(checkBoxGrill, 0);
             ResumeLayout(false);

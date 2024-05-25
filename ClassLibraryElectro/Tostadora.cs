@@ -10,8 +10,8 @@ namespace Entidades
 {
     public sealed class Tostadora : Electrodomestico
     {
-        public bool tieneRanuras { get; set; } // puede descongelar()
-        public int cantNiveles { get; set; }
+        private bool tieneRanuras { get; set; } // puede descongelar()
+        private int cantNiveles { get; set; }
 
         public bool TieneRanuras
         {

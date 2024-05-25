@@ -46,10 +46,14 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 450);
+            ClientSize = new Size(688, 557);
             Controls.Add(checkBoxFHielo);
             Name = "FrmHeladeraConFreezer";
             Text = "FrmHeladeraConFreezer";
+            Controls.SetChildIndex(txtNombre, 0);
+            Controls.SetChildIndex(txtPrecio, 0);
+            Controls.SetChildIndex(txtPotencia, 0);
+            Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxFHielo, 0);
             ResumeLayout(false);
             PerformLayout();

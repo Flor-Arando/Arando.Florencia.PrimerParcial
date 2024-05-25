@@ -49,7 +49,8 @@ namespace Entidades
             sb.Append(base.Mostrar());
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
-
+            sb.Append(Prender(this.etipoDeConexion));
+           
             return sb.ToString();
         }
 
@@ -60,7 +61,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.AppendLine($"Este producto prende solamente utilizando {etipoDeConexion}.");            
+            sb.AppendLine($"Este producto prende solamente \n utilizando {etipoDeConexion}.");            
             return sb.ToString();
         }
 

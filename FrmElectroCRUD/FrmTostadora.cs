@@ -30,13 +30,13 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = t.precio.ToString();
             this.txtPotencia.Text = t.potencia.ToString();
             this.txtCapacidad.Text = t.capacidad.ToString();
-            this.checkBoxRanuras.Checked = t.tieneRanuras;
-            this.txtBoxCantNiveles.Text = t.cantNiveles.ToString();
+            this.checkBoxRanuras.Checked = t.TieneRanuras;
+            this.txtBoxCantNiveles.Text = t.CantNiveles.ToString();
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if ( ValidarTextBoxes() == true)
+            if (ValidarTextBoxes() && ValidarNiveles())
             {
                 string nombre = this.txtNombre.Text;
 
@@ -50,6 +50,20 @@ namespace FrmElectroCRUD
 
                 base.btnAceptar_Click(sender, e);
             }               
+        }
+
+        public bool ValidarNiveles()
+        {
+            bool esValido = true;
+            int i;
+            string mensaje = "no puede estar vacío, ser un texto ó un número negativo.";
+
+            if ((!int.TryParse(txtBoxCantNiveles.Text, out i)) || int.Parse(txtBoxCantNiveles.Text) < 0)
+            {
+                MessageBox.Show($"Nivel {mensaje}");
+                esValido = false;
+            }
+            return esValido;
         }
     }
 }

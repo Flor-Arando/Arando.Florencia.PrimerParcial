@@ -140,7 +140,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(546, 555);
+            ClientSize = new Size(688, 557);
             Controls.Add(btnCancelar);
             Controls.Add(lblCapacidad);
             Controls.Add(txtCapacidad);
