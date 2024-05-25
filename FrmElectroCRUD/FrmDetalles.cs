@@ -37,30 +37,6 @@ namespace FrmElectroCRUD
             this.richTextBoxDetalles.Text = detalle;
         }
 
-
-        private void listBoxDetalles_SelectedIndexChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btnRegresar_Click(object sender, EventArgs e)
-        {
-            this.Close();
-
-        }
-
-        private void richTextBoxDetalles_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-
-
-
-
-
-
-
         //  ((FrmMenu)Owner).GetListBoxAgregados();
     }
 }

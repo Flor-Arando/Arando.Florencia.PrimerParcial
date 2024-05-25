@@ -179,6 +179,7 @@
             MainMenuStrip = menuStrip1;
             MaximizeBox = false;
             Name = "FrmMenu";
+            StartPosition = FormStartPosition.CenterScreen;
             Text = "Gestión de Electrodomésticos";
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();

@@ -38,7 +38,7 @@ namespace Entidades //  ClassLibraryElectro
             get { return this.potencia; }
             set
             {
-                if ((value > 0) && (value < 5000))
+                if (value > 0)
                 {
                     this.potencia = value;
                 }             
@@ -49,7 +49,7 @@ namespace Entidades //  ClassLibraryElectro
             get { return this.capacidad; }
             set
             {
-                if ((value > 0) && (value < 2000))
+                if (value > 0)
                 {
                     this.capacidad = value;
                 }               
@@ -88,20 +88,30 @@ namespace Entidades //  ClassLibraryElectro
         /// </summary>
         public abstract string Operar();
 
-        // validamos si está en la colección con ==:
+      
+        /// <summary>
+        /// valida si está en la colección con el operadpr ==, !=
+        /// </summary>
+        /// <param name="electrodomesticoA"></param>
+        /// <param name="electrodomesticoB"></param>
+        /// <returns></returns>
         public static bool operator ==(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
         {
             return electrodomesticoA.Equals(electrodomesticoB); 
-        }
-
-        public override bool Equals(object obj)
-        {
-            Electrodomestico electrodomestico = obj as Electrodomestico;
-            return electrodomestico is not null && this.nombre  == electrodomestico.nombre;
-        }
+        }      
         public static bool operator !=(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
         {
             return !(electrodomesticoA == electrodomesticoB);
+        }
+        /// <summary>
+        /// Compara la instancia de dos objetos para saber si son iguales 
+        /// </summary>
+        /// <param name="obj"></param>
+        /// <returns></returns>
+        public override bool Equals(object obj)
+        {
+            Electrodomestico electrodomestico = obj as Electrodomestico;
+            return electrodomestico is not null && this.nombre == electrodomestico.nombre;
         }
 
 

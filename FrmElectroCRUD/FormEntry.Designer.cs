@@ -37,9 +37,10 @@
             // 
             // btnLogin
             // 
-            btnLogin.Location = new Point(324, 275);
+            btnLogin.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnLogin.Location = new Point(55, 333);
             btnLogin.Name = "btnLogin";
-            btnLogin.Size = new Size(239, 27);
+            btnLogin.Size = new Size(239, 30);
             btnLogin.TabIndex = 0;
             btnLogin.Text = "LOGIN";
             btnLogin.UseVisualStyleBackColor = true;
@@ -48,18 +49,20 @@
             // labelEmail
             // 
             labelEmail.AutoSize = true;
-            labelEmail.Location = new Point(324, 47);
+            labelEmail.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            labelEmail.Location = new Point(55, 47);
             labelEmail.Name = "labelEmail";
-            labelEmail.Size = new Size(47, 15);
+            labelEmail.Size = new Size(61, 21);
             labelEmail.TabIndex = 1;
             labelEmail.Text = "E-mail :";
             // 
             // textBoxPass
             // 
             textBoxPass.BackColor = SystemColors.Window;
-            textBoxPass.Location = new Point(324, 181);
+            textBoxPass.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            textBoxPass.Location = new Point(55, 213);
             textBoxPass.Name = "textBoxPass";
-            textBoxPass.Size = new Size(239, 23);
+            textBoxPass.Size = new Size(239, 29);
             textBoxPass.TabIndex = 3;
             textBoxPass.Text = "12345678";
             textBoxPass.TextChanged += textBoxPass_TextChanged;
@@ -67,18 +70,20 @@
             // labelPassword
             // 
             labelPassword.AutoSize = true;
-            labelPassword.Location = new Point(324, 137);
+            labelPassword.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            labelPassword.Location = new Point(55, 168);
             labelPassword.Name = "labelPassword";
-            labelPassword.Size = new Size(63, 15);
+            labelPassword.Size = new Size(83, 21);
             labelPassword.TabIndex = 4;
             labelPassword.Text = "Password :";
             // 
             // txtBoxCorreo
             // 
             txtBoxCorreo.BackColor = SystemColors.Window;
-            txtBoxCorreo.Location = new Point(324, 85);
+            txtBoxCorreo.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxCorreo.Location = new Point(55, 93);
             txtBoxCorreo.Name = "txtBoxCorreo";
-            txtBoxCorreo.Size = new Size(239, 23);
+            txtBoxCorreo.Size = new Size(239, 29);
             txtBoxCorreo.TabIndex = 5;
             txtBoxCorreo.Text = "admin@admin.com";
             txtBoxCorreo.TextChanged += txtBoxCorreo_TextChanged;
@@ -87,14 +92,15 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(898, 389);
+            ClientSize = new Size(351, 419);
             Controls.Add(txtBoxCorreo);
             Controls.Add(labelPassword);
             Controls.Add(textBoxPass);
             Controls.Add(labelEmail);
             Controls.Add(btnLogin);
             Name = "FormEntry";
-            Text = "Form1";
+            ShowIcon = false;
+            StartPosition = FormStartPosition.CenterScreen;
             Load += FormEntry_Load;
             ResumeLayout(false);
             PerformLayout();

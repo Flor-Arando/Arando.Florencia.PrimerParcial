@@ -8,7 +8,7 @@ namespace Entidades
 {
     public class HeladeraConFreezer : Heladera
     {
-        public bool fabricaHielo { get; set; }
+        private bool fabricaHielo { get; set; }
         public bool FabricaHielo
         {
             get { return this.fabricaHielo;}

@@ -8,8 +8,8 @@ namespace Entidades
 {
     public class Horno : Cocina
     {
-        public bool temporizador { get; set; }
-        public bool luzInterior { get; set; }
+        private bool temporizador { get; set; }
+        private bool luzInterior { get; set; }
         public Horno() { }
 
         public bool Temporizador

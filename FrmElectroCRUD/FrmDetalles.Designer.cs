@@ -29,7 +29,6 @@
         private void InitializeComponent()
         {
             label1 = new Label();
-            btnRegresar = new Button();
             richTextBoxDetalles = new RichTextBox();
             SuspendLayout();
             // 
@@ -43,25 +42,13 @@
             label1.TabIndex = 1;
             label1.Text = "INFORMACIÓN DEL PRODUCTO";
             // 
-            // btnRegresar
-            // 
-            btnRegresar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            btnRegresar.Location = new Point(236, 475);
-            btnRegresar.Name = "btnRegresar";
-            btnRegresar.Size = new Size(153, 32);
-            btnRegresar.TabIndex = 2;
-            btnRegresar.Text = "Volver a Menú";
-            btnRegresar.UseVisualStyleBackColor = true;
-            btnRegresar.Click += btnRegresar_Click;
-            // 
             // richTextBoxDetalles
             // 
             richTextBoxDetalles.Location = new Point(66, 78);
             richTextBoxDetalles.Name = "richTextBoxDetalles";
-            richTextBoxDetalles.Size = new Size(537, 351);
+            richTextBoxDetalles.Size = new Size(537, 387);
             richTextBoxDetalles.TabIndex = 5;
             richTextBoxDetalles.Text = "";
-            richTextBoxDetalles.TextChanged += richTextBoxDetalles_TextChanged;
             // 
             // FrmDetalles
             // 
@@ -69,7 +56,6 @@
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
             Controls.Add(richTextBoxDetalles);
-            Controls.Add(btnRegresar);
             Controls.Add(label1);
             MinimizeBox = false;
             Name = "FrmDetalles";
@@ -81,7 +67,6 @@
 
         #endregion
         private Label label1;
-        private Button btnRegresar;
         private RichTextBox richTextBoxDetalles;
     }
 }

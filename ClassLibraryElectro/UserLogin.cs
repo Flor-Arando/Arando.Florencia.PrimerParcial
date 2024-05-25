@@ -4,7 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 
-namespace Entidades //  ClassLibraryElectro
+namespace Entidades
 {
     public class UserLogin
     {
@@ -28,7 +28,7 @@ namespace Entidades //  ClassLibraryElectro
 
         public string Mostrar()
         {
-            return $"{this.apellido} - {this.nombre} - {this.legajo} - {this.correo}- {this.clave} - {this.perfil}";
+            return $"{this.apellido} - {this.nombre} - {this.legajo} - {this.correo} - {this.perfil}";
         }
 
         // Sobrecargas que se validan por correo y clave del usuario ingresado
