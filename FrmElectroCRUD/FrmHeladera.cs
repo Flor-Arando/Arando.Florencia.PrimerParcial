@@ -46,17 +46,22 @@ namespace FrmElectroCRUD
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            string nombre = this.txtNombre.Text;
+            if (ValidarTextBoxes() == true) 
+            {
+                string nombre = this.txtNombre.Text;
 
-            double precio = double.Parse(this.txtPrecio.Text);
+                double precio = double.Parse(this.txtPrecio.Text);
 
-            int potencia = int.Parse(this.txtPotencia.Text);
+                int potencia = int.Parse(this.txtPotencia.Text);
 
-            double capacidad = double.Parse(this.txtCapacidad.Text);
+                double capacidad = double.Parse(this.txtCapacidad.Text);
 
-            this.heladera = new Heladera(nombre, precio, potencia, capacidad, this.checkBoxDispenser.Checked, this.checkBoxTieneLuz.Checked);
+                this.heladera = new Heladera(nombre, precio, potencia, capacidad, this.checkBoxDispenser.Checked, this.checkBoxTieneLuz.Checked);
 
-            base.btnAceptar_Click(sender, e);
+                base.btnAceptar_Click(sender, e);
+            }
+
+            
         }
     }
 }

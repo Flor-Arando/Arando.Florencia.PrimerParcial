@@ -63,6 +63,7 @@
             Controls.Add(checkBoxTemporizador);
             Name = "FrmHorno";
             Text = "FrmHorno";
+            Load += FrmHorno_Load;
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

@@ -24,17 +24,36 @@ namespace Entidades //  ClassLibraryElectro
         public double Precio
         {
             get { return this.precio; }
-            set { this.precio = value; }
+            set
+            {
+                if (value > 0)
+                {
+                    this.precio = value;
+                }
+                
+            }
         }
         public int Potencia
         {
             get { return this.potencia; }
-            set { this.potencia = value; } 
+            set
+            {
+                if ((value > 0) && (value < 5000))
+                {
+                    this.potencia = value;
+                }             
+            } 
         }
         public double Capacidad
         {
             get { return this.capacidad; }
-            set { this.capacidad = value; }
+            set
+            {
+                if ((value > 0) && (value < 2000))
+                {
+                    this.capacidad = value;
+                }               
+            }
         }
         public Electrodomestico() { }
 
@@ -53,9 +72,9 @@ namespace Entidades //  ClassLibraryElectro
             StringBuilder sb = new StringBuilder();
 
             sb.AppendLine("Nombre:" + this.nombre);
-            sb.AppendLine("Precio:" + this.precio);
-            sb.AppendLine("Potencia:" + this.potencia);
-            sb.AppendLine("Capacidad:" + this.capacidad);
+            sb.AppendLine($"Precio: {this.precio} $");
+            sb.AppendLine($"Potencia: {this.potencia} Watts");
+            sb.AppendLine($"Capacidad: {this.capacidad} Litros");
            
             return sb.ToString();
         }

@@ -24,13 +24,14 @@ namespace Entidades
         public EtipoDeUso EtipoDeUso
         {
             get { return this.etipoDeUso; }
-            set { this.etipoDeUso = value; }
+            
+            
         }
 
         public EtipoDeConexion EtipoDeConexion
         {
             get { return this.etipoDeConexion; }
-            set { this.etipoDeConexion = value; }
+            
         }
         public Cocina() { }
 

@@ -11,6 +11,7 @@ using System.Threading.Tasks;
 using System.Windows.Forms;
 using System.Xml.Linq;
 
+
 namespace FrmElectroCRUD
 {
     public partial class FrmCocina : FrmElectrodomestico
@@ -80,26 +81,37 @@ namespace FrmElectroCRUD
             
             Debug.WriteLine($"Soy {this.cmbBoxConexion.SelectedItem}");
         }
+       
 
+        //Si EsValido devuelve false, mostrar el MessageBox
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
+            if (ValidarTextBoxes() == true)
+            {
+                string nombre = this.txtNombre.Text;
 
-            string nombre = this.txtNombre.Text;
+                double precio = double.Parse(this.txtPrecio.Text);
 
-            double precio = double.Parse(this.txtPrecio.Text);
+                int potencia = int.Parse(this.txtPotencia.Text);
 
-            int potencia = int.Parse(this.txtPotencia.Text);
+                double capacidad = double.Parse(this.txtCapacidad.Text);
 
-            double capacidad = double.Parse(this.txtCapacidad.Text);
+                // recuper info del textbox y luego generar un obj que desp se agrega al listado del formprinc
+                this.cocina = new Cocina(nombre, precio, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem,
+                                            (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
 
-            // recuper info del textbox y luego generar un obj que desp se agrega al listado del formprinc
-            this.cocina = new Cocina(nombre, precio, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem, 
-                                        (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
-                        
-            base.btnAceptar_Click(sender, e);
+                base.btnAceptar_Click(sender, e);
+            }
+            
 
           // ((FrmMenu)Owner).listBox2.Items.Add(cocina);
         }
-    }
+
+       
+       
+
+
+
+}
 }
 
