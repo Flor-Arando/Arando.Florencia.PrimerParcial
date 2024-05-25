@@ -47,5 +47,22 @@ namespace Entidades
             sb.AppendLine("Funcionalidad: Congelar ");
             return sb.ToString();
         }
+
+        public override string Operar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio} con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima de {this.capacidad} Lts. También puede contener: ");
+            if (this.fabricaHielo)
+            {
+                sb.AppendLine("Fabrica hielo: SI");
+            }
+            else
+            {
+                sb.AppendLine("Fabrica hielo: NO");
+            }
+            return sb.ToString();
+        }
     }
 }

@@ -83,15 +83,12 @@ namespace Entidades //  ClassLibraryElectro
             return $"{this.nombre} - {this.precio} $";
         }
 
-        // TODO: 2 métodos abstractos y 2 virutales.  
-        /* 
-        public void Encender() // ej: nombreProd enciende utilizando electricidad, nombreProd prende utilizando gas.  
-        {           
-        }
+        /// <summary>
+        /// Método abstracto que debe ser implementado por todas las clases derivadas.
+        /// </summary>
+        public abstract string Operar();
 
-        public void Apagar()
-        {
-
-        }*/
+        
+     
     }
 }

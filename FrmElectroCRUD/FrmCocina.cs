@@ -101,6 +101,7 @@ namespace FrmElectroCRUD
                                             (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
 
                 base.btnAceptar_Click(sender, e);
+               // this.cocina.prender((EtipoDeConexion)this.cmbBoxConexion.SelectedItem); para form ver detalles coc y hor
             }
             
 

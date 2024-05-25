@@ -40,8 +40,8 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = hel.precio.ToString();
             this.txtPotencia.Text = hel.potencia.ToString();
             this.txtCapacidad.Text = hel.capacidad.ToString();
-            this.checkBoxDispenser.Checked = hel.tieneDispenserDeAgua;
-            this.checkBoxTieneLuz.Checked = hel.luzInterior;
+            this.checkBoxDispenser.Checked = hel.TieneDispenserDeAgua;
+            this.checkBoxTieneLuz.Checked = hel.LuzInterior;
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)

@@ -10,8 +10,8 @@ namespace Entidades
 {
     public class Microondas : Electrodomestico
     {
-        public bool tieneLuzInterior { get; set; }
-        public bool grillElectrico { get; set; }
+        private bool tieneLuzInterior { get; set; }
+        private bool grillElectrico { get; set; }
 
         public bool TieneLuzInterior
         {
@@ -40,10 +40,37 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
-            sb.AppendLine("Tiene Luz Interior:" + this.tieneLuzInterior);
-            sb.AppendLine("Tiene Grill Electrico:" + this.grillElectrico);
+            sb.AppendLine("Tiene Luz Interior:" + this.TieneLuzInterior);
+            sb.AppendLine("Tiene Grill Eléctrico:" + this.GrillElectrico);
 
             return sb.ToString();
+        }
+
+        public override string Operar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio}$ con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima de {this.capacidad} Lts. Puede contener: ");
+            if (this.TieneLuzInterior)
+            {
+                sb.AppendLine("Luz Interior: SI");
+            }
+            else
+            {
+                sb.AppendLine("Luz Interior: NO");
+            }
+            if (this.GrillElectrico)
+            {
+                sb.AppendLine("Grill Eléctrico: SI");
+            }
+            else
+            {
+                sb.AppendLine("Grill Eléctrico: NO");
+            }
+
+            return sb.ToString();
+
         }
 
         public void Calentar() { } // TODO: definir su ubicación

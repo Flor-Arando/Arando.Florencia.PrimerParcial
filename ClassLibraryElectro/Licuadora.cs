@@ -10,8 +10,8 @@ namespace Entidades
 {
     public class Licuadora : Electrodomestico
     {
-        public bool tienePulsador { get; set; }
-        public int CantNiveles { get; set; } 
+        private bool tienePulsador { get; set; }
+        private int cantNiveles { get; set; } 
 
         public bool TienePulsador
         {
@@ -19,10 +19,10 @@ namespace Entidades
             set { this.tienePulsador = value; }
         }
 
-        public int Nivel
+        public int CantNiveles
         {
-            get { return this.CantNiveles; }
-            set { this.CantNiveles = value; }
+            get { return this.cantNiveles; }
+            set { this.cantNiveles = value; }
         }
         
         public Licuadora() { }
@@ -30,7 +30,7 @@ namespace Entidades
         public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
         {
            this.tienePulsador = tienePulsador;
-           this.CantNiveles = nivel;
+           this.cantNiveles = nivel;
         }
 
 
@@ -39,11 +39,33 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar()); // reutiliza el metodo de padre
-            sb.AppendLine("Tiene Pulsador:" + this.tienePulsador);
+            sb.AppendLine("Tiene Pulsador:" + this.TienePulsador);
             sb.AppendLine("Nivel:" + this.CantNiveles);
 
             return sb.ToString();
         }
+
+        public override string Operar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio}$ con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima de {this.capacidad} Lts. Puede incluir: ");
+            sb.AppendLine($"Cantidad De Niveles: {this.CantNiveles}");
+            if (this.tienePulsador)
+            {
+                sb.AppendLine("Pulsador: SI");
+            }
+            else
+            {
+                sb.AppendLine("Pulsador: NO");
+            }
+            
+            return sb.ToString();
+
+        }
+
+
 
         // TODO: crear enum A+ A++ A+++ para metodo
         public void Picar() { }

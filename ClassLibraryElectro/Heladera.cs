@@ -11,9 +11,8 @@ namespace Entidades
 {
     public class Heladera : Electrodomestico
     {
-      //  public bool tieneCongelador  { get; set; }
-        public bool tieneDispenserDeAgua { get; set; }
-        public bool luzInterior { get; set; }
+        private bool tieneDispenserDeAgua { get; set; }
+        private bool luzInterior { get; set; }
       
         public bool TieneDispenserDeAgua
         {
@@ -40,17 +39,52 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
-            sb.AppendLine("Contiene Dispenser De Agua: " + this.tieneDispenserDeAgua);
-            sb.AppendLine("Contiene Luz Interior: " + this.luzInterior);
-           
+            if (this.tieneDispenserDeAgua)
+            {
+                sb.AppendLine("Dispenser De Agua: SI");
+            }
+            else
+            {
+                sb.AppendLine("Dispenser De Agua: NO");
+            }
+            if (this.luzInterior)
+            {
+                sb.AppendLine("Contiene Luz Interior: SI");
+            }
+            else
+            {
+                sb.AppendLine("Contiene Luz Interior: NO");
+            }
+
             return sb.ToString();
         }
 
-        public string Enfriar() // TODO: sobrecargar método ?
-        {
-            StringBuilder stringBuilder = new StringBuilder();
-            stringBuilder.AppendLine("Funcionalidad: Enfriar ");
-            return stringBuilder.ToString();
+        public override string Operar() // ok
+        {           
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio}$ con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima de {this.capacidad} Lts. También puede contener: ");
+
+            if (this.tieneDispenserDeAgua)
+            {
+                sb.AppendLine("Dispenser De Agua: SI");
+            }
+            else
+            {
+                sb.AppendLine("Dispenser De Agua: NO");
+            }
+            if (this.luzInterior)
+            {
+                sb.AppendLine("Luz Interior: SI");
+            }
+            else
+            {
+                sb.AppendLine("Luz Interior: NO");
+            }
+
+            return sb.ToString();
         }
+    
     }
 }

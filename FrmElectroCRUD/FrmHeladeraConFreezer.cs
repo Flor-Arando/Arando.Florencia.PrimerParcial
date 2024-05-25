@@ -31,8 +31,8 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = heladeraFreezer.precio.ToString();
             this.txtPotencia.Text = heladeraFreezer.potencia.ToString();
             this.txtCapacidad.Text = heladeraFreezer.capacidad.ToString();
-            this.GetCheckBoxDispenser().Checked = heladeraFreezer.tieneDispenserDeAgua;
-            this.GetCheckBoxDispenser().Checked = heladeraFreezer.luzInterior;
+            this.GetCheckBoxDispenser().Checked = heladeraFreezer.TieneDispenserDeAgua;
+            this.GetCheckBoxDispenser().Checked = heladeraFreezer.LuzInterior;
             this.checkBoxFHielo.Checked = heladeraFreezer.FabricaHielo;
         }
 

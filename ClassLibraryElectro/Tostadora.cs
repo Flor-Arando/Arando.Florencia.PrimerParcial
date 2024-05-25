@@ -19,7 +19,7 @@ namespace Entidades
             set { this.tieneRanuras = value;}
         }
 
-        public int Nivel
+        public int CantNiveles
         {
             get { return this.cantNiveles;}
             set { this.cantNiveles = value;}
@@ -41,6 +41,25 @@ namespace Entidades
             sb.AppendLine("Cantidad De Niveles: " + this.cantNiveles);
 
             return sb.ToString();
+        }
+        public override string Operar() // arrelgar 
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio}$ con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima de {this.capacidad} Lts. Puede contener:");
+            sb.AppendLine($"Cantidad De Niveles: {this.cantNiveles}");
+            if (this.tieneRanuras)
+            {
+                sb.AppendLine("Ranuras: SI");
+            }
+            else
+            {
+                sb.AppendLine("Ranuras: NO");
+            }
+          
+            return sb.ToString();
+
         }
 
         public void Tostar() { }

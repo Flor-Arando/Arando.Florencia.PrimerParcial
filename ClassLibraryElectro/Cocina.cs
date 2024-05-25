@@ -55,13 +55,36 @@ namespace Entidades
 
         // TODO: podrían ser virtuales para horno y sino sobre cargados.
         public void calentar() { }
-        public void cocer() { }
 
+        public string Prender(EtipoDeConexion etipoDeConexion) 
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.AppendLine($"Este producto prende solamente utilizando {etipoDeConexion}.");            
+            return sb.ToString();
+        }
+
+        
 
         // para el xml
         public override string ToString()
         {
-            return $"Cocina: {base.ToString()}";
+            return $"{base.ToString()}";
         }
+
+        /// <summary>
+        /// Implementación del método abstracto operar().
+        /// </summary>
+        /// <returns></returns>
+        public override string Operar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio} con una potencia de {this.potencia}" +
+                $" Watts con capacidad máxima son {this.capacidad} Lts y para uso {this.etipoDeUso}.");    
+
+            return sb.ToString();
+        }
+
     }
 }

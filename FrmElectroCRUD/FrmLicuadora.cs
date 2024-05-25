@@ -30,6 +30,7 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = lic.precio.ToString();
             this.txtPotencia.Text = lic.potencia.ToString();
             this.txtCapacidad.Text = lic.capacidad.ToString();
+            this.txtBoxNivelLicuadora.Text = lic.CantNiveles.ToString();
             this.checkBoxPulsador.Checked = false;
 
         }
@@ -48,6 +49,7 @@ namespace FrmElectroCRUD
                 this.licuadora = new Licuadora(nombre, precio, potencia, capacidad, int.Parse(txtBoxNivelLicuadora.Text), checkBoxPulsador.Checked);
 
                 base.btnAceptar_Click(sender, e);
+                
             }
             
         }

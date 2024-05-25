@@ -158,7 +158,7 @@ namespace FrmElectroCRUD
                 }
 
             }*/
-            /*
+            
             if (i != -1)
             {
                 FrmHorno frmHorno = new FrmHorno((Horno)this.deposito.Electrodomesticos[i]);
@@ -167,9 +167,9 @@ namespace FrmElectroCRUD
                 {
                     this.deposito.electrodomesticos[i] = frmHorno.Horno;
                     this.listBox2.Items.Clear();
-                    foreach (Cocina c in this.deposito.Electrodomesticos) en horno!
+                    foreach (Horno h in this.deposito.Electrodomesticos)
                     {
-                        this.listBox2.Items.Add(c);
+                        this.listBox2.Items.Add(h);
                     }
                 }
 
@@ -177,8 +177,8 @@ namespace FrmElectroCRUD
             else
             {
                 MessageBox.Show("..");
-            }*/
-
+            }
+            /*
             if (i != -1)
             {
                 FrmHeladera frmHeladera= new FrmHeladera((Heladera)this.deposito.Electrodomesticos[i]);
@@ -190,7 +190,8 @@ namespace FrmElectroCRUD
                     foreach (Heladera heladera in this.deposito.Electrodomesticos)
                     {
                         this.listBox2.Items.Add(heladera);
-                        MessageBox.Show($"editado: {this.deposito.Mostrar()}");
+                       // MessageBox.Show($"editado: {this.deposito.Mostrar()}");
+                        MessageBox.Show($"editado: {frmHeladera.Heladera.Operar()}");
                     }
                 }
 
@@ -198,7 +199,7 @@ namespace FrmElectroCRUD
             else
             {
                 MessageBox.Show("..");
-            }
+            }*/
           
         }
 

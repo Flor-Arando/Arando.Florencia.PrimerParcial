@@ -30,8 +30,8 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = micro.precio.ToString();
             this.txtPotencia.Text = micro.potencia.ToString();
             this.txtCapacidad.Text = micro.capacidad.ToString();
-            this.checkBoxTieneLuz.Checked = micro.tieneLuzInterior;
-            this.checkBoxGrill.Checked = micro.grillElectrico;
+            this.checkBoxTieneLuz.Checked = micro.TieneLuzInterior;
+            this.checkBoxGrill.Checked = micro.GrillElectrico;
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)

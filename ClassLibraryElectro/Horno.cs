@@ -9,7 +9,6 @@ namespace Entidades
     public class Horno : Cocina
     {
         public bool temporizador { get; set; }
-       // public bool parrillas { get; set; }
         public bool luzInterior { get; set; }
         public Horno() { }
 
@@ -19,7 +18,7 @@ namespace Entidades
             set { this.temporizador = value; }
         }
        
-        public bool LuisInterior
+        public bool LuzInterior
         {
             get { return this.luzInterior; }
             set { this.luzInterior = value; }
@@ -37,9 +36,58 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
-            sb.AppendLine("Temporizador: " + this.temporizador);          
-            sb.AppendLine("Luz interior: " + this.luzInterior);
-            
+            if (this.temporizador)
+            {
+                sb.AppendLine("Temporizador: SI");
+            }
+            else
+            {
+                sb.AppendLine("Temporizador: NO");
+            }
+            if (this.luzInterior)
+            {
+                sb.AppendLine("Luz Interior: SI");
+            }
+            else
+            {
+                sb.AppendLine("Luz Interior: NO");
+            }
+
+            return sb.ToString();
+        }
+
+        public string Prender(EtipoDeConexion etipoDeConexion, EtipoDeUso etipoDeUso)
+        {
+            StringBuilder sb = new StringBuilder();
+            sb.Append($"Prende solamente utilizando {etipoDeConexion} y es solo de uso {etipoDeUso}.");
+
+            return sb.ToString();
+        }
+
+        public override string Operar()
+        {
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio} con una potencia de {this.potencia}" +
+                 $" Watts con capacidad máxima son {this.capacidad} Lts.");
+            Prender(this.EtipoDeConexion, this.EtipoDeUso);
+            if (this.temporizador)
+            {
+                sb.AppendLine("Temporizador: SI");
+            }
+            else
+            {
+                sb.AppendLine("Temporizador: NO");
+            }
+            if (this.luzInterior)
+            {
+                sb.AppendLine("Contiene Luz Interior: SI");
+            }
+            else
+            {
+                sb.AppendLine("Contiene Luz Interior: NO");
+            }
+
             return sb.ToString();
         }
 
