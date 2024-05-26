@@ -37,6 +37,10 @@
             archivoToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem1 = new ToolStripMenuItem();
+            verToolStripMenuItem = new ToolStripMenuItem();
+            nombreAZToolStripMenuItem = new ToolStripMenuItem();
+            nombreZAToolStripMenuItem = new ToolStripMenuItem();
+            menorPrecioToolStripMenuItem = new ToolStripMenuItem();
             listBox2 = new ListBox();
             label1 = new Label();
             menuStrip1.SuspendLayout();
@@ -113,7 +117,7 @@
             // menuStrip1
             // 
             menuStrip1.ImageScalingSize = new Size(20, 20);
-            menuStrip1.Items.AddRange(new ToolStripItem[] { archivoToolStripMenuItem });
+            menuStrip1.Items.AddRange(new ToolStripItem[] { archivoToolStripMenuItem, verToolStripMenuItem });
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new Padding(5, 2, 0, 2);
@@ -139,6 +143,34 @@
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
             guardarToolStripMenuItem1.Size = new Size(116, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
+            // 
+            // verToolStripMenuItem
+            // 
+            verToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { nombreAZToolStripMenuItem, nombreZAToolStripMenuItem, menorPrecioToolStripMenuItem });
+            verToolStripMenuItem.Name = "verToolStripMenuItem";
+            verToolStripMenuItem.Size = new Size(62, 20);
+            verToolStripMenuItem.Text = "Ordenar";
+            // 
+            // nombreAZToolStripMenuItem
+            // 
+            nombreAZToolStripMenuItem.Name = "nombreAZToolStripMenuItem";
+            nombreAZToolStripMenuItem.Size = new Size(180, 22);
+            nombreAZToolStripMenuItem.Text = "Nombre A - Z";
+            nombreAZToolStripMenuItem.Click += nombreAZToolStripMenuItem_Click;
+            // 
+            // nombreZAToolStripMenuItem
+            // 
+            nombreZAToolStripMenuItem.Name = "nombreZAToolStripMenuItem";
+            nombreZAToolStripMenuItem.Size = new Size(180, 22);
+            nombreZAToolStripMenuItem.Text = "Nombre Z - A";
+            nombreZAToolStripMenuItem.Click += nombreZAToolStripMenuItem_Click;
+            // 
+            // menorPrecioToolStripMenuItem
+            // 
+            menorPrecioToolStripMenuItem.Name = "menorPrecioToolStripMenuItem";
+            menorPrecioToolStripMenuItem.Size = new Size(180, 22);
+            menorPrecioToolStripMenuItem.Text = "Menor Precio";
+            menorPrecioToolStripMenuItem.Click += menorPrecioToolStripMenuItem_Click;
             // 
             // listBox2
             // 
@@ -200,5 +232,9 @@
         private ToolStripMenuItem guardarToolStripMenuItem1;
         private ListBox listBox2; // cambiar
         private Label label1;
+        private ToolStripMenuItem verToolStripMenuItem;
+        private ToolStripMenuItem nombreAZToolStripMenuItem;
+        private ToolStripMenuItem nombreZAToolStripMenuItem;
+        private ToolStripMenuItem menorPrecioToolStripMenuItem;
     }
 }

@@ -32,7 +32,7 @@ namespace FrmElectroCRUD
         }
         public FrmMenu()
         {
-            InitializeComponent();          
+            InitializeComponent();
             this.StartPosition = FormStartPosition.CenterScreen;
             this.deposito = new Deposito(3);
         }
@@ -48,9 +48,9 @@ namespace FrmElectroCRUD
                         FrmCocina frmCocina = new FrmCocina();
                         frmCocina.ShowDialog();
                         if (frmCocina.DialogResult == DialogResult.OK)
-                        {                         
+                        {
                             this.deposito += frmCocina.Cocina;
-                            Actualizar();                         
+                            Actualizar();
                             MessageBox.Show($"{this.deposito.Mostrar()}");
                             /*
                             if(this.deposito.electrodomesticos.Contains(frmCocina.Cocina))
@@ -66,8 +66,8 @@ namespace FrmElectroCRUD
                         frmHorno.ShowDialog();
                         if (frmHorno.DialogResult == DialogResult.OK)
                         {
-                            this.deposito += frmHorno.Horno;                         
-                            Actualizar();                            
+                            this.deposito += frmHorno.Horno;
+                            Actualizar();
                             MessageBox.Show($"{this.deposito.Mostrar()}");
                         }
                         break;
@@ -129,7 +129,7 @@ namespace FrmElectroCRUD
             }
 
         }
-        
+
         private void btnEditar_Click(object sender, EventArgs e)
         {
             int indice = this.listBox2.SelectedIndex;
@@ -212,20 +212,20 @@ namespace FrmElectroCRUD
             else
             {
                 MessageBox.Show($"{mensaje}");
-            }           
+            }
         }
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             int itemSeleccionado = this.listBox2.SelectedIndex;
-            
+
             if (itemSeleccionado != -1)
             {
                 DialogResult result = MessageBox.Show("¿Desea eliminar?", "Eliminar producto", MessageBoxButtons.OKCancel);
 
                 if (result == DialogResult.OK)
                 {
-                    this.deposito.electrodomesticos.RemoveAt(itemSeleccionado);                  
+                    this.deposito.electrodomesticos.RemoveAt(itemSeleccionado);
                     Actualizar();
                 }
             }
@@ -245,7 +245,7 @@ namespace FrmElectroCRUD
                     Actualizar();
                 }
             }*/
-           
+
         }
 
         public void Actualizar()
@@ -264,20 +264,37 @@ namespace FrmElectroCRUD
             {
                 Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
 
-                FrmDetalles frmDetalles = new FrmDetalles(electro.Operar()+electro.Mostrar()+electro);
+                FrmDetalles frmDetalles = new FrmDetalles(electro.Operar() + electro.Mostrar() + electro);
                 frmDetalles.Show();
             }
             else
             {
                 MessageBox.Show($"{mensaje}");
-            }                       
+            }
         }
 
-        /*
-            this.deposito.OrdenarPorNombreDesc(this.deposito.Electrodomesticos);         
+        private void nombreAZToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+                       
+            this.deposito.OrdenarPorNombreAsc(this.deposito.Electrodomesticos);
+            Actualizar();           
+
+        }
+
+        private void nombreZAToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.deposito.OrdenarPorNombreDesc(this.deposito.Electrodomesticos);
             Actualizar();
-        */
+        }
+
+        private void menorPrecioToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            this.deposito.OrdenarPorMenorPrecio(this.deposito.Electrodomesticos);
+            Actualizar();
+        }
+
        
+
     }
 
 }
