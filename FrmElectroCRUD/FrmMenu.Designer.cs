@@ -89,15 +89,15 @@
             // 
             // listBox1
             // 
-            listBox1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox1.Font = new Font("Consolas", 11F, FontStyle.Regular, GraphicsUnit.Point);
             listBox1.ForeColor = SystemColors.InfoText;
             listBox1.FormattingEnabled = true;
-            listBox1.ItemHeight = 19;
+            listBox1.ItemHeight = 18;
             listBox1.Items.AddRange(new object[] { "Cocina", "Heladera con Freezer", "Heladera sin Freezer", "Horno", "Licuadora", "Microondas", "Tostadora" });
-            listBox1.Location = new Point(48, 153);
+            listBox1.Location = new Point(40, 153);
             listBox1.Margin = new Padding(3, 2, 3, 2);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(162, 156);
+            listBox1.Size = new Size(170, 130);
             listBox1.Sorted = true;
             listBox1.TabIndex = 3;
             // 
@@ -135,13 +135,13 @@
             // guardarToolStripMenuItem
             // 
             guardarToolStripMenuItem.Name = "guardarToolStripMenuItem";
-            guardarToolStripMenuItem.Size = new Size(116, 22);
+            guardarToolStripMenuItem.Size = new Size(180, 22);
             guardarToolStripMenuItem.Text = "Abrir";
             // 
             // guardarToolStripMenuItem1
             // 
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
-            guardarToolStripMenuItem1.Size = new Size(116, 22);
+            guardarToolStripMenuItem1.Size = new Size(180, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
             // 
             // verToolStripMenuItem
@@ -154,21 +154,21 @@
             // nombreAZToolStripMenuItem
             // 
             nombreAZToolStripMenuItem.Name = "nombreAZToolStripMenuItem";
-            nombreAZToolStripMenuItem.Size = new Size(180, 22);
+            nombreAZToolStripMenuItem.Size = new Size(147, 22);
             nombreAZToolStripMenuItem.Text = "Nombre A - Z";
             nombreAZToolStripMenuItem.Click += nombreAZToolStripMenuItem_Click;
             // 
             // nombreZAToolStripMenuItem
             // 
             nombreZAToolStripMenuItem.Name = "nombreZAToolStripMenuItem";
-            nombreZAToolStripMenuItem.Size = new Size(180, 22);
+            nombreZAToolStripMenuItem.Size = new Size(147, 22);
             nombreZAToolStripMenuItem.Text = "Nombre Z - A";
             nombreZAToolStripMenuItem.Click += nombreZAToolStripMenuItem_Click;
             // 
             // menorPrecioToolStripMenuItem
             // 
             menorPrecioToolStripMenuItem.Name = "menorPrecioToolStripMenuItem";
-            menorPrecioToolStripMenuItem.Size = new Size(180, 22);
+            menorPrecioToolStripMenuItem.Size = new Size(147, 22);
             menorPrecioToolStripMenuItem.Text = "Menor Precio";
             menorPrecioToolStripMenuItem.Click += menorPrecioToolStripMenuItem_Click;
             // 

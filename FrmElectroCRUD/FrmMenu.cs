@@ -272,7 +272,11 @@ namespace FrmElectroCRUD
                 MessageBox.Show($"{mensaje}");
             }
         }
-
+        /// <summary>
+        /// Método para ordenar por nombre la lista de productos cargados en forma ascendente. 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void nombreAZToolStripMenuItem_Click(object sender, EventArgs e)
         {
                        
@@ -281,12 +285,22 @@ namespace FrmElectroCRUD
 
         }
 
+        /// <summary>
+        /// Método para ordenar por nombre la lista de productos cargados en forma descendente. 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void nombreZAToolStripMenuItem_Click(object sender, EventArgs e)
         {
             this.deposito.OrdenarPorNombreDesc(this.deposito.Electrodomesticos);
             Actualizar();
         }
 
+        /// <summary>
+        /// Método para ordenar la lista por precio de menor a mayor de los productos cargados. 
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void menorPrecioToolStripMenuItem_Click(object sender, EventArgs e)
         {
             this.deposito.OrdenarPorMenorPrecio(this.deposito.Electrodomesticos);
