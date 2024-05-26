@@ -94,6 +94,61 @@ namespace Entidades
         {
             return base.GetHashCode();
         }
-               
+
+        /// <summary>
+        /// Método que ordenada los precios de una lista de menor a mayor.
+        /// </summary>
+        /// <param name="lista"></param>
+        /// <returns></returns>
+        public List<Electrodomestico> OrdenarPorMenorPrecio(List<Electrodomestico> lista)
+        {
+            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
+
+            lista.Sort((x, y) => x.Precio.CompareTo(y.Precio));
+
+            foreach (var objeto in lista)
+            {
+                listaOrdenada.Add(objeto);
+            }
+            return listaOrdenada;
+        }
+
+        /// <summary>
+        /// Método que ordenada los nombres de una lista por ordén alfabético.
+        /// </summary>
+        /// <param name="lista"></param>
+        /// <returns></returns>
+        public List<Electrodomestico> OrdenarPorNombreAsc(List<Electrodomestico> lista)
+        {
+            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();           
+
+            lista.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
+       
+            foreach (var objeto in lista)
+            {
+                listaOrdenada.Add(objeto);
+            }
+            return listaOrdenada;
+        }
+
+        /// <summary>
+        /// Método que ordenada los nombres de una lista en forma descendente.
+        /// </summary>
+        /// <param name="lista"></param>
+        /// <returns></returns>
+        public List<Electrodomestico> OrdenarPorNombreDesc(List<Electrodomestico> lista)
+        {           
+            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
+
+            lista.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
+
+            foreach (var objeto in lista)
+            {
+                listaOrdenada.Add(objeto);
+            }
+           
+            return listaOrdenada;
+        }
+
     }
 }

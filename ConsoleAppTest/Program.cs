@@ -1,7 +1,9 @@
 ﻿//using ClassLibraryElectro;
 using Entidades;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Runtime.CompilerServices;
+using System.Security.Cryptography.X509Certificates;
 using System.Text.Json;
 public class Program
 {
@@ -22,17 +24,18 @@ public class Program
         Microondas microondas = new Microondas("Micro", 20, 1, 15.7, false, true);
         Tostadora tostadora = new Tostadora("Tostadora", 23.4, 220, 35, true, 3);
 
-        
-       /*deposito += cocina;
-        deposito += horno;
-        deposito += heladera;
-        deposito += heladeraConFreezer;
-        deposito += licuadora;
-        deposito += tostadora;
-        deposito += microondas;*/
+
+
+        // deposito += cocina;
+        //  deposito += horno;
+         deposito += tostadora;
+         deposito += heladera;
+         deposito += heladeraConFreezer;
+         deposito += licuadora;       
+         deposito += microondas;
 
         // 2 veces horno y 3 heladeras      
-        Console.WriteLine(deposito.Mostrar());
+        // Console.WriteLine(deposito.Mostrar());
         /*
                if( deposito.inlude == cocina)
                {
@@ -40,6 +43,10 @@ public class Program
                }
         */
 
+
+       
+       // deposito.OrdenarPorNombreDesc(deposito.Electrodomesticos);
+       // deposito.OrdenarPorMenorPrecio();
 
 
         Console.WriteLine("**********************************");
@@ -73,20 +80,20 @@ public class Program
 
         //------------ serializar xml-------------------------------------------------------
 
-        string rutaEscritorio = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-        string rutaArchivo = Path.Combine(rutaEscritorio, "electrodomesticos.json");
-        FileManager fileManager1 = new FileManager();
+       // string rutaEscritorio = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+       // string rutaArchivo = Path.Combine(rutaEscritorio, "electrodomesticos.json");
+       // FileManager fileManager1 = new FileManager();
 
-       // fileManager1.SerializarAXML(rutaArchivo, deposito); // No importa que la instancia sea Electrodomestico
-                                                            // o de su propia clase como "Cocina cocina..."
-                                                            // al instanciarse, porque lo guarda "igual".
-                                                            // TODO: repite
+        // fileManager1.SerializarAXML(rutaArchivo, deposito); // No importa que la instancia sea Electrodomestico
+        // o de su propia clase como "Cocina cocina..."
+        // al instanciarse, porque lo guarda "igual".
+        // TODO: repite
 
 
         //--------------------- deserializar xml -------------------------
-        
-       
-       
+
+
+
 
         /*
         FileManager fileManager2 = new FileManager();
@@ -99,12 +106,6 @@ public class Program
 
 
 
-
-
-
-
-
-
         /* datos login ok
         FileManager fileManager = new FileManager();
         List<UserLogin> listUser = fileManager.DeserializarJSON();
@@ -112,7 +113,7 @@ public class Program
         {
             Console.WriteLine(item.Mostrar());
         } */
-
+         
 
     }
 }
