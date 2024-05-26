@@ -35,7 +35,7 @@
             btnDetalle = new Button();
             menuStrip1 = new MenuStrip();
             archivoToolStripMenuItem = new ToolStripMenuItem();
-            guardarToolStripMenuItem = new ToolStripMenuItem();
+            abrirToolStripMenuItem = new ToolStripMenuItem();
             guardarToolStripMenuItem1 = new ToolStripMenuItem();
             verToolStripMenuItem = new ToolStripMenuItem();
             nombreAZToolStripMenuItem = new ToolStripMenuItem();
@@ -43,6 +43,8 @@
             menorPrecioToolStripMenuItem = new ToolStripMenuItem();
             listBox2 = new ListBox();
             label1 = new Label();
+            openFileDialog1 = new OpenFileDialog();
+            saveFileDialog1 = new SaveFileDialog();
             menuStrip1.SuspendLayout();
             SuspendLayout();
             // 
@@ -127,22 +129,24 @@
             // 
             // archivoToolStripMenuItem
             // 
-            archivoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { guardarToolStripMenuItem, guardarToolStripMenuItem1 });
+            archivoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { abrirToolStripMenuItem, guardarToolStripMenuItem1 });
             archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
             archivoToolStripMenuItem.Size = new Size(60, 20);
             archivoToolStripMenuItem.Text = "Archivo";
             // 
-            // guardarToolStripMenuItem
+            // abrirToolStripMenuItem
             // 
-            guardarToolStripMenuItem.Name = "guardarToolStripMenuItem";
-            guardarToolStripMenuItem.Size = new Size(180, 22);
-            guardarToolStripMenuItem.Text = "Abrir";
+            abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
+            abrirToolStripMenuItem.Size = new Size(180, 22);
+            abrirToolStripMenuItem.Text = "Abrir";
+            abrirToolStripMenuItem.Click += abrirToolStripMenuItem_Click;
             // 
             // guardarToolStripMenuItem1
             // 
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
             guardarToolStripMenuItem1.Size = new Size(180, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
+            guardarToolStripMenuItem1.Click += guardarToolStripMenuItem1_Click;
             // 
             // verToolStripMenuItem
             // 
@@ -194,6 +198,10 @@
             label1.TabIndex = 8;
             label1.Text = "Cantidad Máxima: 14";
             // 
+            // openFileDialog1
+            // 
+            openFileDialog1.FileName = "openFileDialog1";
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
@@ -228,7 +236,7 @@
         private Button btnDetalle;
         private MenuStrip menuStrip1;
         private ToolStripMenuItem archivoToolStripMenuItem;
-        private ToolStripMenuItem guardarToolStripMenuItem;
+        private ToolStripMenuItem abrirToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
         private ListBox listBox2; // cambiar
         private Label label1;
@@ -236,5 +244,7 @@
         private ToolStripMenuItem nombreAZToolStripMenuItem;
         private ToolStripMenuItem nombreZAToolStripMenuItem;
         private ToolStripMenuItem menorPrecioToolStripMenuItem;
+        private OpenFileDialog openFileDialog1;
+        private SaveFileDialog saveFileDialog1;
     }
 }

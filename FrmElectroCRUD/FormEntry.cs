@@ -68,7 +68,7 @@ namespace FrmElectroCRUD
             {
                 if (item == usuarioIngresado)
                 {
-                    MessageBox.Show("Bienvenido");
+                   // MessageBox.Show("Bienvenido");
                     FrmMenu formMenu = new FrmMenu();
                     formMenu.StartPosition = FormStartPosition.CenterScreen;
                     formMenu.ShowDialog();

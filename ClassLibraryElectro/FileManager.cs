@@ -20,6 +20,7 @@ namespace Entidades
         {
             this.path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
             this.path += "/serializar FrmCRUD/";
+            //this.path += "/Electrodomésticos/";
         }
 
         /// <summary>
@@ -27,7 +28,8 @@ namespace Entidades
         /// </summary>
         /// <returns></returns>
         public List<UserLogin> DeserializarJSON()
-        {        
+        {
+             
             List<UserLogin> listaUsuarios = new List<UserLogin>();
             using (StreamReader streamReader = new StreamReader(this.path + "MOCK_DATA.json"))
             {

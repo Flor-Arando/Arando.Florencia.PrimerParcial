@@ -279,9 +279,9 @@ namespace FrmElectroCRUD
         /// <param name="e"></param>
         private void nombreAZToolStripMenuItem_Click(object sender, EventArgs e)
         {
-                       
+
             this.deposito.OrdenarPorNombreAsc(this.deposito.Electrodomesticos);
-            Actualizar();           
+            Actualizar();
 
         }
 
@@ -307,8 +307,39 @@ namespace FrmElectroCRUD
             Actualizar();
         }
 
-       
+        private void abrirToolStripMenuItem_Click(object sender, EventArgs e)
+        {            
+            this.openFileDialog1.Title = "Abrir archivo XML";
+            this.openFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
+            this.openFileDialog1.DefaultExt = "xml";
+            this.openFileDialog1.FileName = "electros";
 
+            DialogResult rta = this.openFileDialog1.ShowDialog();
+
+            if (rta == DialogResult.OK)
+            {               
+                FileManager fileManager = new FileManager();              
+                this.deposito.Electrodomesticos = fileManager.LeerLista();
+                Actualizar();               
+            }
+        }
+
+        private void guardarToolStripMenuItem1_Click(object sender, EventArgs e)
+        {           
+            this.saveFileDialog1.Title = "Guardar archivo XML";         
+            this.saveFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
+            this.saveFileDialog1.DefaultExt = "xml";
+           // this.saveFileDialog1.CheckPathExists = true;
+           // this.saveFileDialog1.CheckFileExists = false;
+
+            DialogResult rta = this.saveFileDialog1.ShowDialog();
+
+            if (rta == DialogResult.OK)
+            {
+                FileManager fileManager = new FileManager();
+                fileManager.EscribirLista(this.deposito.Electrodomesticos);
+            }
+        }
     }
 
 }
