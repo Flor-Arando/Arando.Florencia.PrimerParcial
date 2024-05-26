@@ -7,8 +7,13 @@ using System.Xml.Serialization;
 namespace Entidades //  ClassLibraryElectro
 {
     //lo incluyo para trabajar con instancias derivadas bajo una referencia de clase base.
-    [XmlInclude(typeof(Cocina))]
     [XmlInclude(typeof(Horno))]
+    [XmlInclude(typeof(Tostadora))]
+    [XmlInclude(typeof(Cocina))]  
+    [XmlInclude(typeof(HeladeraConFreezer))]
+    [XmlInclude(typeof(Microondas))]
+    [XmlInclude(typeof(Heladera))]
+    [XmlInclude(typeof(Licuadora))]
     public abstract class Electrodomestico
     {
         private string nombre;
@@ -79,7 +84,7 @@ namespace Entidades //  ClassLibraryElectro
         }
         public override string ToString()
         {
-            return $"{this.nombre} - {this.precio} $";
+            return $"Nombre: {this.nombre} Precio: {this.precio} $";
         }
 
         /// <summary>

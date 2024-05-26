@@ -8,45 +8,26 @@ using System.Text.Json.Serialization;
 using System.Diagnostics;
 using System.Net.Http.Json;
 using System.Xml.Serialization;
+using System.Runtime.CompilerServices;
 
 namespace Entidades
 {
     public class FileManager
     {
         public string path;
-        public FileManager() { }
-
-        public FileManager(string path)
-        {
-            this.path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            this.path += "/Electro serializado";
-
-            if (!Directory.Exists(this.path))
-                Directory.CreateDirectory(this.path);
-
-            this.path += "/" + path;
-
-        }
-
-        public void SerializarJSON(List<Electrodomestico> electrodomesticos)
-        {
-            JsonSerializerOptions opciones = new JsonSerializerOptions();
-            opciones.WriteIndented = true;
-
-            using (StreamWriter streamWriter = new StreamWriter(this.path + ".json"))
-            {
-                string objJson = JsonSerializer.Serialize(electrodomesticos, opciones);
-
-                streamWriter.WriteLine(objJson);
-            }
-        }
-
-
-        public List<UserLogin> DeserializarJSON()
+ 
+        public FileManager()
         {
             this.path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
             this.path += "/serializar FrmCRUD/";
+        }
 
+        /// <summary>
+        /// Método para desearilizar el archivo Json de usuarios.
+        /// </summary>
+        /// <returns></returns>
+        public List<UserLogin> DeserializarJSON()
+        {        
             List<UserLogin> listaUsuarios = new List<UserLogin>();
             using (StreamReader streamReader = new StreamReader(this.path + "MOCK_DATA.json"))
             {
@@ -57,104 +38,63 @@ namespace Entidades
 
         }
 
-        public List<Electrodomestico> DeserializarElectroJSON()
-        {
-            this.path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            this.path += "/Electro serializado/";
+        /// <summary>
+        /// Método para serializar la lista de electrodomésticos en archivo XML.
+        /// </summary>
+        /// <param name="electros"></param>
+        /// <exception cref="Exception"></exception>
+        public void EscribirLista(List<Electrodomestico> electros)
+        {           
+            string completa = this.path + "electros.xml";
 
-            List<Electrodomestico> listaElectrodomesticos = new List<Electrodomestico>();
-            using (StreamReader streamReader = new StreamReader(this.path + "electrodomesticos.json"))
+            try
             {
-                string productosJson = streamReader.ReadToEnd();
-                //  listaElectrodomesticos = (List<Electrodomestico>)JsonSerializer.Deserialize(productosJson, typeof(List<Electrodomestico>));
-                listaElectrodomesticos = JsonSerializer.Deserialize<List<Electrodomestico>>(productosJson);
+                if(!Directory.Exists(path))
+                {
+                    Directory.CreateDirectory(path);
+                }
 
+                using (StreamWriter sw = new StreamWriter(completa))
+                {
+                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
+                    xmlSerializer.Serialize(sw, electros);
+                }
             }
-            return listaElectrodomesticos;
-        }
-
-        public void SerializarTipoJSON<T>(string ruta, T objeto)
-        {
-            JsonSerializerOptions opciones = new JsonSerializerOptions();
-            opciones.WriteIndented = true;
-            string obJson = JsonSerializer.Serialize(objeto, opciones);
-            File.WriteAllText(ruta, obJson); // lo guarda en escritorio
-            Console.WriteLine(obJson);
-        }
-
-        public T DeserializarTipoJSON<T>(string ruta)
-        {
-            string obJson = File.ReadAllText(ruta);
-            T objeto = JsonSerializer.Deserialize<T>(obJson);
-
-            return objeto;
-
-            Console.WriteLine(objeto);
-        }
-
-        //**********************************************************************************
-        public void SerializarAXML<T>(string ruta, T objeto)
-        {
-            using (StreamWriter streamWriter = new StreamWriter(ruta))
+            catch (Exception e)
             {
-                XmlSerializer objSerializador = new XmlSerializer(typeof(T));
-                objSerializador.Serialize(streamWriter, objeto);
+                throw new Exception($"Error al serializar el archivo {completa}");
             }
         }
 
-        public T DeserializarAXML<T>(string ruta)
-            where T : class
-        {
-            using (StreamReader streamReader = new StreamReader(ruta))
+        /// <summary>
+        /// Método para desearilizar el archivo XML en una lista.
+        /// </summary>
+        /// <returns></returns>
+        /// <exception cref="Exception"></exception>
+        public List<Electrodomestico> LeerLista()
+        {          
+            string completa = this.path + "electros.xml";
+            List<Electrodomestico> lista = null;
+
+            try
             {
-                XmlSerializer objSerializador = new XmlSerializer(typeof(T));
-                T objeto = objSerializador.Deserialize(streamReader) as T;
-                return objeto;
+                if (!Directory.Exists(path))
+                {
+                    Directory.CreateDirectory(path);
+                }
+
+                using (StreamReader sr = new StreamReader(completa))
+                {
+                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
+                    lista = (List<Electrodomestico>)xmlSerializer.Deserialize(sr);
+                }
+                return lista;
+            }
+            catch (Exception e)
+            {
+                throw new Exception($"Error al deserializar el archivo {completa}");
             }
         }
-
-        //*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
-        /*
-        private void SerializarXML()
-        {
-            string path;
-
-            path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            path += "/serializar FrmCRUD/";
-
-            if (!Directory.Exists(path))
-                Directory.CreateDirectory(path);
-
-            using (XmlTextWriter writer = new XmlTextWriter(path + "./productos.xml", System.Text.Encoding.UTF8))
-            {
-                XmlSerializer objSerializador = new XmlSerializer(typeof(List<Producto>));
-                objSerializador.Serialize(writer, productos);
-            }
-        }
-
-        private void DeserializarXML()
-        {
-            string path;
-
-            List<Producto> productosAux = new List<Producto>();
-            path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            path += "/serializar FrmCRUD/";
-
-            XmlSerializer serializer = new XmlSerializer(typeof(List<Producto>));
-
-            using (XmlTextReader reader = new XmlTextReader(path + "productos.xml"))
-            {
-
-                productosAux = (List<Producto>)serializer.Deserialize(reader);
-            }
-
-            foreach (Producto item in productosAux)
-            {
-                //Console.WriteLine(item.Mostrar());
-                Debug.WriteLine(item.Mostrar());
-            }
-
-        }*/
 
     }
 }

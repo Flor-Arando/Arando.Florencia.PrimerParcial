@@ -28,6 +28,7 @@ public class Program
 
         // deposito += cocina;
         //  deposito += horno;
+
          deposito += tostadora;
          deposito += heladera;
          deposito += heladeraConFreezer;
@@ -44,7 +45,29 @@ public class Program
         */
 
 
-       
+      /* List<Electrodomestico> electrodomestico = new List<Electrodomestico>();
+        deposito.electrodomesticos.Add(tostadora);
+        deposito.electrodomesticos.Add(heladera);
+        deposito.electrodomesticos.Add(heladeraConFreezer);*/
+
+       // Console.WriteLine(deposito.electrodomesticos);
+
+        FileManager fileManager = new FileManager();
+        //fileManager.EscribirLista(deposito.electrodomesticos);
+
+
+
+        /*
+        List<Electrodomestico> electrodomestico = fileManager.LeerLista();
+        foreach (Electrodomestico item in electrodomestico)
+        {
+           // Console.WriteLine(item.Nombre);
+           // Console.WriteLine(item.Precio);
+            Console.WriteLine(item);
+        }*/
+
+
+
        // deposito.OrdenarPorNombreDesc(deposito.Electrodomesticos);
        // deposito.OrdenarPorMenorPrecio();
 
