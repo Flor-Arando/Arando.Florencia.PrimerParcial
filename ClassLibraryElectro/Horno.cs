@@ -10,19 +10,19 @@ namespace Entidades
     {
         private bool temporizador { get; set; }
         private bool luzInterior { get; set; }
-        public Horno() { }
-
+       
         public bool Temporizador
         {
             get { return this.temporizador; }
             set { this.temporizador = value; }
         }
-       
+
         public bool LuzInterior
         {
             get { return this.luzInterior; }
             set { this.luzInterior = value; }
         }
+        public Horno() { }
         public Horno(string nombre, double precio, int potencia, double capacidad,
            EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador, 
            bool luzInterior) : base(nombre, precio, potencia, capacidad, etipoDeUso,etipoDeConexion)
@@ -68,8 +68,8 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio} con una potencia de {this.potencia}" +
-                 $" Watts con capacidad máxima son {this.capacidad} Lts.");
+            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio} con una potencia de {this.Potencia}" +
+                 $" Watts con capacidad máxima son {this.Capacidad} Lts.");
             Prender(this.EtipoDeConexion, this.EtipoDeUso);
             if (this.temporizador)
             {

@@ -13,30 +13,12 @@ using static System.Windows.Forms.DataFormats;
 namespace FrmElectroCRUD
 {
     public partial class FrmDetalles : Form
-    {
-        protected Cocina cocina;
-
-        public Cocina Cocina
-        {
-            get { return this.cocina; }
-            set { this.cocina = value; }
-        }
-
-        protected Deposito deposito;
-
-        public Deposito Deposito
-        {
-            get { return deposito; }
-            set { deposito = value; }
-        }
-
+    {       
         public FrmDetalles(string detalle)
         {
             InitializeComponent();
             StartPosition = FormStartPosition.CenterScreen;
             this.richTextBoxDetalles.Text = detalle;
-        }
-
-        //  ((FrmMenu)Owner).GetListBoxAgregados();
+        }      
     }
 }

@@ -27,10 +27,10 @@ namespace FrmElectroCRUD
         public FrmHeladeraConFreezer(HeladeraConFreezer heladeraFreezer) : this ()
         {
             heladeraConFreezer = heladeraFreezer;
-            this.txtNombre.Text = heladeraFreezer.nombre;
-            this.txtPrecio.Text = heladeraFreezer.precio.ToString();
-            this.txtPotencia.Text = heladeraFreezer.potencia.ToString();
-            this.txtCapacidad.Text = heladeraFreezer.capacidad.ToString();
+            this.txtNombre.Text = heladeraFreezer.Nombre;
+            this.txtPrecio.Text = heladeraFreezer.Precio.ToString();
+            this.txtPotencia.Text = heladeraFreezer.Potencia.ToString();
+            this.txtCapacidad.Text = heladeraFreezer.Capacidad.ToString();
             this.GetCheckBoxDispenser().Checked = heladeraFreezer.TieneDispenserDeAgua;
             this.GetCheckBoxDispenser().Checked = heladeraFreezer.LuzInterior;
             this.checkBoxFHielo.Checked = heladeraFreezer.FabricaHielo;

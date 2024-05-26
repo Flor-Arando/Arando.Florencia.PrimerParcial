@@ -63,8 +63,8 @@ namespace Entidades
         {           
             StringBuilder sb = new StringBuilder();
 
-            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio}$ con una potencia de {this.potencia}" +
-                $" Watts con capacidad máxima de {this.capacidad} Lts. También puede contener: ");
+            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
+                $" Watts con capacidad máxima de {this.Capacidad} Lts. También puede contener: ");
 
             if (this.tieneDispenserDeAgua)
             {

@@ -26,10 +26,10 @@ namespace FrmElectroCRUD
         public FrmTostadora(Tostadora t) : this()
         {
             tostadora = t;
-            this.txtNombre.Text = t.nombre;
-            this.txtPrecio.Text = t.precio.ToString();
-            this.txtPotencia.Text = t.potencia.ToString();
-            this.txtCapacidad.Text = t.capacidad.ToString();
+            this.txtNombre.Text = t.Nombre;
+            this.txtPrecio.Text = t.Precio.ToString();
+            this.txtPotencia.Text = t.Potencia.ToString();
+            this.txtCapacidad.Text = t.Capacidad.ToString();
             this.checkBoxRanuras.Checked = t.TieneRanuras;
             this.txtBoxCantNiveles.Text = t.CantNiveles.ToString();
         }

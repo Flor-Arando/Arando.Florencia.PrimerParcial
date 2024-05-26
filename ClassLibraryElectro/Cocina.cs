@@ -13,13 +13,13 @@ namespace Entidades
         private EtipoDeUso etipoDeUso { get; set; }
         private EtipoDeConexion etipoDeConexion { get; set; }
 
-        
+        /*
         protected List<Electrodomestico> electrodomesticos;
 
         public List<Electrodomestico> Electrodomesticos
         {
             get { return this.electrodomesticos;}
-        }
+        }*/
        
         public EtipoDeUso EtipoDeUso
         {
@@ -81,8 +81,8 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append($"Este producto {this.nombre} tiene un valor de {this.precio} con una potencia de {this.potencia}" +
-                $" Watts con capacidad máxima son {this.capacidad} Lts y para uso {this.etipoDeUso}.");    
+            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio} con una potencia de {this.Potencia}" +
+                $" Watts con capacidad máxima son {this.Capacidad} Lts y para uso {this.etipoDeUso}.");    
 
             return sb.ToString();
         }

@@ -53,10 +53,10 @@ namespace FrmElectroCRUD
         public FrmCocina(Cocina c) : this()
         {
             cocina = c;
-            this.txtNombre.Text = c.nombre;
-            this.txtPrecio.Text = c.precio.ToString();
-            this.txtPotencia.Text = c.potencia.ToString();
-            this.txtCapacidad.Text = c.capacidad.ToString();
+            this.txtNombre.Text = c.Nombre;
+            this.txtPrecio.Text = c.Precio.ToString();
+            this.txtPotencia.Text = c.Potencia.ToString();
+            this.txtCapacidad.Text = c.Capacidad.ToString();
             this.cmbBoxTipoUso.SelectedItem = c.EtipoDeUso;
             this.cmbBoxConexion.SelectedItem = c.EtipoDeConexion;
         }

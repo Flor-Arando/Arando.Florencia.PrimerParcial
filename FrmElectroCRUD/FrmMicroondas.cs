@@ -26,10 +26,10 @@ namespace FrmElectroCRUD
         public FrmMicroondas(Microondas micro) : this ()
         {
             microondas = micro;
-            this.txtNombre.Text = micro.nombre;
-            this.txtPrecio.Text = micro.precio.ToString();
-            this.txtPotencia.Text = micro.potencia.ToString();
-            this.txtCapacidad.Text = micro.capacidad.ToString();
+            this.txtNombre.Text = micro.Nombre;
+            this.txtPrecio.Text = micro.Precio.ToString();
+            this.txtPotencia.Text = micro.Potencia.ToString();
+            this.txtCapacidad.Text = micro.Capacidad.ToString();
             this.checkBoxTieneLuz.Checked = micro.TieneLuzInterior;
             this.checkBoxGrill.Checked = micro.GrillElectrico;
         }

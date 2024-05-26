@@ -11,10 +11,10 @@ namespace Entidades //  ClassLibraryElectro
     [XmlInclude(typeof(Horno))]
     public abstract class Electrodomestico
     {
-        public string nombre;
-        public double precio;
-        public int potencia;
-        public double capacidad;
+        private string nombre;
+        private double precio;
+        private int potencia;
+        private double capacidad;
 
         public string Nombre
         {
@@ -29,8 +29,7 @@ namespace Entidades //  ClassLibraryElectro
                 if (value > 0)
                 {
                     this.precio = value;
-                }
-                
+                }               
             }
         }
         public int Potencia

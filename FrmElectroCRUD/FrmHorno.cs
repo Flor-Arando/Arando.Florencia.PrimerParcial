@@ -27,10 +27,10 @@ namespace FrmElectroCRUD
         public FrmHorno(Horno h) : this()
         {
             horno = h;
-            this.txtNombre.Text = h.nombre;
-            this.txtPrecio.Text = h.precio.ToString();
-            this.txtPotencia.Text = h.potencia.ToString();
-            this.txtCapacidad.Text = h.capacidad.ToString();
+            this.txtNombre.Text = h.Nombre;
+            this.txtPrecio.Text = h.Precio.ToString();
+            this.txtPotencia.Text = h.Potencia.ToString();
+            this.txtCapacidad.Text = h.Capacidad.ToString();
             this.GetComboBoxUso().SelectedItem = h.EtipoDeUso;
             this.GetComboBoxUso().SelectedItem = h.EtipoDeConexion;
             this.checkBoxTemporizador.Checked = false;

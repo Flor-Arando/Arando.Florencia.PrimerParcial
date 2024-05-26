@@ -36,10 +36,10 @@ namespace FrmElectroCRUD
         public FrmHeladera(Heladera hel) : this()
         {
             heladera = hel;
-            this.txtNombre.Text = hel.nombre;
-            this.txtPrecio.Text = hel.precio.ToString();
-            this.txtPotencia.Text = hel.potencia.ToString();
-            this.txtCapacidad.Text = hel.capacidad.ToString();
+            this.txtNombre.Text = hel.Nombre;
+            this.txtPrecio.Text = hel.Precio.ToString();
+            this.txtPotencia.Text = hel.Potencia.ToString();
+            this.txtCapacidad.Text = hel.Capacidad.ToString();
             this.checkBoxDispenser.Checked = hel.TieneDispenserDeAgua;
             this.checkBoxTieneLuz.Checked = hel.LuzInterior;
         }

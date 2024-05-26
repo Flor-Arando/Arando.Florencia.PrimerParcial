@@ -26,10 +26,10 @@ namespace FrmElectroCRUD
         public FrmLicuadora(Licuadora lic) : this()
         {
             licuadora = lic;
-            this.txtNombre.Text = lic.nombre;
-            this.txtPrecio.Text = lic.precio.ToString();
-            this.txtPotencia.Text = lic.potencia.ToString();
-            this.txtCapacidad.Text = lic.capacidad.ToString();
+            this.txtNombre.Text = lic.Nombre;
+            this.txtPrecio.Text = lic.Precio.ToString();
+            this.txtPotencia.Text = lic.Potencia.ToString();
+            this.txtCapacidad.Text = lic.Capacidad.ToString();
             this.txtBoxNivelLicuadora.Text = lic.CantNiveles.ToString();
             this.checkBoxPulsador.Checked = false;
 

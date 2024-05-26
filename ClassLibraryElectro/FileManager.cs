@@ -9,7 +9,7 @@ using System.Diagnostics;
 using System.Net.Http.Json;
 using System.Xml.Serialization;
 
-namespace Entidades //  ClassLibraryElectro
+namespace Entidades
 {
     public class FileManager
     {
@@ -92,7 +92,7 @@ namespace Entidades //  ClassLibraryElectro
             Console.WriteLine(objeto);
         }
 
-        //static
+        //**********************************************************************************
         public void SerializarAXML<T>(string ruta, T objeto)
         {
             using (StreamWriter streamWriter = new StreamWriter(ruta))
@@ -113,6 +113,48 @@ namespace Entidades //  ClassLibraryElectro
             }
         }
 
+        //*+++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++++
+        /*
+        private void SerializarXML()
+        {
+            string path;
+
+            path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+            path += "/serializar FrmCRUD/";
+
+            if (!Directory.Exists(path))
+                Directory.CreateDirectory(path);
+
+            using (XmlTextWriter writer = new XmlTextWriter(path + "./productos.xml", System.Text.Encoding.UTF8))
+            {
+                XmlSerializer objSerializador = new XmlSerializer(typeof(List<Producto>));
+                objSerializador.Serialize(writer, productos);
+            }
+        }
+
+        private void DeserializarXML()
+        {
+            string path;
+
+            List<Producto> productosAux = new List<Producto>();
+            path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+            path += "/serializar FrmCRUD/";
+
+            XmlSerializer serializer = new XmlSerializer(typeof(List<Producto>));
+
+            using (XmlTextReader reader = new XmlTextReader(path + "productos.xml"))
+            {
+
+                productosAux = (List<Producto>)serializer.Deserialize(reader);
+            }
+
+            foreach (Producto item in productosAux)
+            {
+                //Console.WriteLine(item.Mostrar());
+                Debug.WriteLine(item.Mostrar());
+            }
+
+        }*/
 
     }
 }
