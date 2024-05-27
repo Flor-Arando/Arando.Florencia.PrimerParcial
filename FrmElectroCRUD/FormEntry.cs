@@ -50,7 +50,7 @@ namespace FrmElectroCRUD
                     fileManager.Log(item.apellido, item.nombre, item.legajo, item.correo, item.perfil);
                     FrmMenu formMenu = new FrmMenu(item.nombre);                    
                     formMenu.ShowDialog();                    
-                    esta = true;                   
+                    esta = true;
                     break;
                 }               
             }

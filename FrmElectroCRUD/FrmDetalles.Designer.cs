@@ -73,7 +73,7 @@
             Controls.Add(label1);
             MinimizeBox = false;
             Name = "FrmDetalles";
-            Text = "Ver Detalles";
+            Text = "Detalles del producto";
             TopMost = true;
             ResumeLayout(false);
             PerformLayout();

@@ -30,3 +30,4 @@ C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmMicroondas.resources
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmTostadora.resources
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmDetalles.resources
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\FrmElectroCRUD\obj\Debug\net6.0-windows\FrmElectroCRUD.FrmLog.resources

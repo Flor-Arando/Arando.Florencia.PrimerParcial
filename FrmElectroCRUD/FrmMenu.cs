@@ -265,7 +265,7 @@ namespace FrmElectroCRUD
             {
                 Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
                 FrmDetalles frmDetalles = new FrmDetalles(electro.Operar() + electro.Mostrar() + electro);
-                frmDetalles.ShowDialog();               
+                frmDetalles.ShowDialog();
             }
             else
             {
@@ -352,8 +352,14 @@ namespace FrmElectroCRUD
             if (result == DialogResult.No)
             {
                 e.Cancel = true;
-            } 
-            
+            }
+        }
+
+        private void usuariosToolStripMenuItem_Click(object sender, EventArgs e)
+        {
+            FrmLog frmLog = new FrmLog();
+            frmLog.ShowDialog();
+
         }
     }
 
