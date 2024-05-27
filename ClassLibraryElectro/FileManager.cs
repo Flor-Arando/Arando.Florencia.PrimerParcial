@@ -98,5 +98,18 @@ namespace Entidades
             }
         }
 
+        public string Log(string apellido, string nombre, int legajo, string correo, string perfil)
+        {
+            // Define el archivo de log en el directorio de documentos 
+            string logFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "usuarios.log.txt");
+
+            string info = $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} - {apellido} - {nombre} - {legajo} - {correo} - {perfil}";
+
+            // Escribe el mensaje de log en el archivo
+            File.AppendAllText(logFilePath, info + Environment.NewLine);
+
+            return info;
+        }
+
     }
 }

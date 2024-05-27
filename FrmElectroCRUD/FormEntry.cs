@@ -9,6 +9,7 @@ namespace FrmElectroCRUD
     {
         public string correoIngresado;
         public string claveIngresada;
+        public string apellido;
 
         private UserLogin user;
 
@@ -37,20 +38,19 @@ namespace FrmElectroCRUD
             List<UserLogin> listaUsuario = fileManager.DeserializarJSON();
             UserLogin usuarioIngresado = new UserLogin();
             usuarioIngresado.correo = this.correoIngresado;
-            usuarioIngresado.clave = this.claveIngresada;          
+            usuarioIngresado.clave = this.claveIngresada;
 
             bool esta = false;
 
             foreach (UserLogin item in listaUsuario)
             {
                 if (item == usuarioIngresado)
-                {                  
-                    string nombreUsuario = item.nombre;
+                {                                  
                     ActualizarTxt();
-                    FrmMenu formMenu = new FrmMenu(nombreUsuario);                    
+                    fileManager.Log(item.apellido, item.nombre, item.legajo, item.correo, item.perfil);
+                    FrmMenu formMenu = new FrmMenu(item.nombre);                    
                     formMenu.ShowDialog();                    
-                    esta = true;
-                   
+                    esta = true;                   
                     break;
                 }               
             }

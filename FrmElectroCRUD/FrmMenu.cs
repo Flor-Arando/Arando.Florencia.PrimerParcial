@@ -247,7 +247,6 @@ namespace FrmElectroCRUD
                     Actualizar();
                 }
             }*/
-
         }
 
         public void Actualizar()

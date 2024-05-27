@@ -25,11 +25,11 @@ namespace Entidades
             this.clave = clave;
             this.perfil = perfil;
         }
-
-        public string Mostrar()
+        /*
+        public override string ToString()
         {
-            return $"{this.apellido} - {this.nombre} - {this.legajo} - {this.correo} - {this.perfil}";
-        }
+            return $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} - {this.apellido} - {this.nombre} - {this.legajo} - {this.correo} - {this.perfil}";
+        }*/
 
         // Sobrecargas que se validan por correo y clave del usuario ingresado
         public static bool operator ==(UserLogin usuarioA, UserLogin usuarioB)
@@ -42,6 +42,8 @@ namespace Entidades
             return (usuarioA.correo != usuarioB.correo) || (usuarioA.clave != usuarioB.clave);
         }
 
+       
+           
 
     }
 
