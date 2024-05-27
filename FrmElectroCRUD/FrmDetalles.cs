@@ -13,12 +13,17 @@ using static System.Windows.Forms.DataFormats;
 namespace FrmElectroCRUD
 {
     public partial class FrmDetalles : Form
-    {       
+    {
         public FrmDetalles(string detalle)
         {
             InitializeComponent();
             StartPosition = FormStartPosition.CenterScreen;
             this.richTextBoxDetalles.Text = detalle;
-        }      
+        }
+
+        private void btnVolver_Click(object sender, EventArgs e)
+        {
+            this.Close();
+        }
     }
 }

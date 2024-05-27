@@ -30,6 +30,7 @@
         {
             label1 = new Label();
             richTextBoxDetalles = new RichTextBox();
+            btnVolver = new Button();
             SuspendLayout();
             // 
             // label1
@@ -46,20 +47,33 @@
             // 
             richTextBoxDetalles.Location = new Point(66, 78);
             richTextBoxDetalles.Name = "richTextBoxDetalles";
+            richTextBoxDetalles.ReadOnly = true;
             richTextBoxDetalles.Size = new Size(537, 387);
             richTextBoxDetalles.TabIndex = 5;
             richTextBoxDetalles.Text = "";
+            // 
+            // btnVolver
+            // 
+            btnVolver.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnVolver.Location = new Point(248, 490);
+            btnVolver.Name = "btnVolver";
+            btnVolver.Size = new Size(152, 30);
+            btnVolver.TabIndex = 6;
+            btnVolver.Text = "Volver a Menú";
+            btnVolver.UseVisualStyleBackColor = true;
+            btnVolver.Click += btnVolver_Click;
             // 
             // FrmDetalles
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
+            Controls.Add(btnVolver);
             Controls.Add(richTextBoxDetalles);
             Controls.Add(label1);
             MinimizeBox = false;
             Name = "FrmDetalles";
-            Text = "Detalles ";
+            Text = "Ver Detalles";
             TopMost = true;
             ResumeLayout(false);
             PerformLayout();
@@ -68,5 +82,6 @@
         #endregion
         private Label label1;
         private RichTextBox richTextBoxDetalles;
+        private Button btnVolver;
     }
 }

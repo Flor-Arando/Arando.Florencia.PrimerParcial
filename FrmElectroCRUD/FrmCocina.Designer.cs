@@ -36,6 +36,7 @@
             // 
             // cmbBoxTipoUso
             // 
+            cmbBoxTipoUso.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbBoxTipoUso.ForeColor = SystemColors.WindowText;
             cmbBoxTipoUso.FormattingEnabled = true;
             cmbBoxTipoUso.Location = new Point(474, 66);
@@ -44,10 +45,10 @@
             cmbBoxTipoUso.Size = new Size(121, 23);
             cmbBoxTipoUso.Sorted = true;
             cmbBoxTipoUso.TabIndex = 18;
-
             // 
             // cmbBoxConexion
             // 
+            cmbBoxConexion.DropDownStyle = ComboBoxStyle.DropDownList;
             cmbBoxConexion.ForeColor = SystemColors.WindowText;
             cmbBoxConexion.FormattingEnabled = true;
             cmbBoxConexion.Location = new Point(474, 158);
@@ -56,7 +57,6 @@
             cmbBoxConexion.Size = new Size(121, 23);
             cmbBoxConexion.Sorted = true;
             cmbBoxConexion.TabIndex = 19;
-
             // 
             // label1
             // 

@@ -10,13 +10,6 @@ namespace FrmElectroCRUD
         public string correoIngresado;
         public string claveIngresada;
 
-        private string nombreUsuarioI;
-        public string NombreUsuarioI
-        {
-            get { return this.nombreUsuarioI; }
-            set { this.nombreUsuarioI = value;}
-        }
-
         private UserLogin user;
 
         public FormEntry()
@@ -35,10 +28,9 @@ namespace FrmElectroCRUD
             this.claveIngresada = this.textBoxPass.Text;
             this.correoIngresado = this.txtBoxCorreo.Text;
             this.DialogResult = DialogResult.OK;
-            AcessoAlUsuario();
+            AcessoAlUsuario();        
         }
-
-        
+      
         private void AcessoAlUsuario()
         {
             FileManager fileManager = new FileManager();
@@ -52,26 +44,28 @@ namespace FrmElectroCRUD
             foreach (UserLogin item in listaUsuario)
             {
                 if (item == usuarioIngresado)
-                {
+                {                  
                     string nombreUsuario = item.nombre;
-                   // MessageBox.Show($"Hola {nombreUsuario}");
-                    FrmMenu formMenu = new FrmMenu(nombreUsuario);
-                    formMenu.StartPosition = FormStartPosition.CenterScreen;
-                    formMenu.ShowDialog();
+                    ActualizarTxt();
+                    FrmMenu formMenu = new FrmMenu(nombreUsuario);                    
+                    formMenu.ShowDialog();                    
                     esta = true;
-                    
+                   
                     break;
-                }                        
+                }               
             }
             if (!esta)
             {
                 MessageBox.Show("Ingrese los datos nuevamente!");
+                ActualizarTxt();
             }
-            Close();
-
         }
 
-    
-       
+        public void ActualizarTxt()
+        {
+            this.txtBoxCorreo.Text = string.Empty;
+            this.textBoxPass.Text = string.Empty;
+        }
+     
     }
 }

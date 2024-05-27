@@ -271,13 +271,12 @@
             Controls.Add(btnEditar);
             Controls.Add(btnCrear);
             Controls.Add(menuStrip1);
+            FormBorderStyle = FormBorderStyle.FixedDialog;
             MainMenuStrip = menuStrip1;
-            MaximizeBox = false;
             Name = "FrmMenu";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Gestión de Electrodomésticos";
             FormClosing += FrmMenu_FormClosing;
-            FormClosed += FrmMenu_FormClosed;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
             toolStrip1.ResumeLayout(false);

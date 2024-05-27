@@ -265,9 +265,8 @@ namespace FrmElectroCRUD
             if (this.listBox2.SelectedIndex != -1)
             {
                 Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
-
                 FrmDetalles frmDetalles = new FrmDetalles(electro.Operar() + electro.Mostrar() + electro);
-                frmDetalles.Show();
+                frmDetalles.ShowDialog();               
             }
             else
             {
@@ -342,31 +341,19 @@ namespace FrmElectroCRUD
                 fileManager.EscribirLista(this.deposito.Electrodomesticos);
             }
         }
-
+        /// <summary>
+        /// Es un evento del formulario que le da la posibilidad al usuario cancelar el cierre de la aplicación.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void FrmMenu_FormClosing(object sender, FormClosingEventArgs e)
         {
-           // DialogResult respuesta = new DialogResult();
-
-           //  MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
             DialogResult result = MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (result == DialogResult.No)
             {
                 e.Cancel = true;
-            }
-            
-
-
-
-
-
-
-
-        }
-
-        private void FrmMenu_FormClosed(object sender, FormClosedEventArgs e)
-        {
+            } 
             
         }
     }
