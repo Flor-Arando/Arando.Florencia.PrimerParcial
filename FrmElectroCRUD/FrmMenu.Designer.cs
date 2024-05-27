@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            components = new System.ComponentModel.Container();
             btnCrear = new Button();
             btnEditar = new Button();
             btnEliminar = new Button();
@@ -45,7 +46,15 @@
             label1 = new Label();
             openFileDialog1 = new OpenFileDialog();
             saveFileDialog1 = new SaveFileDialog();
+            toolTip1 = new ToolTip(components);
+            toolTip2 = new ToolTip(components);
+            lblNombreUusario = new Label();
+            lblFecha = new Label();
+            toolStrip1 = new ToolStrip();
+            toolStripLabel1 = new ToolStripLabel();
+            toolStripLabel2 = new ToolStripLabel();
             menuStrip1.SuspendLayout();
+            toolStrip1.SuspendLayout();
             SuspendLayout();
             // 
             // btnCrear
@@ -137,14 +146,14 @@
             // abrirToolStripMenuItem
             // 
             abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
-            abrirToolStripMenuItem.Size = new Size(180, 22);
+            abrirToolStripMenuItem.Size = new Size(116, 22);
             abrirToolStripMenuItem.Text = "Abrir";
             abrirToolStripMenuItem.Click += abrirToolStripMenuItem_Click;
             // 
             // guardarToolStripMenuItem1
             // 
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
-            guardarToolStripMenuItem1.Size = new Size(180, 22);
+            guardarToolStripMenuItem1.Size = new Size(116, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
             guardarToolStripMenuItem1.Click += guardarToolStripMenuItem1_Click;
             // 
@@ -190,11 +199,11 @@
             // 
             label1.AutoSize = true;
             label1.BackColor = SystemColors.Control;
-            label1.Font = new Font("Consolas", 9F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Consolas", 10F, FontStyle.Regular, GraphicsUnit.Point);
             label1.ForeColor = Color.Red;
             label1.Location = new Point(342, 403);
             label1.Name = "label1";
-            label1.Size = new Size(140, 14);
+            label1.Size = new Size(160, 17);
             label1.TabIndex = 8;
             label1.Text = "Cantidad Máxima: 14";
             // 
@@ -202,12 +211,58 @@
             // 
             openFileDialog1.FileName = "openFileDialog1";
             // 
+            // lblNombreUusario
+            // 
+            lblNombreUusario.AutoSize = true;
+            lblNombreUusario.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblNombreUusario.Location = new Point(606, 24);
+            lblNombreUusario.Name = "lblNombreUusario";
+            lblNombreUusario.Size = new Size(0, 19);
+            lblNombreUusario.TabIndex = 10;
+            // 
+            // lblFecha
+            // 
+            lblFecha.AutoSize = true;
+            lblFecha.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblFecha.Location = new Point(687, 24);
+            lblFecha.Name = "lblFecha";
+            lblFecha.Size = new Size(0, 19);
+            lblFecha.TabIndex = 11;
+            // 
+            // toolStrip1
+            // 
+            toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripLabel1, toolStripLabel2 });
+            toolStrip1.Location = new Point(0, 24);
+            toolStrip1.Name = "toolStrip1";
+            toolStrip1.Size = new Size(785, 25);
+            toolStrip1.TabIndex = 12;
+            toolStrip1.Text = "toolStrip1";
+            // 
+            // toolStripLabel1
+            // 
+            toolStripLabel1.Alignment = ToolStripItemAlignment.Right;
+            toolStripLabel1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            toolStripLabel1.Name = "toolStripLabel1";
+            toolStripLabel1.Size = new Size(64, 22);
+            toolStripLabel1.Text = "Uusario";
+            // 
+            // toolStripLabel2
+            // 
+            toolStripLabel2.Alignment = ToolStripItemAlignment.Right;
+            toolStripLabel2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            toolStripLabel2.Name = "toolStripLabel2";
+            toolStripLabel2.Size = new Size(47, 22);
+            toolStripLabel2.Text = "Fecha";
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 511);
+            Controls.Add(toolStrip1);
+            Controls.Add(lblFecha);
+            Controls.Add(lblNombreUusario);
             Controls.Add(label1);
             Controls.Add(listBox2);
             Controls.Add(btnDetalle);
@@ -221,8 +276,12 @@
             Name = "FrmMenu";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Gestión de Electrodomésticos";
+            FormClosing += FrmMenu_FormClosing;
+            FormClosed += FrmMenu_FormClosed;
             menuStrip1.ResumeLayout(false);
             menuStrip1.PerformLayout();
+            toolStrip1.ResumeLayout(false);
+            toolStrip1.PerformLayout();
             ResumeLayout(false);
             PerformLayout();
         }
@@ -246,5 +305,12 @@
         private ToolStripMenuItem menorPrecioToolStripMenuItem;
         private OpenFileDialog openFileDialog1;
         private SaveFileDialog saveFileDialog1;
+        private ToolTip toolTip1;
+        private ToolTip toolTip2;
+        private Label lblNombreUusario;
+        private Label lblFecha;
+        private ToolStrip toolStrip1;
+        private ToolStripLabel toolStripLabel1;
+        private ToolStripLabel toolStripLabel2;
     }
 }

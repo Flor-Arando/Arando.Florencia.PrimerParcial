@@ -30,9 +30,11 @@ namespace FrmElectroCRUD
         {
             return this.listBox2;
         }
-        public FrmMenu()
+        public FrmMenu(string valor)
         {
             InitializeComponent();
+            this.toolStripLabel1.Text = valor;
+            this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
             this.StartPosition = FormStartPosition.CenterScreen;
             this.deposito = new Deposito(3);
         }
@@ -308,7 +310,7 @@ namespace FrmElectroCRUD
         }
 
         private void abrirToolStripMenuItem_Click(object sender, EventArgs e)
-        {            
+        {
             this.openFileDialog1.Title = "Abrir archivo XML";
             this.openFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
             this.openFileDialog1.DefaultExt = "xml";
@@ -317,20 +319,20 @@ namespace FrmElectroCRUD
             DialogResult rta = this.openFileDialog1.ShowDialog();
 
             if (rta == DialogResult.OK)
-            {               
-                FileManager fileManager = new FileManager();              
+            {
+                FileManager fileManager = new FileManager();
                 this.deposito.Electrodomesticos = fileManager.LeerLista();
-                Actualizar();               
+                Actualizar();
             }
         }
 
         private void guardarToolStripMenuItem1_Click(object sender, EventArgs e)
-        {           
-            this.saveFileDialog1.Title = "Guardar archivo XML";         
+        {
+            this.saveFileDialog1.Title = "Guardar archivo XML";
             this.saveFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
             this.saveFileDialog1.DefaultExt = "xml";
-           // this.saveFileDialog1.CheckPathExists = true;
-           // this.saveFileDialog1.CheckFileExists = false;
+            // this.saveFileDialog1.CheckPathExists = true;
+            // this.saveFileDialog1.CheckFileExists = false;
 
             DialogResult rta = this.saveFileDialog1.ShowDialog();
 
@@ -339,6 +341,33 @@ namespace FrmElectroCRUD
                 FileManager fileManager = new FileManager();
                 fileManager.EscribirLista(this.deposito.Electrodomesticos);
             }
+        }
+
+        private void FrmMenu_FormClosing(object sender, FormClosingEventArgs e)
+        {
+           // DialogResult respuesta = new DialogResult();
+
+           //  MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+            DialogResult result = MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+
+            if (result == DialogResult.No)
+            {
+                e.Cancel = true;
+            }
+            
+
+
+
+
+
+
+
+        }
+
+        private void FrmMenu_FormClosed(object sender, FormClosedEventArgs e)
+        {
+            
         }
     }
 

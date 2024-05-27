@@ -9,6 +9,14 @@ namespace FrmElectroCRUD
     {
         public string correoIngresado;
         public string claveIngresada;
+
+        private string nombreUsuarioI;
+        public string NombreUsuarioI
+        {
+            get { return this.nombreUsuarioI; }
+            set { this.nombreUsuarioI = value;}
+        }
+
         private UserLogin user;
 
         public FormEntry()
@@ -18,24 +26,10 @@ namespace FrmElectroCRUD
         public FormEntry(UserLogin userLogin) : this()
         {
             user = userLogin;
-            this.txtBoxCorreo.Text = user.correo;
-            this.textBoxPass.Text = user.clave;
-
-
             this.StartPosition = FormStartPosition.CenterScreen;
-            //this.btnLogin.Click -= new EventHandler(this.btnLogin_Click);
-
-            // Define the border style of the form to a dialog box.
-            // this.FormBorderStyle = FormBorderStyle.FixedDialog;
-
-            //this.MaximizeBox = false;
-            // Set the MinimizeBox to false to remove the minimize box.
-            //this.MinimizeBox = false;
-
-            // labelEmail.Text = UserLogin.email.ToString(); ?
+            this.txtBoxCorreo.Text = user.correo;
+            this.textBoxPass.Text = user.clave;          
         }
-
-
         private void btnLogin_Click(object sender, EventArgs e)
         {
             this.claveIngresada = this.textBoxPass.Text;
@@ -43,48 +37,41 @@ namespace FrmElectroCRUD
             this.DialogResult = DialogResult.OK;
             AcessoAlUsuario();
         }
-        private void txtBoxCorreo_TextChanged(object sender, EventArgs e)
-        {
 
-
-
-        }
-        private void textBoxPass_TextChanged(object sender, EventArgs e)
-        {
-            //TODO: 
-        }
-
+        
         private void AcessoAlUsuario()
         {
             FileManager fileManager = new FileManager();
-            List<UserLogin> listUser = fileManager.DeserializarJSON();
+            List<UserLogin> listaUsuario = fileManager.DeserializarJSON();
             UserLogin usuarioIngresado = new UserLogin();
             usuarioIngresado.correo = this.correoIngresado;
-            usuarioIngresado.clave = this.claveIngresada;
-            
+            usuarioIngresado.clave = this.claveIngresada;          
+
             bool esta = false;
 
-            foreach (UserLogin item in listUser)
+            foreach (UserLogin item in listaUsuario)
             {
                 if (item == usuarioIngresado)
                 {
-                   // MessageBox.Show("Bienvenido");
-                    FrmMenu formMenu = new FrmMenu();
+                    string nombreUsuario = item.nombre;
+                   // MessageBox.Show($"Hola {nombreUsuario}");
+                    FrmMenu formMenu = new FrmMenu(nombreUsuario);
                     formMenu.StartPosition = FormStartPosition.CenterScreen;
                     formMenu.ShowDialog();
                     esta = true;
+                    
                     break;
                 }                        
             }
             if (!esta)
             {
                 MessageBox.Show("Ingrese los datos nuevamente!");
-            }            
+            }
+            Close();
+
         }
+
     
-        private void FormEntry_Load(object sender, EventArgs e)
-        {
-           
-        }
+       
     }
 }

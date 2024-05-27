@@ -53,7 +53,7 @@ public class Program
        // Console.WriteLine(deposito.electrodomesticos);
 
         FileManager fileManager = new FileManager();
-        fileManager.EscribirLista(deposito.electrodomesticos);
+       // fileManager.EscribirLista(deposito.electrodomesticos);
 
 
 

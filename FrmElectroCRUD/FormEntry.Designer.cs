@@ -65,7 +65,6 @@
             textBoxPass.Size = new Size(239, 29);
             textBoxPass.TabIndex = 3;
             textBoxPass.Text = "12345678";
-            textBoxPass.TextChanged += textBoxPass_TextChanged;
             // 
             // labelPassword
             // 
@@ -86,7 +85,6 @@
             txtBoxCorreo.Size = new Size(239, 29);
             txtBoxCorreo.TabIndex = 5;
             txtBoxCorreo.Text = "admin@admin.com";
-            txtBoxCorreo.TextChanged += txtBoxCorreo_TextChanged;
             // 
             // FormEntry
             // 
@@ -101,7 +99,6 @@
             Name = "FormEntry";
             ShowIcon = false;
             StartPosition = FormStartPosition.CenterScreen;
-            Load += FormEntry_Load;
             ResumeLayout(false);
             PerformLayout();
         }
