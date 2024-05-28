@@ -3,24 +3,40 @@
   "WorkspaceRootPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\deposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\deposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\electrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\electrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{C883E06A-61D5-4B06-83E7-35C069F626E3}|ConsoleAppTest\\ConsoleAppTest.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\consoleapptest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C883E06A-61D5-4B06-83E7-35C069F626E3}|ConsoleAppTest\\ConsoleAppTest.csproj|solutionrelative:consoleapptest\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmlog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\frmelectrocrud\\frmdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -58,7 +74,7 @@
       "DocumentGroups": [
         {
           "DockedWidth": 238,
-          "SelectedChildIndex": 10,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
@@ -66,19 +82,70 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Cocina.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Cocina.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Cocina.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Cocina.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Cocina.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAkwFgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T15:29:55.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Electrodomestico.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Electrodomestico.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Electrodomestico.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Electrodomestico.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Electrodomestico.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABYAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T15:13:21.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Deposito.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Deposito.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Deposito.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Deposito.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Deposito.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAJIAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T13:47:03.699Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ConsoleAppTest\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleAppTest\\Program.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ConsoleAppTest\\Program.cs",
+              "RelativeToolTip": "ConsoleAppTest\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-28T04:30:50.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
               "Title": "FrmLog.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmLog.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmLog.cs",
               "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmLog.cs [Dise\u00F1o]",
               "RelativeToolTip": "FrmElectroCRUD\\FrmLog.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T14:36:03.096Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2024-05-27T14:36:03.096Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 6,
               "Title": "FrmLog.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmLog.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmLog.cs",
@@ -86,12 +153,11 @@
               "RelativeToolTip": "FrmElectroCRUD\\FrmLog.cs",
               "ViewState": "AQIAAAkAAAAAAAAAAAAkwBsAAACAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T13:44:51.999Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-27T13:44:51.999Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 8,
               "Title": "FileManager.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\FileManager.cs",
               "RelativeDocumentMoniker": "ClassLibraryElectro\\FileManager.cs",
@@ -99,32 +165,29 @@
               "RelativeToolTip": "ClassLibraryElectro\\FileManager.cs",
               "ViewState": "AQIAAFYAAAAAAAAAAAAkwGcAAACEAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T12:30:27.529Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-27T12:30:27.529Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 11,
               "Title": "FrmDetalles.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmDetalles.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmDetalles.cs",
               "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmDetalles.cs [Dise\u00F1o]",
               "RelativeToolTip": "FrmElectroCRUD\\FrmDetalles.cs [Dise\u00F1o]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T03:59:52.469Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2024-05-27T03:59:52.469Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "FormEntry.cs [Dise\u00F1o]",
+              "DocumentIndex": 14,
+              "Title": "FormEntry.cs [Design]",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FormEntry.cs",
-              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs [Dise\u00F1o]",
-              "RelativeToolTip": "FrmElectroCRUD\\FormEntry.cs [Dise\u00F1o]",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs [Design]",
+              "RelativeToolTip": "FrmElectroCRUD\\FormEntry.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T01:25:39.246Z",
-              "EditorCaption": " [Dise\u00F1o]"
+              "WhenOpened": "2024-05-27T01:25:39.246Z"
             },
             {
               "$type": "Document",
@@ -134,14 +197,14 @@
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmMenu.cs",
               "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmMenu.cs",
               "RelativeToolTip": "FrmElectroCRUD\\FrmMenu.cs",
-              "ViewState": "AQIAAFABAAAAAAAAAAAYwGkBAAAAAAAA",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAYwBwBAAANAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2024-05-26T23:02:18.26Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
+              "DocumentIndex": 12,
               "Title": "UserLogin.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\UserLogin.cs",
               "RelativeDocumentMoniker": "ClassLibraryElectro\\UserLogin.cs",
@@ -153,7 +216,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 10,
               "Title": "FrmMenu.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmMenu.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmMenu.cs",
@@ -165,7 +228,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 9,
               "Title": "FrmDetalles.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmDetalles.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmDetalles.cs",
@@ -173,12 +236,11 @@
               "RelativeToolTip": "FrmElectroCRUD\\FrmDetalles.cs",
               "ViewState": "AQIAAAAAAAAAAAAAAAAqwBAAAAAaAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T04:10:46.758Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-27T04:10:46.758Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 5,
               "Title": "FormEntry.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FormEntry.cs",
@@ -186,12 +248,11 @@
               "RelativeToolTip": "FrmElectroCRUD\\FormEntry.cs",
               "ViewState": "AQIAACMAAAAAAAAAAAAIwDQAAAAgAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-05-27T12:52:24.682Z",
-              "EditorCaption": ""
+              "WhenOpened": "2024-05-27T12:52:24.682Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 15,
               "Title": "FrmHorno.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHorno.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmHorno.cs",
@@ -203,7 +264,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
+              "DocumentIndex": 13,
               "Title": "FrmCocina.cs [Dise\u00F1o]",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmCocina.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmCocina.cs",

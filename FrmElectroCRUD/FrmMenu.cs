@@ -219,34 +219,70 @@ namespace FrmElectroCRUD
 
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            int itemSeleccionado = this.listBox2.SelectedIndex;
+            int indice = this.listBox2.SelectedIndex;
 
-            if (itemSeleccionado != -1)
+            if (indice != -1)
             {
                 DialogResult result = MessageBox.Show("¿Desea eliminar?", "Eliminar producto", MessageBoxButtons.OKCancel);
 
-                if (result == DialogResult.OK)
+                switch (this.listBox2.SelectedItem)
                 {
-                    this.deposito.electrodomesticos.RemoveAt(itemSeleccionado);
-                    Actualizar();
-                }
-            }
-            else
-            {
-                MessageBox.Show($"{mensaje}");
-            }
+                    case HeladeraConFreezer:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (HeladeraConFreezer)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
 
-            /* Ejemplo para sobrecarga de resta: sin usar el metodo RemoAt()
-            if (itemSeleccionado != -1)
-            {
-                FrmHeladera frmHeladera = new FrmHeladera((Heladera)this.deposito.Electrodomesticos[itemSeleccionado]);
-                frmHeladera.ShowDialog();
-                if (frmHeladera.ShowDialog() == DialogResult.OK)
-                {
-                    this.deposito -= frmHeladera.Heladera;
-                    Actualizar();
+                    case Horno:                       
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Horno)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
+                    case Cocina:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Cocina)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
+
+                    case Heladera:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Heladera)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
+
+                    case Microondas:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Microondas)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
+
+                    case Licuadora:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Licuadora)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
+
+                    case Tostadora:
+                        if (result == DialogResult.OK)
+                        {
+                            this.deposito -= (Tostadora)this.deposito.Electrodomesticos[indice];
+                            Actualizar();
+                        }
+                        break;
                 }
-            }*/
+            }
         }
 
         public void Actualizar()

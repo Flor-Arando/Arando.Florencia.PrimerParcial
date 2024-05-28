@@ -21,6 +21,7 @@ namespace Entidades //  ClassLibraryElectro
         private int potencia;
         private double capacidad;
 
+
         public string Nombre
         {
             get { return this.nombre; }
@@ -118,7 +119,7 @@ namespace Entidades //  ClassLibraryElectro
             return electrodomestico is not null && this.nombre == electrodomestico.nombre;
         }
 
-
+       
 
     }
 }

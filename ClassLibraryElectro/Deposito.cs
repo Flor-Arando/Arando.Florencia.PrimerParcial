@@ -23,23 +23,18 @@ namespace Entidades
         {
             get { return this.capacidad; }
             set { this.capacidad = value; }
+
         }
+    
+
         public Deposito() { }
 
-        /*
-        public Deposito()
-        {
-            this.electrodomesticos = new List<Electrodomestico>();
-            this.capacidad = 5;                 
-        }*/
+   
         public Deposito(int capacidad)
         {
             this.electrodomesticos = new List<Electrodomestico>();
             this.capacidad = capacidad;
         }
-
-      
-
 
         // adicion:---------------------------
         public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
@@ -149,6 +144,14 @@ namespace Entidades
            
             return listaOrdenada;
         }
+
+
+        // Sobrecarga del operador implícito para convertir Deposito a int
+        public static implicit operator int(Deposito deposito)
+        {
+            return deposito.capacidad;
+        }
+
 
     }
 }

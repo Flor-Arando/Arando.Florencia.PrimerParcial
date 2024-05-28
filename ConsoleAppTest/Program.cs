@@ -12,10 +12,12 @@ public class Program
     {
 
 
-        Deposito deposito = new Deposito(7);
+        Deposito deposito = new Deposito(3);
+        // Convertimos implícitamente el objeto Electrodomestico a int
+        int cantidad = deposito;
 
-      
-       // Cocina cocina = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+
+        // Cocina cocina = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
         //  Cocina cocina2 = new Cocina("Cocina", 22, 10, 15.5, 4, true, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
         Heladera heladera = new Heladera("Heladera", 100.5, 220, 150, true, false);
         HeladeraConFreezer heladeraConFreezer = new HeladeraConFreezer("Heladera con freezer", 100.5, 220, 150, true, false, true);
@@ -34,8 +36,7 @@ public class Program
          deposito += heladeraConFreezer;
          deposito += licuadora;       
          deposito += microondas;
-
-        // 2 veces horno y 3 heladeras      
+    
         // Console.WriteLine(deposito.Mostrar());
         /*
                if( deposito.inlude == cocina)
@@ -53,7 +54,7 @@ public class Program
        // Console.WriteLine(deposito.electrodomesticos);
 
         FileManager fileManager = new FileManager();
-       // fileManager.EscribirLista(deposito.electrodomesticos);
+        // fileManager.EscribirLista(deposito.electrodomesticos);
 
 
 
@@ -68,10 +69,11 @@ public class Program
 
 
 
-       // deposito.OrdenarPorNombreDesc(deposito.Electrodomesticos);
-       // deposito.OrdenarPorMenorPrecio();
+        // deposito.OrdenarPorNombreDesc(deposito.Electrodomesticos);
+        // deposito.OrdenarPorMenorPrecio();
 
-
+        // Mostramos el resultado
+        Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
         Console.WriteLine("**********************************");
         // Deposito deposito2 = new Deposito(7);
         //  deposito2 = deposito;
@@ -103,9 +105,9 @@ public class Program
 
         //------------ serializar xml-------------------------------------------------------
 
-       // string rutaEscritorio = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-       // string rutaArchivo = Path.Combine(rutaEscritorio, "electrodomesticos.json");
-       // FileManager fileManager1 = new FileManager();
+        // string rutaEscritorio = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
+        // string rutaArchivo = Path.Combine(rutaEscritorio, "electrodomesticos.json");
+        // FileManager fileManager1 = new FileManager();
 
         // fileManager1.SerializarAXML(rutaArchivo, deposito); // No importa que la instancia sea Electrodomestico
         // o de su propia clase como "Cocina cocina..."
@@ -136,7 +138,9 @@ public class Program
         {
             Console.WriteLine(item.Mostrar());
         } */
-         
 
+        
+       
     }
+     
 }
