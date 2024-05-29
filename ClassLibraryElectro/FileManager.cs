@@ -21,7 +21,7 @@ namespace Entidades
         }
 
         /// <summary>
-        /// Método para desearilizar el archivo Json de usuarios.
+        /// Método para desearilizar el archivo Json de usuarios se debe encontrar en el escritorio si o si como consigna del tp que se entrego principalmente. 
         /// </summary>
         /// <returns></returns>
         public List<UserLogin> DeserializarJSON()
