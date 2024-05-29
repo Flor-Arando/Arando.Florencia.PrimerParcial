@@ -14,7 +14,7 @@ namespace Entidades
         public string correo { get; set; }
         public string clave { get; set; }
         public string perfil { get; set; }
-
+     
         public UserLogin() { }
         public UserLogin(string apellido, string nombre, int legajo, string correo, string clave, string perfil)
         {
@@ -25,13 +25,13 @@ namespace Entidades
             this.clave = clave;
             this.perfil = perfil;
         }
-        /*
-        public override string ToString()
-        {
-            return $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} - {this.apellido} - {this.nombre} - {this.legajo} - {this.correo} - {this.perfil}";
-        }*/
 
-        // Sobrecargas que se validan por correo y clave del usuario ingresado
+        /// <summary>
+        /// Sobrecargas que se validan por correo y clave del usuario ingresado
+        /// </summary>
+        /// <param name="usuarioA"></param>
+        /// <param name="usuarioB"></param>
+        /// <returns></returns>
         public static bool operator ==(UserLogin usuarioA, UserLogin usuarioB)
         {
             return (usuarioA.correo == usuarioB.correo) && (usuarioA.clave == usuarioB.clave);

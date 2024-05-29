@@ -20,26 +20,29 @@ namespace FrmElectroCRUD
     {
 
         protected Deposito deposito;
+        public int cantidad;
         public Deposito Deposito
         {
             get { return deposito; }
             set { deposito = value; }
-        }
-
-        public ListBox GetListBoxAgregados()
-        {
-            return this.listBox2;
-        }
-        public FrmMenu(string valor)
+        }      
+        public FrmMenu(string NombreUsuario)
         {
             InitializeComponent();
-            this.toolStripLabel1.Text = valor;
+            this.toolStripLabel1.Text = NombreUsuario;
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
             this.StartPosition = FormStartPosition.CenterScreen;
             this.deposito = new Deposito(3);
+            this.cantidad = this.deposito;
         }
 
         string mensaje = "No seleccionó ningún producto";
+
+        /// <summary>
+        /// Ingresa objetos a la colección mediante la sobrecarga del operador de adición.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnCrear_Click(object sender, EventArgs e)
         {
             if (listBox1.SelectedIndex != -1)
@@ -53,9 +56,10 @@ namespace FrmElectroCRUD
                         {
                             this.deposito += frmCocina.Cocina;
                             Actualizar();
-                            MessageBox.Show($"{this.deposito.Mostrar()}");
-                            /*
-                            if(this.deposito.electrodomesticos.Contains(frmCocina.Cocina))
+                            
+                           /* MessageBox.Show($"{this.deposito.Mostrar()}");
+                            
+                            if(this.deposito.electrodomesticos   Contains(frmCocina.Cocina))
                             {
                                 // un msjito de repetido. si usa auto ya estaria , y sino recorrer. metodo en deposito q haga eso.
                                 MessageBox.Show("Repetido");
@@ -122,7 +126,7 @@ namespace FrmElectroCRUD
                             this.deposito += frmTostadora.Tostadora;
                             Actualizar();
                         }
-                        break;
+                        break;                       
                 }
             }
             else
@@ -131,7 +135,11 @@ namespace FrmElectroCRUD
             }
 
         }
-
+        /// <summary>
+        /// Actualiza el estado de la información del item seleccionado.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnEditar_Click(object sender, EventArgs e)
         {
             int indice = this.listBox2.SelectedIndex;
@@ -142,7 +150,6 @@ namespace FrmElectroCRUD
                 {
                     case HeladeraConFreezer:
                         FrmHeladeraConFreezer frmHeladeraConFreezer = new FrmHeladeraConFreezer((HeladeraConFreezer)this.deposito.Electrodomesticos[indice]);
-                        frmHeladeraConFreezer.ShowDialog();
                         if (frmHeladeraConFreezer.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmHeladeraConFreezer.HeladeraConFreezer;
@@ -152,7 +159,6 @@ namespace FrmElectroCRUD
 
                     case Horno:
                         FrmHorno frmHorno = new FrmHorno((Horno)this.deposito.Electrodomesticos[indice]);
-                        frmHorno.ShowDialog();
                         if (frmHorno.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmHorno.Horno;
@@ -162,7 +168,6 @@ namespace FrmElectroCRUD
 
                     case Cocina:
                         FrmCocina frmCocina = new FrmCocina((Cocina)this.deposito.Electrodomesticos[indice]);
-                        frmCocina.ShowDialog();
                         if (frmCocina.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmCocina.Cocina;
@@ -172,7 +177,6 @@ namespace FrmElectroCRUD
 
                     case Heladera:
                         FrmHeladera frmHeladera = new FrmHeladera((Heladera)this.deposito.Electrodomesticos[indice]);
-                        frmHeladera.ShowDialog();
                         if (frmHeladera.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmHeladera.Heladera;
@@ -182,7 +186,6 @@ namespace FrmElectroCRUD
 
                     case Microondas:
                         FrmMicroondas frmMicroondas = new FrmMicroondas((Microondas)this.deposito.Electrodomesticos[indice]);
-                        frmMicroondas.ShowDialog();
                         if (frmMicroondas.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmMicroondas.Microondas;
@@ -192,7 +195,6 @@ namespace FrmElectroCRUD
 
                     case Licuadora:
                         FrmLicuadora frmLicuadora = new FrmLicuadora((Licuadora)this.deposito.Electrodomesticos[indice]);
-                        frmLicuadora.ShowDialog();
                         if (frmLicuadora.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.electrodomesticos[indice] = frmLicuadora.Licuadora;
@@ -202,7 +204,6 @@ namespace FrmElectroCRUD
 
                     case Tostadora:
                         FrmTostadora frmTostadora = new FrmTostadora((Tostadora)this.deposito.Electrodomesticos[indice]);
-                        frmTostadora.ShowDialog();
                         if (frmTostadora.ShowDialog() == DialogResult.OK)
                         {
                             this.deposito.Electrodomesticos[indice] = frmTostadora.Tostadora;
@@ -217,6 +218,11 @@ namespace FrmElectroCRUD
             }
         }
 
+        /// <summary>
+        /// Elimina los objetos de la colección mediante la sobrecarga del operador de sustracción(-).
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnEliminar_Click(object sender, EventArgs e)
         {
             int indice = this.listBox2.SelectedIndex;
@@ -285,6 +291,9 @@ namespace FrmElectroCRUD
             }
         }
 
+        /// <summary>
+        /// Actualiza los items que contiene la lista de electrodomésticos en el visor principal.
+        /// </summary>
         public void Actualizar()
         {
             this.listBox2.Items.Clear();
@@ -295,6 +304,11 @@ namespace FrmElectroCRUD
             }
         }
 
+        /// <summary>
+        /// Muestra la infomación completa de cada electrodoméstico que se haya seleccionado del visor principal.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnDetalle_Click(object sender, EventArgs e)
         {
             if (this.listBox2.SelectedIndex != -1)
@@ -343,36 +357,45 @@ namespace FrmElectroCRUD
             Actualizar();
         }
 
+        /// <summary>
+        /// Método que posibilita al usuario elegir la ubicación para buscar y abrir el archivo deserializado.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void abrirToolStripMenuItem_Click(object sender, EventArgs e)
         {
             this.openFileDialog1.Title = "Abrir archivo XML";
-            this.openFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
+            this.openFileDialog1.Filter = "XML files|*.xml";
             this.openFileDialog1.DefaultExt = "xml";
-            this.openFileDialog1.FileName = "electros";
 
             DialogResult rta = this.openFileDialog1.ShowDialog();
 
             if (rta == DialogResult.OK)
             {
-                FileManager fileManager = new FileManager();
+                FileManager fileManager = new FileManager(this.openFileDialog1.FileName);                
+                MessageBox.Show($"{this.openFileDialog1.FileName}");
                 this.deposito.Electrodomesticos = fileManager.LeerLista();
                 Actualizar();
             }
         }
 
+        /// <summary>
+        /// Método que posibilita al usuario elegir la ubicación para guardar el archivo serializado.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void guardarToolStripMenuItem1_Click(object sender, EventArgs e)
         {
             this.saveFileDialog1.Title = "Guardar archivo XML";
-            this.saveFileDialog1.Filter = "XML files|*.xml|TXT files|*.txt";
+            this.saveFileDialog1.Filter = "XML files|*.xml";
             this.saveFileDialog1.DefaultExt = "xml";
-            // this.saveFileDialog1.CheckPathExists = true;
-            // this.saveFileDialog1.CheckFileExists = false;
 
             DialogResult rta = this.saveFileDialog1.ShowDialog();
 
             if (rta == DialogResult.OK)
             {
-                FileManager fileManager = new FileManager();
+                FileManager fileManager = new FileManager(this.saveFileDialog1.FileName);
+                MessageBox.Show($"{this.saveFileDialog1.FileName}");
                 fileManager.EscribirLista(this.deposito.Electrodomesticos);
             }
         }
@@ -391,6 +414,11 @@ namespace FrmElectroCRUD
             }
         }
 
+        /// <summary>
+        /// Muestra la informaciín del usuario que accedió a la aplicación.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void usuariosToolStripMenuItem_Click(object sender, EventArgs e)
         {
             FrmLog frmLog = new FrmLog();

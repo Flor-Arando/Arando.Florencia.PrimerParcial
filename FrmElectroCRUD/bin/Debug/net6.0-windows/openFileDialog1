@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ArrayOfElectrodomestico xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <Electrodomestico xsi:type="Heladera">
+    <Nombre>vvvvvv</Nombre>
+    <Precio>5</Precio>
+    <Potencia>4</Potencia>
+    <Capacidad>4</Capacidad>
+    <TieneDispenserDeAgua>false</TieneDispenserDeAgua>
+    <LuzInterior>false</LuzInterior>
+  </Electrodomestico>
+</ArrayOfElectrodomestico>

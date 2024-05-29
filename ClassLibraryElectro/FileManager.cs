@@ -15,12 +15,9 @@ namespace Entidades
     public class FileManager
     {
         public string path;
- 
-        public FileManager()
-        {
-            this.path = Environment.GetFolderPath(Environment.SpecialFolder.Desktop);
-            this.path += "/serializar FrmCRUD/";
-            //this.path += "/Electrodomésticos/";
+        public FileManager(string path)
+        {         
+            this.path = path;           
         }
 
         /// <summary>
@@ -29,15 +26,15 @@ namespace Entidades
         /// <returns></returns>
         public List<UserLogin> DeserializarJSON()
         {
-             
+           string filePath = Path.Combine(this.path, "MOCK_DATA.json");
+
             List<UserLogin> listaUsuarios = new List<UserLogin>();
-            using (StreamReader streamReader = new StreamReader(this.path + "MOCK_DATA.json"))
+            using (StreamReader streamReader = new StreamReader(filePath))
             {
                 string usuariosJson = streamReader.ReadToEnd();
                 listaUsuarios = JsonSerializer.Deserialize<List<UserLogin>>(usuariosJson);
             }
             return listaUsuarios;
-
         }
 
         /// <summary>
@@ -47,60 +44,41 @@ namespace Entidades
         /// <exception cref="Exception"></exception>
         public void EscribirLista(List<Electrodomestico> electros)
         {           
-            string completa = this.path + "electros.xml";
-
-            try
+            using (StreamWriter sw = new StreamWriter(this.path))
             {
-                if(!Directory.Exists(path))
-                {
-                    Directory.CreateDirectory(path);
-                }
-
-                using (StreamWriter sw = new StreamWriter(completa))
-                {
-                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
-                    xmlSerializer.Serialize(sw, electros);
-                }
-            }
-            catch (Exception e)
-            {
-                throw new Exception($"Error al serializar el archivo {completa}");
-            }
+                XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
+                xmlSerializer.Serialize(sw, electros);
+            }          
         }
 
         /// <summary>
-        /// Método para desearilizar el archivo XML en una lista.
+        /// Método para deserializar la lista de electrodomésticos en archivo XML.
         /// </summary>
         /// <returns></returns>
         /// <exception cref="Exception"></exception>
         public List<Electrodomestico> LeerLista()
         {          
-            string completa = this.path + "electros.xml";
             List<Electrodomestico> lista = null;
-
-            try
+               
+            using (StreamReader sr = new StreamReader(this.path))
             {
-                if (!Directory.Exists(path))
-                {
-                    Directory.CreateDirectory(path);
-                }
-
-                using (StreamReader sr = new StreamReader(completa))
-                {
-                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
-                    lista = (List<Electrodomestico>)xmlSerializer.Deserialize(sr);
-                }
-                return lista;
+                XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
+                lista = (List<Electrodomestico>)xmlSerializer.Deserialize(sr);
             }
-            catch (Exception e)
-            {
-                throw new Exception($"Error al deserializar el archivo {completa}");
-            }
+            return lista;           
         }
 
+        /// <summary>
+        /// Creación de un archivo usuarios.log que agrega la información de los usuarios que accedieron a la aplicación.
+        /// </summary>
+        /// <param name="apellido"></param>
+        /// <param name="nombre"></param>
+        /// <param name="legajo"></param>
+        /// <param name="correo"></param>
+        /// <param name="perfil"></param>
+        /// <returns></returns>
         public string Log(string apellido, string nombre, int legajo, string correo, string perfil)
-        {
-            // Define el archivo de log en el directorio de documentos 
+        {           
             string logFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "usuarios.log.txt");
 
             string info = $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} - {apellido} - {nombre} - {legajo} - {correo} - {perfil}";

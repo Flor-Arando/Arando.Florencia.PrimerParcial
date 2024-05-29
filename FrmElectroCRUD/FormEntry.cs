@@ -1,18 +1,31 @@
-//using ClassLibraryElectro;
+
 using Entidades;
 using System.Diagnostics;
 using System.Text.Json;
 
 namespace FrmElectroCRUD
 {
+    /// <summary>
+    /// Formulario para iniciar sesión.
+    /// </summary>
     public partial class FormEntry : Form
     {
-        public string correoIngresado;
-        public string claveIngresada;
-        public string apellido;
-
+        protected string correoIngresado;
+        protected string claveIngresada;
         private UserLogin user;
+        public string CorreoIngresado
+        {
+            get { return this.correoIngresado; }
+            set { this.correoIngresado = value;}    
+        }
 
+        public string ClaveIngresada
+        {
+            get { return this.claveIngresada; }
+            set { this.claveIngresada = value;}
+        }
+
+        
         public FormEntry()
         {
             InitializeComponent();
@@ -24,21 +37,30 @@ namespace FrmElectroCRUD
             this.txtBoxCorreo.Text = user.correo;
             this.textBoxPass.Text = user.clave;          
         }
+        /// <summary>
+        /// Ingreso del usuario a la aplicación.
+        /// </summary>
+        /// <param name="sender"></param>
+        /// <param name="e"></param>
         private void btnLogin_Click(object sender, EventArgs e)
         {
-            this.claveIngresada = this.textBoxPass.Text;
-            this.correoIngresado = this.txtBoxCorreo.Text;
+            this.ClaveIngresada = this.textBoxPass.Text;
+            this.CorreoIngresado = this.txtBoxCorreo.Text;
             this.DialogResult = DialogResult.OK;
             AcessoAlUsuario();        
         }
-      
+        
+        /// <summary>
+        /// Validación del usuario mediante la sobrecarga del operador de igualdad para verificar el ingreso a la 
+        /// aplicación a través de la deserialización del archivo usuarios.json.  
+        /// </summary>
         private void AcessoAlUsuario()
         {
-            FileManager fileManager = new FileManager();
+            FileManager fileManager = new FileManager(Environment.GetFolderPath(Environment.SpecialFolder.Desktop));
             List<UserLogin> listaUsuario = fileManager.DeserializarJSON();
             UserLogin usuarioIngresado = new UserLogin();
-            usuarioIngresado.correo = this.correoIngresado;
-            usuarioIngresado.clave = this.claveIngresada;
+            usuarioIngresado.correo = this.CorreoIngresado;
+            usuarioIngresado.clave = this.ClaveIngresada;
 
             bool esta = false;
 
@@ -61,11 +83,13 @@ namespace FrmElectroCRUD
             }
         }
 
+        /// <summary>
+        /// Refresca los campos de texto para que el usuario reingrese nuevamente los datos del ingreso.
+        /// </summary>
         public void ActualizarTxt()
         {
             this.txtBoxCorreo.Text = string.Empty;
             this.textBoxPass.Text = string.Empty;
-        }
-     
+        }    
     }
 }
