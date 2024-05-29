@@ -71,7 +71,7 @@
             Controls.Add(label1);
             Controls.Add(checkBoxPulsador);
             Name = "FrmLicuadora";
-            Text = "FrmLicuadora";
+            Text = "Licuadora";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

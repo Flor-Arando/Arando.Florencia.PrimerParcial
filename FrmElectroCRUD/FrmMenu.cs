@@ -32,7 +32,7 @@ namespace FrmElectroCRUD
             this.toolStripLabel1.Text = NombreUsuario;
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
             this.StartPosition = FormStartPosition.CenterScreen;
-            this.deposito = new Deposito(3);
+            this.deposito = new Deposito(7);
             this.cantidad = this.deposito;
         }
 
@@ -314,7 +314,7 @@ namespace FrmElectroCRUD
             if (this.listBox2.SelectedIndex != -1)
             {
                 Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
-                FrmDetalles frmDetalles = new FrmDetalles(electro.Operar() + electro.Mostrar() + electro);
+                FrmDetalles frmDetalles = new FrmDetalles(electro.Mostrar() + electro.Operar());
                 frmDetalles.ShowDialog();
             }
             else

@@ -62,7 +62,7 @@
             Controls.Add(checkBoxTieneLuz);
             Controls.Add(checkBoxDispenser);
             Name = "FrmHeladera";
-            Text = "FrmHeladera";
+            Text = "Heladera";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

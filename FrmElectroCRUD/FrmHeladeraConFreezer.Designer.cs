@@ -49,7 +49,7 @@
             ClientSize = new Size(688, 557);
             Controls.Add(checkBoxFHielo);
             Name = "FrmHeladeraConFreezer";
-            Text = "FrmHeladeraConFreezer";
+            Text = "Heladera Con Freezer";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

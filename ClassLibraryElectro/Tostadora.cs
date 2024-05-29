@@ -1,4 +1,4 @@
-﻿//using ClassLibraryElectro;
+﻿
 using Entidades;
 using System;
 using System.Collections.Generic;
@@ -10,7 +10,7 @@ namespace Entidades
 {
     public sealed class Tostadora : Electrodomestico
     {
-        private bool tieneRanuras { get; set; } // puede descongelar()
+        private bool tieneRanuras { get; set; }
         private int cantNiveles { get; set; }
 
         public bool TieneRanuras
@@ -36,16 +36,34 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.Mostrar()); // reutilizo código
-            sb.AppendLine("Tiene Ranuras: " + this.tieneRanuras);
+            sb.Append(base.Mostrar());
+            sb.AppendLine("Contiene:");
+            if (this.tieneRanuras)
+            {
+                sb.AppendLine("Ranuras: SI");
+            }
+            else
+            {
+                sb.AppendLine("Ranuras: NO");
+            }
             sb.AppendLine("Cantidad De Niveles: " + this.cantNiveles);
+            sb.AppendLine(Tostar() + "\n");
+            return sb.ToString();
+        }
+
+        public string Tostar()
+        {
+            StringBuilder sb = new StringBuilder();
+          
+            sb.AppendLine("Funcionalidad: Tostar." + "\n");
 
             return sb.ToString();
         }
-        public override string Operar() // arrelgar 
+        public override string Operar()
         {
             StringBuilder sb = new StringBuilder();
 
+            sb.AppendLine("Descripción:");
             sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
                 $" Watts con capacidad máxima de {this.Capacidad} Lts. Puede contener:");
             sb.AppendLine($"Cantidad De Niveles: {this.cantNiveles}");
@@ -61,7 +79,5 @@ namespace Entidades
             return sb.ToString();
 
         }
-
-        public void Tostar() { }
     }
 }

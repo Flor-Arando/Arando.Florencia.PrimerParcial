@@ -62,7 +62,7 @@
             Controls.Add(checkBoxGrill);
             Controls.Add(checkBoxTieneLuz);
             Name = "FrmMicroondas";
-            Text = "FrmMicroondas";
+            Text = "Microondas";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

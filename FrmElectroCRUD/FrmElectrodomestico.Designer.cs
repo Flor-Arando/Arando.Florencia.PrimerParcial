@@ -94,9 +94,9 @@
             lblPotencia.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblPotencia.Location = new Point(51, 201);
             lblPotencia.Name = "lblPotencia";
-            lblPotencia.Size = new Size(90, 19);
+            lblPotencia.Size = new Size(162, 19);
             lblPotencia.TabIndex = 6;
-            lblPotencia.Text = "Potencia:";
+            lblPotencia.Text = "Potencia (Watts):";
             // 
             // txtPotencia
             // 
@@ -120,9 +120,9 @@
             lblCapacidad.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCapacidad.Location = new Point(51, 288);
             lblCapacidad.Name = "lblCapacidad";
-            lblCapacidad.Size = new Size(99, 19);
+            lblCapacidad.Size = new Size(180, 19);
             lblCapacidad.TabIndex = 9;
-            lblCapacidad.Text = "Capacidad:";
+            lblCapacidad.Text = "Capacidad (Litros):";
             // 
             // btnCancelar
             // 

@@ -24,19 +24,22 @@ namespace Entidades
             get { return this.capacidad; }
             set { this.capacidad = value; }
 
-        }
-    
+        }   
 
         public Deposito() { }
 
-   
         public Deposito(int capacidad)
         {
             this.electrodomesticos = new List<Electrodomestico>();
             this.capacidad = capacidad;
         }
 
-        // adicion:---------------------------
+        /// <summary>
+        /// Sobrecarga de operador de adicion verificando a través de la igualdad si está incluido o no.
+        /// </summary>
+        /// <param name="deposito"></param>
+        /// <param name="electrodomestico"></param>
+        /// <returns></returns>
         public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
         {
             bool esta = false;
@@ -63,7 +66,13 @@ namespace Entidades
             return deposito;
         }
 
-        //sustración----------------------------------------
+
+        /// <summary>
+        /// Sobrecarga de operador de sustración.
+        /// </summary>
+        /// <param name="deposito"></param>
+        /// <param name="electrodomestico"></param>
+        /// <returns></returns>
         public static Deposito operator -(Deposito deposito, Electrodomestico electrodomestico)
         {
             deposito.electrodomesticos.Remove(electrodomestico);
@@ -144,9 +153,11 @@ namespace Entidades
            
             return listaOrdenada;
         }
-
-
-        // Sobrecarga del operador implícito para convertir Deposito a int
+ 
+        /// <summary>
+        /// Sobrecarga del operador implícito para convertir Deposito a int.
+        /// </summary>
+        /// <param name="deposito"></param>
         public static implicit operator int(Deposito deposito)
         {
             return deposito.capacidad;

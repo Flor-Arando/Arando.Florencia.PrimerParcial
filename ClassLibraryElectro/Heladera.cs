@@ -39,6 +39,7 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
+            sb.AppendLine("Puede contener:");
             if (this.tieneDispenserDeAgua)
             {
                 sb.AppendLine("Dispenser De Agua: SI");
@@ -55,16 +56,23 @@ namespace Entidades
             {
                 sb.AppendLine("Contiene Luz Interior: NO");
             }
+            sb.AppendLine(Enfriar() + "\n");
 
             return sb.ToString();
         }
 
-        public override string Operar() // ok
+        public virtual string Enfriar()
+        {
+            StringBuilder sb = new StringBuilder();
+            sb.AppendLine("Funcionalidad: Enfriar. \n");
+            return sb.ToString();
+        }
+        public override string Operar()
         {           
             StringBuilder sb = new StringBuilder();
-
+            sb.AppendLine("Descripción:");
             sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. También puede contener: ");
+                $" Watts con capacidad máxima de {this.Capacidad} Lts. Contiene: ");
 
             if (this.tieneDispenserDeAgua)
             {

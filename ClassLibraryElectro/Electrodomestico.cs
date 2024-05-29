@@ -3,10 +3,11 @@ using System.Text;
 using System.Xml.Serialization;
 
 
-
-namespace Entidades //  ClassLibraryElectro
+namespace Entidades
 {
-    //lo incluyo para trabajar con instancias derivadas bajo una referencia de clase base.
+    /// <summary>
+    /// Se incluye para trabajar con instancias derivadas bajo una referencia de clase base.
+    /// </summary>
     [XmlInclude(typeof(Horno))]
     [XmlInclude(typeof(Tostadora))]
     [XmlInclude(typeof(Cocina))]  
@@ -76,16 +77,16 @@ namespace Entidades //  ClassLibraryElectro
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.AppendLine("Nombre:" + this.nombre);
+            sb.AppendLine($"Nombre: {this.nombre}");
             sb.AppendLine($"Precio: {this.precio} $");
-            sb.AppendLine($"Potencia: {this.potencia} Watts");
-            sb.AppendLine($"Capacidad: {this.capacidad} Litros");
+            sb.AppendLine($"Potencia: {this.potencia} Watts.");
+            sb.AppendLine($"Capacidad: {this.capacidad} Litros. \n");
            
             return sb.ToString();
         }
         public override string ToString()
         {
-            return $"Nombre: {this.nombre} Precio: {this.precio} $";
+            return $"{this.nombre} - {this.precio} $";
         }
 
         /// <summary>
@@ -118,8 +119,5 @@ namespace Entidades //  ClassLibraryElectro
             Electrodomestico electrodomestico = obj as Electrodomestico;
             return electrodomestico is not null && this.nombre == electrodomestico.nombre;
         }
-
-       
-
     }
 }

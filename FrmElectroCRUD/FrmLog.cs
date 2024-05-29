@@ -23,6 +23,9 @@ namespace FrmElectroCRUD
             this.Close();
         }
 
+        /// <summary>
+        /// Muestra el visualizador de archivo usaurios.log
+        /// </summary>
         private void LoadLog()
         {
             string logPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "usuarios.log.txt");

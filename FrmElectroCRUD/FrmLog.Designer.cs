@@ -73,6 +73,7 @@
             Controls.Add(btnVolver);
             Controls.Add(richTextBoxUsuario);
             Name = "FrmLog";
+            ShowIcon = false;
             Text = "Detalles del usuario";
             ResumeLayout(false);
             PerformLayout();

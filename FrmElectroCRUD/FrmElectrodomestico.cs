@@ -31,6 +31,10 @@ namespace FrmElectroCRUD
             this.DialogResult = DialogResult.Cancel;
         }
 
+        /// <summary>
+        /// Valida los campos de texto que escribe el usuario. 
+        /// </summary>
+        /// <returns></returns>
         public bool ValidarTextBoxes()
         {
             bool esValido = true;
@@ -39,22 +43,19 @@ namespace FrmElectroCRUD
 
             string mensaje = "no puede estar vacío, ser un texto ó un número negativo.";
 
-            // Validar textBox1
             if (int.TryParse(txtNombre.Text, out i) || string.IsNullOrWhiteSpace(txtNombre.Text))
             {
                 MessageBox.Show($"Nombre no puede estar vacío o ser un número.");
                 esValido = false;
             }
 
-            // Validar textBox2
             if ((!double.TryParse(txtPrecio.Text, out e)) || (double.IsNegative(double.Parse(txtPrecio.Text))))
             {
 
                 MessageBox.Show($"Precio {mensaje}");
                 esValido = false;
             }
-
-            // Validar textBox3
+           
             if ((!int.TryParse(txtPotencia.Text, out i)) || int.Parse(txtPotencia.Text) < 0)
             {
                 MessageBox.Show($"Potencia {mensaje}");

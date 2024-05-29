@@ -58,9 +58,5 @@ namespace FrmElectroCRUD
             }           
         }
 
-        private void FrmHorno_Load(object sender, EventArgs e)
-        {
-
-        }
     }
 }

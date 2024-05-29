@@ -1,4 +1,4 @@
-﻿//using ClassLibraryElectro;
+﻿
 using Entidades;
 using System;
 using System.Collections.Generic;
@@ -33,15 +33,23 @@ namespace Entidades
             this.grillElectrico = grillElectrico;
         }
 
-
-
         public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.Mostrar());
+            sb.AppendLine("Contiene:");
             sb.AppendLine("Tiene Luz Interior:" + this.TieneLuzInterior);
             sb.AppendLine("Tiene Grill Eléctrico:" + this.GrillElectrico);
+            sb.AppendLine(Funcion() + "\n");
+            return sb.ToString();
+        }
+
+        public string Funcion()
+        {
+            StringBuilder sb = new StringBuilder();
+           
+            sb.AppendLine("Funcionalidad: Calentar y descongelar.\n");
 
             return sb.ToString();
         }
@@ -50,6 +58,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
+            sb.AppendLine("Descripción:");
             sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
                 $" Watts con capacidad máxima de {this.Capacidad} Lts. Puede contener: ");
             if (this.TieneLuzInterior)
@@ -72,9 +81,6 @@ namespace Entidades
             return sb.ToString();
 
         }
-
-        public void Calentar() { } // TODO: definir su ubicación
-        public void Descongelar() { } // TODO: definir su ubicación
 
     }
 }

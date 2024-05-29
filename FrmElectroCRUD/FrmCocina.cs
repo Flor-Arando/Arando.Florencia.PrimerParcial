@@ -28,7 +28,6 @@ namespace FrmElectroCRUD
         {
             return this.cmbBoxConexion;
         }
-
         public ComboBox GetComboBoxUso()
         {
             return this.cmbBoxTipoUso;
@@ -61,7 +60,6 @@ namespace FrmElectroCRUD
             this.cmbBoxConexion.SelectedItem = c.EtipoDeConexion;
         }
 
-        //Si EsValido devuelve false, mostrar el MessageBox
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
             if (ValidarTextBoxes() == true)
@@ -79,14 +77,7 @@ namespace FrmElectroCRUD
 
                 base.btnAceptar_Click(sender, e);              
             }
-          // ((FrmMenu)Owner).listBox2.Items.Add(cocina);
         }
-
-       
-       
-
-
-
-}
+    }
 }
 

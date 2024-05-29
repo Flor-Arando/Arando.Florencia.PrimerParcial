@@ -41,10 +41,6 @@ namespace Entidades
         {
             return (usuarioA.correo != usuarioB.correo) || (usuarioA.clave != usuarioB.clave);
         }
-
-       
-           
-
     }
 
 }

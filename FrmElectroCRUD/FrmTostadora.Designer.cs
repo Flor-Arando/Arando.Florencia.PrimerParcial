@@ -72,7 +72,7 @@
             Controls.Add(checkBoxRanuras);
             Controls.Add(lblCantNivel);
             Name = "FrmTostadora";
-            Text = "FrmTostadora";
+            Text = "Tostadora";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);

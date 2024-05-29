@@ -36,15 +36,16 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             label1.Location = new Point(208, 35);
             label1.Name = "label1";
-            label1.Size = new Size(235, 21);
+            label1.Size = new Size(269, 23);
             label1.TabIndex = 1;
             label1.Text = "INFORMACIÓN DEL PRODUCTO";
             // 
             // richTextBoxDetalles
             // 
+            richTextBoxDetalles.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             richTextBoxDetalles.Location = new Point(66, 78);
             richTextBoxDetalles.Name = "richTextBoxDetalles";
             richTextBoxDetalles.ReadOnly = true;
@@ -54,7 +55,7 @@
             // 
             // btnVolver
             // 
-            btnVolver.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnVolver.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnVolver.Location = new Point(248, 490);
             btnVolver.Name = "btnVolver";
             btnVolver.Size = new Size(152, 30);
@@ -73,6 +74,7 @@
             Controls.Add(label1);
             MinimizeBox = false;
             Name = "FrmDetalles";
+            ShowIcon = false;
             Text = "Detalles del producto";
             TopMost = true;
             ResumeLayout(false);

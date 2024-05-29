@@ -37,14 +37,15 @@ namespace Entidades
             {
                 sb.AppendLine("Fabrica hielo: NO");
             }
+            //sb.AppendLine(Enfriar() + "\n");
 
             return sb.ToString();
         }
 
-        public string Congelar()
+        public override string Enfriar()
         {
             StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Funcionalidad: Congelar ");
+            sb.AppendLine("Funcionalidad: Congelar. \n");
             return sb.ToString();
         }
 
@@ -53,7 +54,7 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio} con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. También puede contener: ");
+                $" Watts con capacidad máxima de {this.Capacidad} Lts. Contiene: ");
             if (this.fabricaHielo)
             {
                 sb.AppendLine("Fabrica hielo: SI");

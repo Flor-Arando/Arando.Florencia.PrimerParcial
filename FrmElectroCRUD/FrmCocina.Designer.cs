@@ -88,7 +88,7 @@
             Controls.Add(cmbBoxConexion);
             Controls.Add(cmbBoxTipoUso);
             Name = "FrmCocina";
-            Text = "FrmCocina";
+            Text = "Cocina";
             Controls.SetChildIndex(txtNombre, 0);
             Controls.SetChildIndex(txtPrecio, 0);
             Controls.SetChildIndex(txtPotencia, 0);
