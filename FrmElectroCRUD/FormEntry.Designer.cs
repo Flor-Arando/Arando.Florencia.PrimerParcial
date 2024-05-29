@@ -37,52 +37,53 @@
             // 
             // btnLogin
             // 
-            btnLogin.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnLogin.BackColor = SystemColors.ScrollBar;
+            btnLogin.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnLogin.Location = new Point(55, 333);
             btnLogin.Name = "btnLogin";
             btnLogin.Size = new Size(239, 30);
             btnLogin.TabIndex = 0;
             btnLogin.Text = "LOGIN";
-            btnLogin.UseVisualStyleBackColor = true;
+            btnLogin.UseVisualStyleBackColor = false;
             btnLogin.Click += btnLogin_Click;
             // 
             // labelEmail
             // 
             labelEmail.AutoSize = true;
-            labelEmail.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            labelEmail.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             labelEmail.Location = new Point(55, 47);
             labelEmail.Name = "labelEmail";
-            labelEmail.Size = new Size(61, 21);
+            labelEmail.Size = new Size(66, 23);
             labelEmail.TabIndex = 1;
             labelEmail.Text = "E-mail :";
             // 
             // textBoxPass
             // 
             textBoxPass.BackColor = SystemColors.Window;
-            textBoxPass.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            textBoxPass.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             textBoxPass.Location = new Point(55, 213);
             textBoxPass.Name = "textBoxPass";
-            textBoxPass.Size = new Size(239, 29);
+            textBoxPass.Size = new Size(239, 30);
             textBoxPass.TabIndex = 3;
             textBoxPass.Text = "12345678";
             // 
             // labelPassword
             // 
             labelPassword.AutoSize = true;
-            labelPassword.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            labelPassword.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             labelPassword.Location = new Point(55, 168);
             labelPassword.Name = "labelPassword";
-            labelPassword.Size = new Size(83, 21);
+            labelPassword.Size = new Size(100, 23);
             labelPassword.TabIndex = 4;
-            labelPassword.Text = "Password :";
+            labelPassword.Text = "Contraseña :";
             // 
             // txtBoxCorreo
             // 
             txtBoxCorreo.BackColor = SystemColors.Window;
-            txtBoxCorreo.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxCorreo.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtBoxCorreo.Location = new Point(55, 93);
             txtBoxCorreo.Name = "txtBoxCorreo";
-            txtBoxCorreo.Size = new Size(239, 29);
+            txtBoxCorreo.Size = new Size(239, 30);
             txtBoxCorreo.TabIndex = 5;
             txtBoxCorreo.Text = "admin@admin.com";
             // 
@@ -90,6 +91,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = Color.WhiteSmoke;
             ClientSize = new Size(351, 419);
             Controls.Add(txtBoxCorreo);
             Controls.Add(labelPassword);

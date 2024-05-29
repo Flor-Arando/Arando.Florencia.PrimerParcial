@@ -94,11 +94,6 @@ namespace Entidades
             return sb.ToString();
         }
 
-        public override int GetHashCode()
-        {
-            return base.GetHashCode();
-        }
-
         /// <summary>
         /// Método que ordenada los precios de una lista de menor a mayor.
         /// </summary>

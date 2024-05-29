@@ -32,7 +32,7 @@ namespace FrmElectroCRUD
             this.toolStripLabel1.Text = NombreUsuario;
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
             this.StartPosition = FormStartPosition.CenterScreen;
-            this.deposito = new Deposito(7);
+            this.deposito = new Deposito(14);
             this.cantidad = this.deposito;
         }
 
@@ -56,14 +56,6 @@ namespace FrmElectroCRUD
                         {
                             this.deposito += frmCocina.Cocina;
                             Actualizar();
-                            
-                           /* MessageBox.Show($"{this.deposito.Mostrar()}");
-                            
-                            if(this.deposito.electrodomesticos   Contains(frmCocina.Cocina))
-                            {
-                                // un msjito de repetido. si usa auto ya estaria , y sino recorrer. metodo en deposito q haga eso.
-                                MessageBox.Show("Repetido");
-                            }*/
                         }
                         break;
 
@@ -73,8 +65,7 @@ namespace FrmElectroCRUD
                         if (frmHorno.DialogResult == DialogResult.OK)
                         {
                             this.deposito += frmHorno.Horno;
-                            Actualizar();
-                            MessageBox.Show($"{this.deposito.Mostrar()}");
+                            Actualizar();                           
                         }
                         break;
 

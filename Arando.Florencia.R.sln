@@ -7,8 +7,6 @@ Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Entidades", "ClassLibraryEl
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "FrmElectroCRUD", "FrmElectroCRUD\FrmElectroCRUD.csproj", "{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}"
 EndProject
-Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "ConsoleAppTest", "ConsoleAppTest\ConsoleAppTest.csproj", "{C883E06A-61D5-4B06-83E7-35C069F626E3}"
-EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -23,10 +21,6 @@ Global
 		{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}.Release|Any CPU.Build.0 = Release|Any CPU
-		{C883E06A-61D5-4B06-83E7-35C069F626E3}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
-		{C883E06A-61D5-4B06-83E7-35C069F626E3}.Debug|Any CPU.Build.0 = Debug|Any CPU
-		{C883E06A-61D5-4B06-83E7-35C069F626E3}.Release|Any CPU.ActiveCfg = Release|Any CPU
-		{C883E06A-61D5-4B06-83E7-35C069F626E3}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

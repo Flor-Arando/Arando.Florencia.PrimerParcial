@@ -42,6 +42,8 @@
             nombreAZToolStripMenuItem = new ToolStripMenuItem();
             nombreZAToolStripMenuItem = new ToolStripMenuItem();
             menorPrecioToolStripMenuItem = new ToolStripMenuItem();
+            detallesToolStripMenuItem = new ToolStripMenuItem();
+            usuariosToolStripMenuItem = new ToolStripMenuItem();
             listBox2 = new ListBox();
             label1 = new Label();
             openFileDialog1 = new OpenFileDialog();
@@ -53,8 +55,6 @@
             toolStrip1 = new ToolStrip();
             toolStripLabel1 = new ToolStripLabel();
             toolStripLabel2 = new ToolStripLabel();
-            detallesToolStripMenuItem = new ToolStripMenuItem();
-            usuariosToolStripMenuItem = new ToolStripMenuItem();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
             SuspendLayout();
@@ -63,12 +63,12 @@
             // 
             btnCrear.AutoSizeMode = AutoSizeMode.GrowAndShrink;
             btnCrear.BackColor = Color.FromArgb(0, 192, 0);
-            btnCrear.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnCrear.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnCrear.ForeColor = Color.Black;
-            btnCrear.Location = new Point(70, 419);
+            btnCrear.Location = new Point(70, 391);
             btnCrear.Margin = new Padding(3, 2, 3, 2);
             btnCrear.Name = "btnCrear";
-            btnCrear.Size = new Size(99, 34);
+            btnCrear.Size = new Size(99, 32);
             btnCrear.TabIndex = 0;
             btnCrear.Text = "Agregar";
             btnCrear.UseVisualStyleBackColor = false;
@@ -77,11 +77,11 @@
             // btnEditar
             // 
             btnEditar.BackColor = Color.Orange;
-            btnEditar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            btnEditar.Location = new Point(610, 131);
+            btnEditar.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnEditar.Location = new Point(610, 122);
             btnEditar.Margin = new Padding(3, 2, 3, 2);
             btnEditar.Name = "btnEditar";
-            btnEditar.Size = new Size(98, 34);
+            btnEditar.Size = new Size(98, 32);
             btnEditar.TabIndex = 1;
             btnEditar.Text = "Modificar";
             btnEditar.UseVisualStyleBackColor = false;
@@ -90,11 +90,11 @@
             // btnEliminar
             // 
             btnEliminar.BackColor = Color.Red;
-            btnEliminar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            btnEliminar.Location = new Point(610, 203);
+            btnEliminar.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnEliminar.Location = new Point(610, 189);
             btnEliminar.Margin = new Padding(3, 2, 3, 2);
             btnEliminar.Name = "btnEliminar";
-            btnEliminar.Size = new Size(98, 34);
+            btnEliminar.Size = new Size(98, 32);
             btnEliminar.TabIndex = 2;
             btnEliminar.Text = "Eliminar";
             btnEliminar.UseVisualStyleBackColor = false;
@@ -102,26 +102,26 @@
             // 
             // listBox1
             // 
-            listBox1.Font = new Font("Consolas", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox1.Font = new Font("Comic Sans MS", 11F, FontStyle.Regular, GraphicsUnit.Point);
             listBox1.ForeColor = SystemColors.InfoText;
             listBox1.FormattingEnabled = true;
-            listBox1.ItemHeight = 18;
+            listBox1.ItemHeight = 20;
             listBox1.Items.AddRange(new object[] { "Cocina", "Heladera con Freezer", "Heladera sin Freezer", "Horno", "Licuadora", "Microondas", "Tostadora" });
-            listBox1.Location = new Point(40, 153);
+            listBox1.Location = new Point(40, 124);
             listBox1.Margin = new Padding(3, 2, 3, 2);
             listBox1.Name = "listBox1";
-            listBox1.Size = new Size(170, 130);
+            listBox1.Size = new Size(176, 164);
             listBox1.Sorted = true;
             listBox1.TabIndex = 3;
             // 
             // btnDetalle
             // 
             btnDetalle.BackColor = Color.DodgerBlue;
-            btnDetalle.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            btnDetalle.Location = new Point(610, 283);
+            btnDetalle.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnDetalle.Location = new Point(610, 264);
             btnDetalle.Margin = new Padding(3, 2, 3, 2);
             btnDetalle.Name = "btnDetalle";
-            btnDetalle.Size = new Size(98, 34);
+            btnDetalle.Size = new Size(98, 32);
             btnDetalle.TabIndex = 4;
             btnDetalle.Text = "Ver";
             btnDetalle.UseVisualStyleBackColor = false;
@@ -134,78 +134,96 @@
             menuStrip1.Location = new Point(0, 0);
             menuStrip1.Name = "menuStrip1";
             menuStrip1.Padding = new Padding(5, 2, 0, 2);
-            menuStrip1.Size = new Size(785, 24);
+            menuStrip1.Size = new Size(785, 25);
             menuStrip1.TabIndex = 6;
             menuStrip1.Text = "menuStrip1";
             // 
             // archivoToolStripMenuItem
             // 
             archivoToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { abrirToolStripMenuItem, guardarToolStripMenuItem1 });
+            archivoToolStripMenuItem.Font = new Font("Comic Sans MS", 9F, FontStyle.Regular, GraphicsUnit.Point);
             archivoToolStripMenuItem.Name = "archivoToolStripMenuItem";
-            archivoToolStripMenuItem.Size = new Size(60, 20);
+            archivoToolStripMenuItem.Size = new Size(62, 21);
             archivoToolStripMenuItem.Text = "Archivo";
             // 
             // abrirToolStripMenuItem
             // 
             abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
-            abrirToolStripMenuItem.Size = new Size(180, 22);
+            abrirToolStripMenuItem.Size = new Size(120, 22);
             abrirToolStripMenuItem.Text = "Abrir";
             abrirToolStripMenuItem.Click += abrirToolStripMenuItem_Click;
             // 
             // guardarToolStripMenuItem1
             // 
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
-            guardarToolStripMenuItem1.Size = new Size(180, 22);
+            guardarToolStripMenuItem1.Size = new Size(120, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
             guardarToolStripMenuItem1.Click += guardarToolStripMenuItem1_Click;
             // 
             // verToolStripMenuItem
             // 
             verToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { nombreAZToolStripMenuItem, nombreZAToolStripMenuItem, menorPrecioToolStripMenuItem });
+            verToolStripMenuItem.Font = new Font("Comic Sans MS", 9F, FontStyle.Regular, GraphicsUnit.Point);
             verToolStripMenuItem.Name = "verToolStripMenuItem";
-            verToolStripMenuItem.Size = new Size(62, 20);
+            verToolStripMenuItem.Size = new Size(66, 21);
             verToolStripMenuItem.Text = "Ordenar";
             // 
             // nombreAZToolStripMenuItem
             // 
             nombreAZToolStripMenuItem.Name = "nombreAZToolStripMenuItem";
-            nombreAZToolStripMenuItem.Size = new Size(180, 22);
+            nombreAZToolStripMenuItem.Size = new Size(152, 22);
             nombreAZToolStripMenuItem.Text = "Nombre A - Z";
             nombreAZToolStripMenuItem.Click += nombreAZToolStripMenuItem_Click;
             // 
             // nombreZAToolStripMenuItem
             // 
             nombreZAToolStripMenuItem.Name = "nombreZAToolStripMenuItem";
-            nombreZAToolStripMenuItem.Size = new Size(180, 22);
+            nombreZAToolStripMenuItem.Size = new Size(152, 22);
             nombreZAToolStripMenuItem.Text = "Nombre Z - A";
             nombreZAToolStripMenuItem.Click += nombreZAToolStripMenuItem_Click;
             // 
             // menorPrecioToolStripMenuItem
             // 
             menorPrecioToolStripMenuItem.Name = "menorPrecioToolStripMenuItem";
-            menorPrecioToolStripMenuItem.Size = new Size(180, 22);
+            menorPrecioToolStripMenuItem.Size = new Size(152, 22);
             menorPrecioToolStripMenuItem.Text = "Menor Precio";
             menorPrecioToolStripMenuItem.Click += menorPrecioToolStripMenuItem_Click;
             // 
+            // detallesToolStripMenuItem
+            // 
+            detallesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { usuariosToolStripMenuItem });
+            detallesToolStripMenuItem.Font = new Font("Comic Sans MS", 9F, FontStyle.Regular, GraphicsUnit.Point);
+            detallesToolStripMenuItem.Name = "detallesToolStripMenuItem";
+            detallesToolStripMenuItem.Size = new Size(67, 21);
+            detallesToolStripMenuItem.Text = "Detalles";
+            // 
+            // usuariosToolStripMenuItem
+            // 
+            usuariosToolStripMenuItem.Name = "usuariosToolStripMenuItem";
+            usuariosToolStripMenuItem.Size = new Size(125, 22);
+            usuariosToolStripMenuItem.Text = "Usuarios";
+            usuariosToolStripMenuItem.Click += usuariosToolStripMenuItem_Click;
+            // 
             // listBox2
             // 
-            listBox2.Font = new Font("Consolas", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
+            listBox2.Font = new Font("Comic Sans MS", 11F, FontStyle.Regular, GraphicsUnit.Point);
             listBox2.FormattingEnabled = true;
-            listBox2.ItemHeight = 18;
-            listBox2.Location = new Point(257, 62);
+            listBox2.ItemHeight = 20;
+            listBox2.Location = new Point(263, 58);
+            listBox2.Margin = new Padding(3, 2, 3, 2);
             listBox2.Name = "listBox2";
-            listBox2.Size = new Size(307, 310);
+            listBox2.Size = new Size(297, 284);
             listBox2.TabIndex = 7;
             // 
             // label1
             // 
             label1.AutoSize = true;
             label1.BackColor = SystemColors.Control;
-            label1.Font = new Font("Consolas", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Comic Sans MS", 10F, FontStyle.Regular, GraphicsUnit.Point);
             label1.ForeColor = Color.Red;
-            label1.Location = new Point(342, 403);
+            label1.Location = new Point(323, 373);
             label1.Name = "label1";
-            label1.Size = new Size(160, 17);
+            label1.Size = new Size(141, 19);
             label1.TabIndex = 8;
             label1.Text = "Cantidad Máxima: 14";
             // 
@@ -217,7 +235,7 @@
             // 
             lblNombreUusario.AutoSize = true;
             lblNombreUusario.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            lblNombreUusario.Location = new Point(606, 24);
+            lblNombreUusario.Location = new Point(606, 22);
             lblNombreUusario.Name = "lblNombreUusario";
             lblNombreUusario.Size = new Size(0, 19);
             lblNombreUusario.TabIndex = 10;
@@ -226,7 +244,7 @@
             // 
             lblFecha.AutoSize = true;
             lblFecha.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            lblFecha.Location = new Point(687, 24);
+            lblFecha.Location = new Point(687, 22);
             lblFecha.Name = "lblFecha";
             lblFecha.Size = new Size(0, 19);
             lblFecha.TabIndex = 11;
@@ -234,48 +252,34 @@
             // toolStrip1
             // 
             toolStrip1.Items.AddRange(new ToolStripItem[] { toolStripLabel1, toolStripLabel2 });
-            toolStrip1.Location = new Point(0, 24);
+            toolStrip1.Location = new Point(0, 25);
             toolStrip1.Name = "toolStrip1";
-            toolStrip1.Size = new Size(785, 25);
+            toolStrip1.Size = new Size(785, 26);
             toolStrip1.TabIndex = 12;
             toolStrip1.Text = "toolStrip1";
             // 
             // toolStripLabel1
             // 
             toolStripLabel1.Alignment = ToolStripItemAlignment.Right;
-            toolStripLabel1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            toolStripLabel1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             toolStripLabel1.Name = "toolStripLabel1";
-            toolStripLabel1.Size = new Size(64, 22);
-            toolStripLabel1.Text = "Uusario";
+            toolStripLabel1.Size = new Size(66, 23);
+            toolStripLabel1.Text = "Usuario";
             // 
             // toolStripLabel2
             // 
             toolStripLabel2.Alignment = ToolStripItemAlignment.Right;
-            toolStripLabel2.Font = new Font("Segoe UI", 11F, FontStyle.Regular, GraphicsUnit.Point);
+            toolStripLabel2.Font = new Font("Comic Sans MS", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
             toolStripLabel2.Name = "toolStripLabel2";
-            toolStripLabel2.Size = new Size(47, 22);
+            toolStripLabel2.Size = new Size(50, 23);
             toolStripLabel2.Text = "Fecha";
-            // 
-            // detallesToolStripMenuItem
-            // 
-            detallesToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { usuariosToolStripMenuItem });
-            detallesToolStripMenuItem.Name = "detallesToolStripMenuItem";
-            detallesToolStripMenuItem.Size = new Size(60, 20);
-            detallesToolStripMenuItem.Text = "Detalles";
-            // 
-            // usuariosToolStripMenuItem
-            // 
-            usuariosToolStripMenuItem.Name = "usuariosToolStripMenuItem";
-            usuariosToolStripMenuItem.Size = new Size(180, 22);
-            usuariosToolStripMenuItem.Text = "Usuarios";
-            usuariosToolStripMenuItem.Click += usuariosToolStripMenuItem_Click;
             // 
             // FrmMenu
             // 
-            AutoScaleDimensions = new SizeF(7F, 15F);
+            AutoScaleDimensions = new SizeF(7F, 14F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
-            ClientSize = new Size(785, 511);
+            ClientSize = new Size(785, 477);
             Controls.Add(toolStrip1);
             Controls.Add(lblFecha);
             Controls.Add(lblNombreUusario);
@@ -287,8 +291,10 @@
             Controls.Add(btnEditar);
             Controls.Add(btnCrear);
             Controls.Add(menuStrip1);
+            Font = new Font("Consolas", 9F, FontStyle.Regular, GraphicsUnit.Point);
             FormBorderStyle = FormBorderStyle.FixedDialog;
             MainMenuStrip = menuStrip1;
+            Margin = new Padding(3, 2, 3, 2);
             Name = "FrmMenu";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Gestión de Electrodomésticos";

@@ -35,10 +35,10 @@
             // checkBoxTemporizador
             // 
             checkBoxTemporizador.AutoSize = true;
-            checkBoxTemporizador.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxTemporizador.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxTemporizador.Location = new Point(483, 240);
             checkBoxTemporizador.Name = "checkBoxTemporizador";
-            checkBoxTemporizador.Size = new Size(136, 23);
+            checkBoxTemporizador.Size = new Size(131, 27);
             checkBoxTemporizador.TabIndex = 10;
             checkBoxTemporizador.Text = "Temporizador";
             checkBoxTemporizador.UseVisualStyleBackColor = true;
@@ -46,10 +46,10 @@
             // checkBoxLuz
             // 
             checkBoxLuz.AutoSize = true;
-            checkBoxLuz.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxLuz.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxLuz.Location = new Point(483, 335);
             checkBoxLuz.Name = "checkBoxLuz";
-            checkBoxLuz.Size = new Size(136, 23);
+            checkBoxLuz.Size = new Size(121, 27);
             checkBoxLuz.TabIndex = 11;
             checkBoxLuz.Text = "Luz Interior";
             checkBoxLuz.UseVisualStyleBackColor = true;

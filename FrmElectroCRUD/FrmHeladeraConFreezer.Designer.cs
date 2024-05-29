@@ -34,10 +34,10 @@
             // checkBoxFHielo
             // 
             checkBoxFHielo.AutoSize = true;
-            checkBoxFHielo.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxFHielo.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxFHielo.Location = new Point(486, 243);
             checkBoxFHielo.Name = "checkBoxFHielo";
-            checkBoxFHielo.Size = new Size(145, 23);
+            checkBoxFHielo.Size = new Size(129, 27);
             checkBoxFHielo.TabIndex = 12;
             checkBoxFHielo.Text = "Fabrica Hielo";
             checkBoxFHielo.UseVisualStyleBackColor = true;

@@ -43,7 +43,7 @@
             // btnAceptar
             // 
             btnAceptar.BackColor = Color.Silver;
-            btnAceptar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnAceptar.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnAceptar.Location = new Point(103, 430);
             btnAceptar.Name = "btnAceptar";
             btnAceptar.Size = new Size(90, 31);
@@ -55,79 +55,79 @@
             // lblNombre
             // 
             lblNombre.AutoSize = true;
-            lblNombre.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblNombre.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblNombre.Location = new Point(51, 31);
             lblNombre.Name = "lblNombre";
-            lblNombre.Size = new Size(72, 19);
+            lblNombre.Size = new Size(73, 23);
             lblNombre.TabIndex = 2;
             lblNombre.Text = "Nombre:\r\n";
             // 
             // txtNombre
             // 
-            txtNombre.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtNombre.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtNombre.Location = new Point(51, 63);
             txtNombre.Name = "txtNombre";
-            txtNombre.Size = new Size(329, 26);
+            txtNombre.Size = new Size(329, 30);
             txtNombre.TabIndex = 3;
             // 
             // LblPrecio
             // 
             LblPrecio.AutoSize = true;
-            LblPrecio.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            LblPrecio.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             LblPrecio.Location = new Point(51, 113);
             LblPrecio.Name = "LblPrecio";
-            LblPrecio.Size = new Size(72, 19);
+            LblPrecio.Size = new Size(60, 23);
             LblPrecio.TabIndex = 4;
             LblPrecio.Text = "Precio:";
             // 
             // txtPrecio
             // 
-            txtPrecio.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtPrecio.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtPrecio.Location = new Point(51, 155);
             txtPrecio.Name = "txtPrecio";
-            txtPrecio.Size = new Size(329, 26);
+            txtPrecio.Size = new Size(329, 30);
             txtPrecio.TabIndex = 5;
             // 
             // lblPotencia
             // 
             lblPotencia.AutoSize = true;
-            lblPotencia.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblPotencia.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblPotencia.Location = new Point(51, 201);
             lblPotencia.Name = "lblPotencia";
-            lblPotencia.Size = new Size(162, 19);
+            lblPotencia.Size = new Size(138, 23);
             lblPotencia.TabIndex = 6;
             lblPotencia.Text = "Potencia (Watts):";
             // 
             // txtPotencia
             // 
-            txtPotencia.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtPotencia.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtPotencia.Location = new Point(51, 238);
             txtPotencia.Name = "txtPotencia";
-            txtPotencia.Size = new Size(329, 26);
+            txtPotencia.Size = new Size(329, 30);
             txtPotencia.TabIndex = 7;
             // 
             // txtCapacidad
             // 
-            txtCapacidad.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtCapacidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtCapacidad.Location = new Point(51, 333);
             txtCapacidad.Name = "txtCapacidad";
-            txtCapacidad.Size = new Size(329, 26);
+            txtCapacidad.Size = new Size(329, 30);
             txtCapacidad.TabIndex = 8;
             // 
             // lblCapacidad
             // 
             lblCapacidad.AutoSize = true;
-            lblCapacidad.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblCapacidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCapacidad.Location = new Point(51, 288);
             lblCapacidad.Name = "lblCapacidad";
-            lblCapacidad.Size = new Size(180, 19);
+            lblCapacidad.Size = new Size(150, 23);
             lblCapacidad.TabIndex = 9;
             lblCapacidad.Text = "Capacidad (Litros):";
             // 
             // btnCancelar
             // 
             btnCancelar.BackColor = Color.Silver;
-            btnCancelar.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnCancelar.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnCancelar.Location = new Point(242, 430);
             btnCancelar.Name = "btnCancelar";
             btnCancelar.Size = new Size(90, 31);

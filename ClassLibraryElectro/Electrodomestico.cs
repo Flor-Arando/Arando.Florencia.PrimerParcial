@@ -96,7 +96,7 @@ namespace Entidades
 
       
         /// <summary>
-        /// valida si está en la colección con el operadpr ==, !=
+        /// Sobrecarga de operador de igualdad validando si está en la colección o no.
         /// </summary>
         /// <param name="electrodomesticoA"></param>
         /// <param name="electrodomesticoB"></param>

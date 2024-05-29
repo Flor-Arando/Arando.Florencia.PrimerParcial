@@ -36,31 +36,31 @@
             // lblCantNivel
             // 
             lblCantNivel.AutoSize = true;
-            lblCantNivel.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblCantNivel.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCantNivel.Location = new Point(466, 31);
             lblCantNivel.Name = "lblCantNivel";
-            lblCantNivel.Size = new Size(171, 19);
+            lblCantNivel.Size = new Size(145, 23);
             lblCantNivel.TabIndex = 10;
             lblCantNivel.Text = "Cantidad de Nivel:\r\n";
             // 
             // checkBoxRanuras
             // 
             checkBoxRanuras.AutoSize = true;
-            checkBoxRanuras.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxRanuras.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxRanuras.Location = new Point(466, 158);
             checkBoxRanuras.Name = "checkBoxRanuras";
-            checkBoxRanuras.Size = new Size(127, 23);
+            checkBoxRanuras.Size = new Size(118, 27);
             checkBoxRanuras.TabIndex = 11;
             checkBoxRanuras.Text = "Con Ranuras";
             checkBoxRanuras.UseVisualStyleBackColor = true;
             // 
             // txtBoxCantNiveles
             // 
-            txtBoxCantNiveles.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxCantNiveles.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtBoxCantNiveles.Location = new Point(466, 63);
             txtBoxCantNiveles.Name = "txtBoxCantNiveles";
             txtBoxCantNiveles.RightToLeft = RightToLeft.Yes;
-            txtBoxCantNiveles.Size = new Size(157, 26);
+            txtBoxCantNiveles.Size = new Size(157, 30);
             txtBoxCantNiveles.TabIndex = 12;
             // 
             // FrmTostadora

@@ -35,10 +35,10 @@
             // checkBoxDispenser
             // 
             checkBoxDispenser.AutoSize = true;
-            checkBoxDispenser.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxDispenser.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxDispenser.Location = new Point(486, 83);
             checkBoxDispenser.Name = "checkBoxDispenser";
-            checkBoxDispenser.Size = new Size(181, 23);
+            checkBoxDispenser.Size = new Size(167, 27);
             checkBoxDispenser.TabIndex = 10;
             checkBoxDispenser.Text = "Dispenser De Agua";
             checkBoxDispenser.UseVisualStyleBackColor = true;
@@ -46,10 +46,10 @@
             // checkBoxTieneLuz
             // 
             checkBoxTieneLuz.AutoSize = true;
-            checkBoxTieneLuz.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxTieneLuz.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxTieneLuz.Location = new Point(486, 158);
             checkBoxTieneLuz.Name = "checkBoxTieneLuz";
-            checkBoxTieneLuz.Size = new Size(136, 23);
+            checkBoxTieneLuz.Size = new Size(121, 27);
             checkBoxTieneLuz.TabIndex = 11;
             checkBoxTieneLuz.Text = "Luz Interior";
             checkBoxTieneLuz.UseVisualStyleBackColor = true;

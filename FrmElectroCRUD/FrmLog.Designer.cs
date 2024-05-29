@@ -35,7 +35,7 @@
             // 
             // richTextBoxUsuario
             // 
-            richTextBoxUsuario.Font = new Font("Segoe UI", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            richTextBoxUsuario.Font = new Font("Comic Sans MS", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
             richTextBoxUsuario.Location = new Point(91, 84);
             richTextBoxUsuario.Name = "richTextBoxUsuario";
             richTextBoxUsuario.ReadOnly = true;
@@ -45,7 +45,7 @@
             // 
             // btnVolver
             // 
-            btnVolver.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            btnVolver.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnVolver.Location = new Point(268, 466);
             btnVolver.Name = "btnVolver";
             btnVolver.Size = new Size(131, 40);
@@ -57,10 +57,10 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Segoe UI", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             label1.Location = new Point(225, 42);
             label1.Name = "label1";
-            label1.Size = new Size(220, 21);
+            label1.Size = new Size(259, 23);
             label1.TabIndex = 2;
             label1.Text = "INFORMACIÓN DEL USUARIO";
             // 

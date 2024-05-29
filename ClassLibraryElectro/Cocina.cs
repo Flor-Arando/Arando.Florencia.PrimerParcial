@@ -29,7 +29,6 @@ namespace Entidades
             this.etipoDeUso = etipoDeUso;
             this.etipoDeConexion = etipoDeConexion;
         }
-
         public override string Mostrar()
         {
             StringBuilder sb = new StringBuilder();

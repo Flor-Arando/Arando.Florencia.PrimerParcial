@@ -35,10 +35,10 @@
             // checkBoxTieneLuz
             // 
             checkBoxTieneLuz.AutoSize = true;
-            checkBoxTieneLuz.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxTieneLuz.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxTieneLuz.Location = new Point(508, 63);
             checkBoxTieneLuz.Name = "checkBoxTieneLuz";
-            checkBoxTieneLuz.Size = new Size(136, 23);
+            checkBoxTieneLuz.Size = new Size(121, 27);
             checkBoxTieneLuz.TabIndex = 10;
             checkBoxTieneLuz.Text = "Luz Interior";
             checkBoxTieneLuz.UseVisualStyleBackColor = true;
@@ -46,10 +46,10 @@
             // checkBoxGrill
             // 
             checkBoxGrill.AutoSize = true;
-            checkBoxGrill.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxGrill.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxGrill.Location = new Point(508, 162);
             checkBoxGrill.Name = "checkBoxGrill";
-            checkBoxGrill.Size = new Size(163, 23);
+            checkBoxGrill.Size = new Size(135, 27);
             checkBoxGrill.TabIndex = 11;
             checkBoxGrill.Text = "Grill Eléctrico";
             checkBoxGrill.UseVisualStyleBackColor = true;

@@ -36,10 +36,10 @@
             // checkBoxPulsador
             // 
             checkBoxPulsador.AutoSize = true;
-            checkBoxPulsador.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxPulsador.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             checkBoxPulsador.Location = new Point(458, 155);
             checkBoxPulsador.Name = "checkBoxPulsador";
-            checkBoxPulsador.Size = new Size(136, 23);
+            checkBoxPulsador.Size = new Size(121, 27);
             checkBoxPulsador.TabIndex = 10;
             checkBoxPulsador.Text = "Con Pulsador";
             checkBoxPulsador.UseVisualStyleBackColor = true;
@@ -47,19 +47,19 @@
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             label1.Location = new Point(443, 31);
             label1.Name = "label1";
-            label1.Size = new Size(171, 19);
+            label1.Size = new Size(148, 23);
             label1.TabIndex = 11;
             label1.Text = "Cantidad De Nivel:";
             // 
             // txtBoxNivelLicuadora
             // 
-            txtBoxNivelLicuadora.Font = new Font("Consolas", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxNivelLicuadora.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             txtBoxNivelLicuadora.Location = new Point(458, 66);
             txtBoxNivelLicuadora.Name = "txtBoxNivelLicuadora";
-            txtBoxNivelLicuadora.Size = new Size(136, 26);
+            txtBoxNivelLicuadora.Size = new Size(136, 30);
             txtBoxNivelLicuadora.TabIndex = 12;
             // 
             // FrmLicuadora
