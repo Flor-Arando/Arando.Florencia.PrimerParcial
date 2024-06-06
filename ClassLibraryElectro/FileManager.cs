@@ -15,19 +15,20 @@ namespace Entidades
     public class FileManager
     {
         public string path;
+
+        public FileManager() {}
         public FileManager(string path)
         {         
             this.path = path;           
         }
 
         /// <summary>
-        /// Método para desearilizar el archivo Json de usuarios se debe encontrar en el escritorio si o si como consigna del tp que se entrego principalmente. 
+        /// Método para desearilizar el archivo Json de usuarios que esta incluido en el proyecto. 
         /// </summary>
-        /// <returns></returns>
+        /// <returns>Retorna una nueva lista de usuarios</returns>
         public List<UserLogin> DeserializarJSON()
         {
-           string filePath = Path.Combine(this.path, "MOCK_DATA.json");
-
+            string filePath = "MOCK_DATA.json";
             List<UserLogin> listaUsuarios = new List<UserLogin>();
             using (StreamReader streamReader = new StreamReader(filePath))
             {

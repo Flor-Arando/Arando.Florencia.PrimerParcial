@@ -56,7 +56,8 @@ namespace FrmElectroCRUD
         /// </summary>
         private void AcessoAlUsuario()
         {
-            FileManager fileManager = new FileManager(Environment.GetFolderPath(Environment.SpecialFolder.Desktop));
+            //FileManager fileManager = new FileManager(Environment.GetFolderPath(Environment.SpecialFolder.Desktop));
+            FileManager fileManager = new FileManager();
             List<UserLogin> listaUsuario = fileManager.DeserializarJSON();
             UserLogin usuarioIngresado = new UserLogin();
             usuarioIngresado.correo = this.CorreoIngresado;
