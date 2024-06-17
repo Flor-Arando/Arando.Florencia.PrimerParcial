@@ -11,8 +11,8 @@ namespace Entidades
 {
     public class Heladera : Electrodomestico
     {
-        private bool tieneDispenserDeAgua { get; set; }
-        private bool luzInterior { get; set; }
+        private bool tieneDispenserDeAgua;
+        private bool luzInterior;
       
         public bool TieneDispenserDeAgua
         {
@@ -27,72 +27,68 @@ namespace Entidades
         
         public Heladera() { }
 
-        public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : base (nombre, precio, potencia, capacidad)
-        {
-            
+        // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
+        public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua) : base (nombre, precio, potencia, capacidad)
+        {           
             this.tieneDispenserDeAgua = tieneDispenserDeAgua;
+        }
+
+        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : this(nombre, precio, potencia, capacidad, tieneDispenserDeAgua)
+        {
             this.luzInterior = luzInterior;
         }
 
-        public override string Mostrar()
+        public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.Mostrar());
-            sb.AppendLine("Puede contener:");
-            if (this.tieneDispenserDeAgua)
-            {
-                sb.AppendLine("Dispenser De Agua: SI");
-            }
-            else
-            {
-                sb.AppendLine("Dispenser De Agua: NO");
-            }
-            if (this.luzInterior)
-            {
-                sb.AppendLine("Contiene Luz Interior: SI");
-            }
-            else
-            {
-                sb.AppendLine("Contiene Luz Interior: NO");
-            }
-            sb.AppendLine(Enfriar() + "\n");
+            sb.Append(base.ToString());
+            sb.AppendLine("Contiene:");
+            sb.AppendLine("Dispenser De Agua: " + (this.tieneDispenserDeAgua ? "SI" : "NO"));
+            sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));           
 
             return sb.ToString();
         }
 
-        public virtual string Enfriar()
+        /*
+        public override string ToString()
+        {            
+            return $"{this.Nombre} - {this.Precio} $";
+        }*/
+
+        public override string Funcionalidad()
         {
-            StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Funcionalidad: Enfriar. \n");
-            return sb.ToString();
+            return "Funcionalidad: Enfriar.\n";
         }
-        public override string Operar()
-        {           
-            StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Descripción:");
-            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. Contiene: ");
 
-            if (this.tieneDispenserDeAgua)
-            {
-                sb.AppendLine("Dispenser De Agua: SI");
-            }
-            else
-            {
-                sb.AppendLine("Dispenser De Agua: NO");
-            }
-            if (this.luzInterior)
-            {
-                sb.AppendLine("Luz Interior: SI");
-            }
-            else
-            {
-                sb.AppendLine("Luz Interior: NO");
-            }
-
-            return sb.ToString();
+        public override string Descripcion()
+        {
+            return "Descripción: Heladera de un diseño fino e innovador que combina en cualquier tipo de cocina.";
         }
-    
+
+        // Sobrecarga del operador ==
+        public static bool operator ==(Heladera heladeraA, Heladera heladeraB)
+        {
+            return heladeraA.Equals(heladeraB);
+        }
+
+        // Sobrecarga del operador !=
+        public static bool operator !=(Heladera heladeraA, Heladera heladeraB)
+        {
+            return !(heladeraA == heladeraB);
+        }
+        public override bool Equals(Electrodomestico electro)
+        {
+            if (base.Equals(electro))
+            {
+                Heladera otraHeladera = electro as Heladera;
+
+                return otraHeladera is not null && this.tieneDispenserDeAgua == otraHeladera.tieneDispenserDeAgua && this.luzInterior == otraHeladera.luzInterior;
+            }
+
+            return false;           
+        }
+
     }
 }

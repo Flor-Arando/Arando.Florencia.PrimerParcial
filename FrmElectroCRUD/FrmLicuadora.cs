@@ -30,26 +30,17 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = lic.Precio.ToString();
             this.txtPotencia.Text = lic.Potencia.ToString();
             this.txtCapacidad.Text = lic.Capacidad.ToString();
-            this.txtBoxNivelLicuadora.Text = lic.CantNiveles.ToString();
-            this.checkBoxPulsador.Checked = false;
-
+            this.checkBoxPulsador.Checked = lic.TienePulsador;
+            this.txtBoxNivelLicuadora.Text = lic.CantNiveles.ToString();           
         }
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
             if (ValidarTextBoxes() && ValidarNiveles())
             {
-                string nombre = this.txtNombre.Text;
+                this.licuadora = new Licuadora(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), 
+                                                checkBoxPulsador.Checked, int.Parse(txtBoxNivelLicuadora.Text));
 
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.licuadora = new Licuadora(nombre, precio, potencia, capacidad, int.Parse(txtBoxNivelLicuadora.Text), checkBoxPulsador.Checked);
-
-                base.btnAceptar_Click(sender, e);
-                
+                base.btnAceptar_Click(sender, e);               
             }           
         }
 
@@ -57,7 +48,7 @@ namespace FrmElectroCRUD
         {
             bool esValido = true;
             int i;
-            string mensaje = "no puede estar vacío, ser un texto ó un número negativo.";
+            string mensaje = "No puede estar vacío, ser un texto ó un número negativo.";
 
             if ((!int.TryParse(txtBoxNivelLicuadora.Text, out i)) || int.Parse(txtBoxNivelLicuadora.Text) < 0)
             {

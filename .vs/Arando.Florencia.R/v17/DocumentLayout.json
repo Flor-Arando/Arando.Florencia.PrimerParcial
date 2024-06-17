@@ -3,16 +3,52 @@
   "WorkspaceRootPath": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\filemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\microondas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\microondas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\cocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\electrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\electrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\classlibraryelectro\\deposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BF22EF4B-E68D-4F0F-B110-CBB9DF31C4C6}|ClassLibraryElectro\\Entidades.csproj|solutionrelative:classlibraryelectro\\deposito.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmheladera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmheladera.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\formentry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmcocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmcocina.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmelectrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmelectrodomestico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmdetalles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmhorno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmhorno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|c:\\users\\florgamer\\source\\repos\\arando.florencia.r\\frmelectrocrud\\frmheladeraconfreezer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8F5D4C6C-60A3-4488-9E2C-2E93539CCD51}|FrmElectroCRUD\\FrmElectroCRUD.csproj|solutionrelative:frmelectrocrud\\frmheladeraconfreezer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,48 +58,166 @@
       "DocumentGroups": [
         {
           "DockedWidth": 238,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Microondas.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Microondas.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Microondas.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Microondas.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Microondas.cs",
+              "ViewState": "AQIAADgAAAAAAAAAAAAuwDUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T02:23:25.346Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "FormEntry.cs [Dise\u00F1o]",
-              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs",
-              "RelativeDocumentMoniker": "FrmElectroCRUD\\FormEntry.cs",
-              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs [Dise\u00F1o]",
-              "RelativeToolTip": "FrmElectroCRUD\\FormEntry.cs [Dise\u00F1o]",
+              "DocumentIndex": 2,
+              "Title": "Cocina.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Cocina.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Cocina.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Cocina.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Cocina.cs",
+              "ViewState": "AQIAAFQAAAAAAAAAAAA3wE0AAAA9AAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-06T18:04:06.268Z",
-              "EditorCaption": " [Dise\u00F1o]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FileManager.cs",
-              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\FileManager.cs",
-              "RelativeDocumentMoniker": "ClassLibraryElectro\\FileManager.cs",
-              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\FileManager.cs",
-              "RelativeToolTip": "ClassLibraryElectro\\FileManager.cs",
-              "ViewState": "AQIAABEAAAAAAAAAAAAQwCoAAAAWAAAA",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-06T17:40:57.847Z",
+              "WhenOpened": "2024-06-17T02:04:41.441Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
+              "Title": "Electrodomestico.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Electrodomestico.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Electrodomestico.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Electrodomestico.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Electrodomestico.cs",
+              "ViewState": "AQIAAFMAAAAAAAAAAAAAwGkAAAA0AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T02:03:11.98Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Deposito.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Deposito.cs",
+              "RelativeDocumentMoniker": "ClassLibraryElectro\\Deposito.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\ClassLibraryElectro\\Deposito.cs",
+              "RelativeToolTip": "ClassLibraryElectro\\Deposito.cs",
+              "ViewState": "AQIAADoAAAAAAAAAAAAcwEkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:43:45.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
               "Title": "FormEntry.cs",
               "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs",
               "RelativeDocumentMoniker": "FrmElectroCRUD\\FormEntry.cs",
               "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FormEntry.cs",
               "RelativeToolTip": "FrmElectroCRUD\\FormEntry.cs",
-              "ViewState": "AQIAACwAAAAAAAAAAAAIwDsAAAA2AAAA",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAwwAAAAAAAAAAA",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2024-06-06T17:43:35.495Z",
+              "WhenOpened": "2024-06-17T01:10:17.041Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FrmMenu.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmMenu.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmMenu.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmMenu.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmMenu.cs",
+              "ViewState": "AQIAAFQBAAAAAAAAAAAcwE8BAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:36:12.515Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "FrmElectrodomestico.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmElectrodomestico.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmElectrodomestico.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmElectrodomestico.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmElectrodomestico.cs",
+              "ViewState": "AQIAABsAAAAAAAAAAAAowBAAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:25:27.984Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FrmDetalles.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmDetalles.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmDetalles.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmDetalles.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmDetalles.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:25:12.88Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "FrmHorno.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHorno.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmHorno.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHorno.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmHorno.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAA1wCwAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:19:07.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "FrmCocina.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmCocina.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmCocina.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmCocina.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmCocina.cs",
+              "ViewState": "AQIAABkAAAAAAAAAAAAgwCoAAABJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:16:54.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "FrmHeladeraConFreezer.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHeladeraConFreezer.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmHeladeraConFreezer.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHeladeraConFreezer.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmHeladeraConFreezer.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwCgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:13:37.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "FrmHeladera.cs",
+              "DocumentMoniker": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHeladera.cs",
+              "RelativeDocumentMoniker": "FrmElectroCRUD\\FrmHeladera.cs",
+              "ToolTip": "C:\\Users\\FlorGamer\\source\\repos\\Arando.Florencia.R\\FrmElectroCRUD\\FrmHeladera.cs",
+              "RelativeToolTip": "FrmElectroCRUD\\FrmHeladera.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-17T00:10:17.82Z",
               "EditorCaption": ""
             }
           ]

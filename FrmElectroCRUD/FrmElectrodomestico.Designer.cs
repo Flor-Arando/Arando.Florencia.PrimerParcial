@@ -153,6 +153,7 @@
             Controls.Add(btnAceptar);
             Font = new Font("Consolas", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
             Margin = new Padding(3, 2, 3, 2);
+            MaximizeBox = false;
             Name = "FrmElectrodomestico";
             ShowIcon = false;
             StartPosition = FormStartPosition.CenterScreen;

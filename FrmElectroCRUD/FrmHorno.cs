@@ -13,7 +13,6 @@ namespace FrmElectroCRUD
 {
     public partial class FrmHorno : FrmCocina
     {
-
         protected Horno horno;
         public Horno Horno
         {
@@ -32,31 +31,22 @@ namespace FrmElectroCRUD
             this.txtPotencia.Text = h.Potencia.ToString();
             this.txtCapacidad.Text = h.Capacidad.ToString();
             this.GetComboBoxUso().SelectedItem = h.EtipoDeUso;
-            this.GetComboBoxUso().SelectedItem = h.EtipoDeConexion;
-            this.checkBoxTemporizador.Checked = false;
-            this.checkBoxLuz.Checked = false;
+            this.GetComboBoxConex().SelectedItem = h.EtipoDeConexion;
+            this.checkBoxTemporizador.Checked = h.Temporizador;
+            this.checkBoxLuz.Checked = h.LuzInterior;
 
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if (ValidarTextBoxes() == true)
+            if (ValidarTextBoxes())
             {
-                string nombre = this.txtNombre.Text;
-
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.horno = new Horno(nombre, precio, potencia, capacidad, (EtipoDeUso)GetComboBoxConex().SelectedItem,
-                                            (EtipoDeConexion)GetComboBoxUso().SelectedItem,
+                this.horno = new Horno(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                                        (EtipoDeUso)GetComboBoxUso().SelectedItem, (EtipoDeConexion)GetComboBoxConex().SelectedItem,
                                             this.checkBoxTemporizador.Checked, this.checkBoxLuz.Checked);
 
                 base.btnAceptar_Click(sender, e);
             }           
         }
-
     }
 }

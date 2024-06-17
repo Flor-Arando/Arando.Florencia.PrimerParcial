@@ -14,18 +14,6 @@ namespace Entidades
 
         public int capacidad { get; set; }
 
-        public List<Electrodomestico> Electrodomesticos
-        {
-            get { return this.electrodomesticos; }
-            set { this.electrodomesticos = value; }
-        }
-        public int Capacidad
-        {
-            get { return this.capacidad; }
-            set { this.capacidad = value; }
-
-        }   
-
         public Deposito() { }
 
         public Deposito(int capacidad)
@@ -42,14 +30,13 @@ namespace Entidades
         /// <returns></returns>
         public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
         {
-            bool esta = false;
+            bool esta = false;        
 
             if (deposito.electrodomesticos.Count == deposito.capacidad)
-            {
-                Console.WriteLine("¡No se puede agregar más.!\n");
+            {                
                 return deposito;
             }
-
+            
             foreach (Electrodomestico item in deposito.electrodomesticos)
             {                  
                 if (item == electrodomestico)
@@ -57,15 +44,14 @@ namespace Entidades
                     esta = true;                    
                     break;                        
                 }
-            }
+            }           
             if(!esta)
             {
                 deposito.electrodomesticos.Add(electrodomestico);
-            }                     
-                        
+            }
+
             return deposito;
         }
-
 
         /// <summary>
         /// Sobrecarga de operador de sustración.
@@ -75,11 +61,17 @@ namespace Entidades
         /// <returns></returns>
         public static Deposito operator -(Deposito deposito, Electrodomestico electrodomestico)
         {
-            deposito.electrodomesticos.Remove(electrodomestico);
+            foreach (Electrodomestico item in deposito.electrodomesticos)
+            {
+                if (item == electrodomestico)
+                {
+                    deposito.electrodomesticos.Remove(electrodomestico);
+                    break;
+                }
+            }
 
             return deposito;
         }
-
         
         public string Mostrar()
         {
@@ -89,23 +81,29 @@ namespace Entidades
 
             foreach (Electrodomestico item in this.electrodomesticos)
             {
-                sb.AppendLine(item.Mostrar());
+                sb.AppendLine(item.ToString());
             }
             return sb.ToString();
         }
 
         /// <summary>
-        /// Método que ordenada los precios de una lista de menor a mayor.
+        /// Método que ordenada los precios de una lista de menor a mayor o viceversa.
         /// </summary>
         /// <param name="lista"></param>
         /// <returns></returns>
-        public List<Electrodomestico> OrdenarPorMenorPrecio(List<Electrodomestico> lista)
+        public List<Electrodomestico> OrdenarPorPrecio(bool ascendente)
         {
             List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
-
-            lista.Sort((x, y) => x.Precio.CompareTo(y.Precio));
-
-            foreach (var objeto in lista)
+            if(ascendente)
+            {
+                this.electrodomesticos.Sort((x, y) => x.Precio.CompareTo(y.Precio));
+            }
+            else
+            {
+                this.electrodomesticos.Sort((x, y) => y.Precio.CompareTo(x.Precio));
+            }
+            
+            foreach (Electrodomestico objeto in this.electrodomesticos)
             {
                 listaOrdenada.Add(objeto);
             }
@@ -113,42 +111,30 @@ namespace Entidades
         }
 
         /// <summary>
-        /// Método que ordenada los nombres de una lista por ordén alfabético.
+        /// Método que ordenada los nombres de una lista por ordén alfabético de forma ascendente o descendente.
         /// </summary>
         /// <param name="lista"></param>
         /// <returns></returns>
-        public List<Electrodomestico> OrdenarPorNombreAsc(List<Electrodomestico> lista)
+
+        public List<Electrodomestico> OrdenarPorNombre(bool ascendente)
         {
-            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();           
-
-            lista.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
-       
-            foreach (var objeto in lista)
-            {
-                listaOrdenada.Add(objeto);
-            }
-            return listaOrdenada;
-        }
-
-        /// <summary>
-        /// Método que ordenada los nombres de una lista en forma descendente.
-        /// </summary>
-        /// <param name="lista"></param>
-        /// <returns></returns>
-        public List<Electrodomestico> OrdenarPorNombreDesc(List<Electrodomestico> lista)
-        {           
             List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
-
-            lista.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
-
-            foreach (var objeto in lista)
+            if (ascendente)
             {
-                listaOrdenada.Add(objeto);
+                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));               
             }
-           
+            else
+            {
+                this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
+            }
+            foreach (Electrodomestico e in this.electrodomesticos)
+            {
+                listaOrdenada.Add(e);
+            }
+
             return listaOrdenada;
         }
- 
+
         /// <summary>
         /// Sobrecarga del operador implícito para convertir Deposito a int.
         /// </summary>
@@ -158,6 +144,24 @@ namespace Entidades
             return deposito.capacidad;
         }
 
+        
+        public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
+        {
+            bool esta = false;
+            foreach (Electrodomestico e in deposito.electrodomesticos)
+            {
+                if (e == electrodomestico)
+                {
+                    esta = true; 
+                    break;
+                }          
+            }
+            return esta;
+        }
 
+        public static bool operator !=(Deposito deposito, Electrodomestico electrodomestico)
+        {
+             return !(deposito == electrodomestico);
+        }
     }
 }

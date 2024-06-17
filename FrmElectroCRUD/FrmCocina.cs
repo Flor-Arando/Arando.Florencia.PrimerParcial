@@ -17,7 +17,6 @@ namespace FrmElectroCRUD
 {
     public partial class FrmCocina : FrmElectrodomestico
     {
-
         protected Cocina cocina;
         public Cocina Cocina
         {
@@ -36,17 +35,19 @@ namespace FrmElectroCRUD
         public FrmCocina()
         {
             InitializeComponent();
+
             foreach (EtipoDeConexion conexion in Enum.GetValues(typeof(EtipoDeConexion)))
             {
                 this.cmbBoxConexion.Items.Add(conexion);
             }
-            this.cmbBoxConexion.SelectedItem = EtipoDeConexion.Gas; // se selecciona x default
+            this.cmbBoxConexion.SelectedItem = EtipoDeConexion.Eléctrico;
 
             foreach (EtipoDeUso uso in Enum.GetValues(typeof(EtipoDeUso)))
             {
                 this.cmbBoxTipoUso.Items.Add(uso);
             }
             this.cmbBoxTipoUso.SelectedItem = EtipoDeUso.Doméstico;
+
         }
 
         public FrmCocina(Cocina c) : this()
@@ -62,20 +63,12 @@ namespace FrmElectroCRUD
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if (ValidarTextBoxes() == true)
-            {
-                string nombre = this.txtNombre.Text;
-
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.cocina = new Cocina(nombre, precio, potencia, capacidad, (EtipoDeUso)this.cmbBoxConexion.SelectedItem,
-                                            (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
-
-                base.btnAceptar_Click(sender, e);              
+            if (ValidarTextBoxes())
+            {                
+                this.cocina = new Cocina(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                                        (EtipoDeUso)this.cmbBoxTipoUso.SelectedItem, (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
+                
+                base.btnAceptar_Click(sender, e);
             }
         }
     }

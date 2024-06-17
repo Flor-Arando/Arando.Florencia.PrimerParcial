@@ -10,8 +10,8 @@ namespace Entidades
 {
     public class Microondas : Electrodomestico
     {
-        private bool tieneLuzInterior { get; set; }
-        private bool grillElectrico { get; set; }
+        private bool tieneLuzInterior;
+        private bool grillElectrico;
 
         public bool TieneLuzInterior
         {
@@ -27,59 +27,86 @@ namespace Entidades
    
         public Microondas() { }
 
-        public Microondas(string nombre, double precio, int potencia, double capacidad, bool tieneLuzInterior, bool grillElectrico) : base(nombre, precio, potencia, capacidad)
+        // Otra sobrecarga que reciba un parámetro menos (sin grillElectrico).
+        public Microondas(string nombre, double precio, int potencia, double capacidad, bool tieneLuzInterior) : base(nombre, precio, potencia, capacidad)
         {
             this.tieneLuzInterior = tieneLuzInterior;
+        }
+
+        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        public Microondas(string nombre, double precio, int potencia, double capacidad, bool tieneLuzInterior, bool grillElectrico) : this(nombre, precio, potencia, capacidad, tieneLuzInterior)
+        {         
             this.grillElectrico = grillElectrico;
         }
 
-        public override string Mostrar()
+        public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.Mostrar());
+            sb.Append(base.ToString());
+
             sb.AppendLine("Contiene:");
-            sb.AppendLine("Tiene Luz Interior:" + this.TieneLuzInterior);
-            sb.AppendLine("Tiene Grill Eléctrico:" + this.GrillElectrico);
-            sb.AppendLine(Funcion() + "\n");
-            return sb.ToString();
-        }
-
-        public string Funcion()
-        {
-            StringBuilder sb = new StringBuilder();
-           
-            sb.AppendLine("Funcionalidad: Calentar y descongelar.\n");
+            sb.AppendLine("Luz Interior: " + (this.tieneLuzInterior ? "SI" : "NO"));
+            sb.AppendLine("Grill Eléctrico: " + (this.grillElectrico ? "SI" : "NO"));
 
             return sb.ToString();
         }
 
-        public override string Operar()
+        public override string Funcionalidad()
         {
-            StringBuilder sb = new StringBuilder();
+            return "Funcionalidad: Calentar y descongelar.";
+        }
 
-            sb.AppendLine("Descripción:");
-            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. Puede contener: ");
-            if (this.TieneLuzInterior)
+        public override string Descripcion()
+        {
+            return "Descripción: Microondas de un diseño clásico. Viene con bandeja giratoria y ventana en la puerta para poder controlar las comidas.";
+        }
+
+        // sobrecarga de metodo para calentamiento:
+
+         // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
+        public double CalcularTiempoCalentamiento(int cantidadGramos)
+        {
+            return cantidadGramos / (double)Potencia * 1.5; // Tiempo de calentamiento básico
+        }
+
+        // Sobrecarga del método para calcular el tiempo de calentamiento con tipo de comida
+        public double CalcularTiempoCalentamiento(int cantidadGramos, string tipoComida)
+        {
+            double factorTipoComida = tipoComida.ToLower() switch
             {
-                sb.AppendLine("Luz Interior: SI");
-            }
-            else
+                "liquido" => 1.2,
+                "solido" => 1.5,
+                "congelado" => 2.0,
+                _ => 1.5
+            };
+
+            return cantidadGramos / (double)Potencia * factorTipoComida;
+        }
+
+        // Sobrecarga del operador ==
+        public static bool operator ==(Microondas microondasA, Microondas microondasB)
+        {
+            return microondasA.Equals(microondasB);
+        }
+
+        // Sobrecarga del operador !=
+        public static bool operator !=(Microondas microondasA, Microondas microondasB)
+        {
+            return !(microondasA == microondasB);
+        }
+        public override bool Equals(Electrodomestico electro)
+        {
+            if (base.Equals(electro))
             {
-                sb.AppendLine("Luz Interior: NO");
-            }
-            if (this.GrillElectrico)
-            {
-                sb.AppendLine("Grill Eléctrico: SI");
-            }
-            else
-            {
-                sb.AppendLine("Grill Eléctrico: NO");
+                Microondas otroMicroondas = electro as Microondas;
+
+                return otroMicroondas is not null && this.tieneLuzInterior == otroMicroondas.tieneLuzInterior && this.grillElectrico == otroMicroondas.grillElectrico;
             }
 
-            return sb.ToString();
+            return false;
 
+            
         }
 
     }

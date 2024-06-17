@@ -72,7 +72,7 @@
             Controls.Add(btnVolver);
             Controls.Add(richTextBoxDetalles);
             Controls.Add(label1);
-            MinimizeBox = false;
+            MaximizeBox = false;
             Name = "FrmDetalles";
             ShowIcon = false;
             Text = "Detalles del producto";

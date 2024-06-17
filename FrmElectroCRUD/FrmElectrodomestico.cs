@@ -15,7 +15,6 @@ namespace FrmElectroCRUD
 {
     public partial class FrmElectrodomestico : Form
     {
-
         public FrmElectrodomestico()
         {
             InitializeComponent();

@@ -29,6 +29,7 @@
         private void InitializeComponent()
         {
             checkBoxFHielo = new CheckBox();
+            checkBoxNoFrost = new CheckBox();
             SuspendLayout();
             // 
             // checkBoxFHielo
@@ -42,11 +43,23 @@
             checkBoxFHielo.Text = "Fabrica Hielo";
             checkBoxFHielo.UseVisualStyleBackColor = true;
             // 
+            // checkBoxNoFrost
+            // 
+            checkBoxNoFrost.AutoSize = true;
+            checkBoxNoFrost.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxNoFrost.Location = new Point(486, 333);
+            checkBoxNoFrost.Name = "checkBoxNoFrost";
+            checkBoxNoFrost.Size = new Size(95, 27);
+            checkBoxNoFrost.TabIndex = 13;
+            checkBoxNoFrost.Text = "No Frost";
+            checkBoxNoFrost.UseVisualStyleBackColor = true;
+            // 
             // FrmHeladeraConFreezer
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
+            Controls.Add(checkBoxNoFrost);
             Controls.Add(checkBoxFHielo);
             Name = "FrmHeladeraConFreezer";
             Text = "Heladera Con Freezer";
@@ -55,6 +68,7 @@
             Controls.SetChildIndex(txtPotencia, 0);
             Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxFHielo, 0);
+            Controls.SetChildIndex(checkBoxNoFrost, 0);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -62,5 +76,6 @@
         #endregion
 
         private CheckBox checkBoxFHielo;
+        private CheckBox checkBoxNoFrost;
     }
 }

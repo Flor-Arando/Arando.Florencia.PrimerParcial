@@ -33,6 +33,7 @@ namespace Entidades
             using (StreamReader streamReader = new StreamReader(filePath))
             {
                 string usuariosJson = streamReader.ReadToEnd();
+                Debug.WriteLine($"UJ:{usuariosJson}");
                 listaUsuarios = JsonSerializer.Deserialize<List<UserLogin>>(usuariosJson);
             }
             return listaUsuarios;

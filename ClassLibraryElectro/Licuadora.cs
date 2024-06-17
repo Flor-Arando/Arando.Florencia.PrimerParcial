@@ -10,8 +10,8 @@ namespace Entidades
 {
     public class Licuadora : Electrodomestico
     {
-        private bool tienePulsador { get; set; }
-        private int cantNiveles { get; set; } 
+        private bool tienePulsador;
+        private int cantNiveles;
 
         public bool TienePulsador
         {
@@ -27,59 +27,67 @@ namespace Entidades
         
         public Licuadora() { }
 
-        public Licuadora(string nombre, double precio, int potencia, double capacidad, int nivel, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
+        // Otra sobrecarga que reciba un parámetro menos (sin cantNiveles).
+        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
         {
-           this.tienePulsador = tienePulsador;
-           this.cantNiveles = nivel;
+            this.tienePulsador = tienePulsador;
+            
         }
 
-        public override string Mostrar()
+        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantNiveles) : this(nombre, precio, potencia, capacidad, tienePulsador)
+        {        
+           this.cantNiveles = cantNiveles;
+        }
+
+        public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
             
-            sb.Append(base.Mostrar()); // reutiliza el metodo de padre
+            sb.Append(base.ToString());
+            sb.AppendLine($"Cantidad De Niveles: {this.CantNiveles} \n");
             sb.AppendLine("Contiene:");
-            sb.AppendLine($"Cantidad De Niveles: {this.CantNiveles}");
-            if (this.tienePulsador)
-            {
-                sb.AppendLine("Pulsador: SI");
-            }
-            else
-            {
-                sb.AppendLine("Pulsador: NO");
-            }
-            
-            sb.AppendLine(Funcion() + "\n");
+            sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
 
             return sb.ToString();
         }
 
-        public string Funcion()
+        /*
+        public override string ToString()
         {
-            StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Funcionalidad: Picar, licuar y mezclar. \n");
-            
-            return sb.ToString();
-        }
-        public override string Operar()
+            return $"{this.Nombre} - {this.Precio} $";
+        }*/
+
+        public override string Funcionalidad()
         {
-            StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Descripción:");
-            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. Puede incluir: ");
-            sb.AppendLine($"Cantidad De Niveles: {this.CantNiveles}");
-            if (this.tienePulsador)
-            {
-                sb.AppendLine("Pulsador: SI");
-            }
-            else
-            {
-                sb.AppendLine("Pulsador: NO");
-            }
-            
-            return sb.ToString();
-
+            return "Funcionalidad: Picar, licuar y mezclar.\n";
+        }
+        public override string Descripcion()
+        {
+            return "Descripción: Licuadora de diseño moderno, fácil de manejar con detalles pulidos y gráficos impresos que le dan un estilo de primera calidad.";
         }
 
+        // Sobrecarga del operador ==
+        public static bool operator ==(Licuadora licuadoraA, Licuadora licuadoraB)
+        {
+            return licuadoraA.Equals(licuadoraB);
+        }
+
+        // Sobrecarga del operador !=
+        public static bool operator !=(Licuadora licuadoraA, Licuadora licuadoraB)
+        {
+            return !(licuadoraA == licuadoraB);
+        }
+        public override bool Equals(Electrodomestico electro)
+        {
+            if (base.Equals(electro))
+            {
+                Licuadora otraLicuadora = electro as Licuadora;
+
+                return otraLicuadora is not null && this.tienePulsador == otraLicuadora.tienePulsador && this.cantNiveles == otraLicuadora.cantNiveles;
+            }
+
+            return false;        
+        }
     }
 }

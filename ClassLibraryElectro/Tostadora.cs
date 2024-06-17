@@ -10,8 +10,8 @@ namespace Entidades
 {
     public sealed class Tostadora : Electrodomestico
     {
-        private bool tieneRanuras { get; set; }
-        private int cantNiveles { get; set; }
+        private bool tieneRanuras;
+        private int cantNiveles;
 
         public bool TieneRanuras
         {
@@ -26,57 +26,70 @@ namespace Entidades
         }
         public Tostadora() { }
 
-        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivel) : base(nombre, precio, potencia, capacidad)
+        // Otra sobrecarga que reciba un parámetro menos (sin cantNiveles).
+        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras) : base(nombre, precio, potencia, capacidad)
         {
-            this.tieneRanuras = tieneRanuras;
-            this.cantNiveles = nivel;
+            this.tieneRanuras = tieneRanuras;           
         }
 
-        public override string Mostrar()
+        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int cantNiveles) : this(nombre, precio, potencia, capacidad, tieneRanuras)
+        {         
+            this.cantNiveles = cantNiveles;
+        }
+
+
+        public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.Mostrar());
+            sb.Append(base.ToString());
+
+            sb.AppendLine("Cantidad De Niveles: " + this.cantNiveles + "\n");
             sb.AppendLine("Contiene:");
-            if (this.tieneRanuras)
-            {
-                sb.AppendLine("Ranuras: SI");
-            }
-            else
-            {
-                sb.AppendLine("Ranuras: NO");
-            }
-            sb.AppendLine("Cantidad De Niveles: " + this.cantNiveles);
-            sb.AppendLine(Tostar() + "\n");
-            return sb.ToString();
-        }
-
-        public string Tostar()
-        {
-            StringBuilder sb = new StringBuilder();
-          
-            sb.AppendLine("Funcionalidad: Tostar." + "\n");
+            sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
 
             return sb.ToString();
         }
-        public override string Operar()
+      /*
+        public override string ToString()
         {
-            StringBuilder sb = new StringBuilder();
+            return $"{this.Nombre} - {this.Precio} $";
+        }*/
+        public override string Funcionalidad()
+        {
+            return "Funcionalidad: Tostar.";
+        }
 
-            sb.AppendLine("Descripción:");
-            sb.Append($"Este producto {this.Nombre} tiene un valor de {this.Precio}$ con una potencia de {this.Potencia}" +
-                $" Watts con capacidad máxima de {this.Capacidad} Lts. Puede contener:");
-            sb.AppendLine($"Cantidad De Niveles: {this.cantNiveles}");
-            if (this.tieneRanuras)
+        public override string Descripcion()
+        {
+            return "Descripción: Tostadora fácil de limpiar ya que viene con bandeja de migas y posee levantamiento de pan automático para retirar el pan de forma rápida y sencilla.";
+        }
+
+        // Sobrecarga del operador ==
+        public static bool operator ==(Tostadora tostadoraA, Tostadora tostadoraB)
+        {
+            return tostadoraA.Equals(tostadoraB);
+        }
+
+        // Sobrecarga del operador !=
+        public static bool operator !=(Tostadora tostadoraA, Tostadora tostadoraB)
+        {
+            return !(tostadoraA == tostadoraB);
+        }
+        public override bool Equals(Electrodomestico electro)
+        {
+            if (base.Equals(electro))
             {
-                sb.AppendLine("Ranuras: SI");
+                Tostadora otraTostadora = electro as Tostadora;
+
+                return otraTostadora is not null && this.tieneRanuras == otraTostadora.tieneRanuras && this.cantNiveles == otraTostadora.cantNiveles;
+
             }
-            else
-            {
-                sb.AppendLine("Ranuras: NO");
-            }
-          
-            return sb.ToString();
+            return false;
+
+
+            
 
         }
     }

@@ -32,24 +32,19 @@ namespace FrmElectroCRUD
             this.txtPotencia.Text = heladeraFreezer.Potencia.ToString();
             this.txtCapacidad.Text = heladeraFreezer.Capacidad.ToString();
             this.GetCheckBoxDispenser().Checked = heladeraFreezer.TieneDispenserDeAgua;
-            this.GetCheckBoxDispenser().Checked = heladeraFreezer.LuzInterior;
+            this.GetCheckBoxLuzI().Checked = heladeraFreezer.LuzInterior;
             this.checkBoxFHielo.Checked = heladeraFreezer.FabricaHielo;
+            this.checkBoxNoFrost.Checked = heladeraFreezer.NoFrost;
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if(ValidarTextBoxes()  == true)
+            if(ValidarTextBoxes())
             {
-                string nombre = this.txtNombre.Text;
-
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.heladeraConFreezer = new HeladeraConFreezer(nombre, precio, potencia, capacidad, GetCheckBoxDispenser().Checked, GetCheckBoxLuzI().Checked, this.checkBoxFHielo.Checked);
-                
+                this.heladeraConFreezer = new HeladeraConFreezer(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text),
+                    double.Parse(this.txtCapacidad.Text), GetCheckBoxDispenser().Checked, GetCheckBoxLuzI().Checked,
+                    this.checkBoxFHielo.Checked, this.checkBoxNoFrost.Checked);
+               
                 base.btnAceptar_Click(sender, e);
             }
             

@@ -36,17 +36,9 @@ namespace FrmElectroCRUD
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
-            if (ValidarTextBoxes() == true)
-            {
-                string nombre = this.txtNombre.Text;
-
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.microondas = new Microondas(nombre, precio, potencia, capacidad, this.checkBoxTieneLuz.Checked, this.checkBoxGrill.Checked);
+            if (ValidarTextBoxes())
+            {               
+                this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxTieneLuz.Checked, this.checkBoxGrill.Checked);
 
                 base.btnAceptar_Click(sender, e);
             }

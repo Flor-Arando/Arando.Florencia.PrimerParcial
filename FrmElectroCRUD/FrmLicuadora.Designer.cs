@@ -61,6 +61,7 @@
             txtBoxNivelLicuadora.Name = "txtBoxNivelLicuadora";
             txtBoxNivelLicuadora.Size = new Size(136, 30);
             txtBoxNivelLicuadora.TabIndex = 12;
+            txtBoxNivelLicuadora.TextAlign = HorizontalAlignment.Right;
             // 
             // FrmLicuadora
             // 

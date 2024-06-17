@@ -10,65 +10,98 @@ namespace Entidades
 {
     public class Cocina : Electrodomestico
     {
-        private EtipoDeUso etipoDeUso { get; set; }
-        private EtipoDeConexion etipoDeConexion { get; set; }
+        private EtipoDeUso etipoDeUso;
+        private EtipoDeConexion etipoDeConexion;
        
         public EtipoDeUso EtipoDeUso
         {
-            get { return this.etipoDeUso; }            
+            get { return this.etipoDeUso; }
+            set { this.etipoDeUso = value;}
         }
 
         public EtipoDeConexion EtipoDeConexion
         {
-            get { return this.etipoDeConexion; }           
+            get { return this.etipoDeConexion; }
+            set { this .etipoDeConexion = value;}
         }
+
+        // Otra sobrecarga a MI ELECCIÓN debido a que es necesario que este vacío para serializar / deserializar       
         public Cocina() { }
 
-        public Cocina(string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion):base(nombre, precio, potencia, capacidad)
-        {       
+        
+        // Otra sobrecarga que reciba un parámetro menos (sin conexión).
+        public Cocina(string nombre,double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso) : base(nombre, precio, potencia, capacidad)
+        {
             this.etipoDeUso = etipoDeUso;
+        }
+
+        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        public Cocina(string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : this (nombre, precio, potencia, capacidad, etipoDeUso)
+        {
             this.etipoDeConexion = etipoDeConexion;
         }
-        public override string Mostrar()
+
+        // Otra sobrecarga a MI ELECCIÓN donde seteo los parametros de clase Cocina. Preg!
+        public Cocina(string nombre, double precio, int potencia, double capacidad) : base(nombre, precio, potencia, capacidad)
         {
-            StringBuilder sb = new StringBuilder();
-
-            sb.Append(base.Mostrar());
-            
-            sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
-            sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
-            sb.AppendLine(Cocinar() + "\n");
-           
-            return sb.ToString();
+            this.Nombre = "Cocina";
+            this.Precio = 0.0;
+            this.Potencia = 0;
+            this.Capacidad = 0.0;
+                       
         }
-        public virtual string Cocinar() 
-        {
-            StringBuilder sb = new StringBuilder();
-
-            sb.AppendLine($"Funcionalidad: prender solamente utilizando la conexión a {this.etipoDeConexion}.\n ");            
-            return sb.ToString();
-        }
-
-
-        
-        /// <summary>
-        /// Implementación del método abstracto operar().
-        /// </summary>
-        /// <returns></returns>
-        public override string Operar()
-        {
-            StringBuilder sb = new StringBuilder();
-            sb.AppendLine("Descripción:");
-            sb.Append($"Este electrodoméstico de tipo {this.Nombre} tiene un valor de {this.Precio} $. Con una potencia de {this.Potencia}" +
-                $" Watts, con capacidad máxima de {this.Capacidad} Lts. Y solo para uso de tipo {this.etipoDeUso}.\n");    
-
-            return sb.ToString();
-        }
-
 
         public override string ToString()
         {
-            return $"{base.ToString()}";
+            StringBuilder sb = new StringBuilder();
+
+            sb.Append(base.ToString());
+            
+            sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
+            sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
+                     
+            return sb.ToString();
+        }
+
+        /// <summary>
+        /// Implementación del método abstracto Funcionalidad().
+        /// </summary>
+        /// <returns> devuelve una cadena de texto.</returns>
+        public override string Funcionalidad()
+        {
+            return "Funcionalidad: Calentar y cocinar.\n";
+        }
+
+        /// <summary>
+        /// Implementación del método virtual Descripción().
+        /// </summary>
+        /// <returns> devuelve una cadena de texto.</returns>
+        public override string Descripcion()
+        {
+            return "Descripción: Una cocina de diseño clásico con válvulas de seguridad y de fácil limpieza.";
+        }
+
+        // Sobrecarga del operador ==
+        public static bool operator ==(Cocina cocinaA, Cocina cocinaB)
+        {
+            return cocinaA.Equals(cocinaB);
+        }
+
+        // Sobrecarga del operador !=
+        public static bool operator !=(Cocina cocinaA, Cocina cocinaB)
+        {
+            return !(cocinaA == cocinaB);
+        }
+
+        public override bool Equals(Electrodomestico electro)
+        {
+            if (base.Equals(electro))
+            {
+                Cocina otraCocina = electro as Cocina;
+
+                return otraCocina is not null && this.EtipoDeUso == otraCocina.EtipoDeUso && this.EtipoDeConexion == otraCocina.EtipoDeConexion;
+            }
+            return false;
         }
 
     }

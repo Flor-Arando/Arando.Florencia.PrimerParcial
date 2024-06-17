@@ -10,8 +10,8 @@ namespace FrmElectroCRUD
     /// </summary>
     public partial class FormEntry : Form
     {
-        protected string correoIngresado;
-        protected string claveIngresada;
+        private string correoIngresado;
+        private string claveIngresada;
         private UserLogin user;
         public string CorreoIngresado
         {
@@ -24,7 +24,6 @@ namespace FrmElectroCRUD
             get { return this.claveIngresada; }
             set { this.claveIngresada = value;}
         }
-
         
         public FormEntry()
         {
@@ -35,7 +34,8 @@ namespace FrmElectroCRUD
             user = userLogin;
             this.StartPosition = FormStartPosition.CenterScreen;
             this.txtBoxCorreo.Text = user.correo;
-            this.textBoxPass.Text = user.clave;          
+            this.textBoxPass.Text = user.clave;
+            
         }
         /// <summary>
         /// Ingreso del usuario a la aplicación.
@@ -66,14 +66,15 @@ namespace FrmElectroCRUD
             bool esta = false;
 
             foreach (UserLogin item in listaUsuario)
-            {
+            {            
                 if (item == usuarioIngresado)
                 {                                  
                     ActualizarTxt();
                     fileManager.Log(item.apellido, item.nombre, item.legajo, item.correo, item.perfil);
-                    FrmMenu formMenu = new FrmMenu(item.nombre);                    
-                    formMenu.ShowDialog();                    
+                    FrmMenu formMenu = new FrmMenu(item.nombre);      
+                    formMenu.ShowDialog();              
                     esta = true;
+                    this.Close();
                     break;
                 }               
             }

@@ -38,15 +38,8 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes() && ValidarNiveles())
             {
-                string nombre = this.txtNombre.Text;
-
-                double precio = double.Parse(this.txtPrecio.Text);
-
-                int potencia = int.Parse(this.txtPotencia.Text);
-
-                double capacidad = double.Parse(this.txtCapacidad.Text);
-
-                this.tostadora = new Tostadora(nombre, precio, potencia, capacidad, this.checkBoxRanuras.Checked, int.Parse(this.txtBoxCantNiveles.Text));
+                this.tostadora = new Tostadora(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                                                this.checkBoxRanuras.Checked, int.Parse(this.txtBoxCantNiveles.Text));
 
                 base.btnAceptar_Click(sender, e);
             }               
