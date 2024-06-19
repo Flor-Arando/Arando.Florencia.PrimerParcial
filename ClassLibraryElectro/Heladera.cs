@@ -1,4 +1,4 @@
-﻿//using ClassLibraryElectro;
+﻿
 using Entidades;
 using System;
 using System.Collections.Generic;
@@ -9,6 +9,9 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
+    /// <summary>
+    /// Clase derivada Heladera que hereda de Clase base Electrodoméstico.
+    /// </summary>
     public class Heladera : Electrodomestico
     {
         private bool tieneDispenserDeAgua;

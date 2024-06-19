@@ -8,7 +8,7 @@ using System.Xml.Serialization;
 namespace Entidades
 {
     /// <summary>
-    /// Se incluye para trabajar con instancias derivadas bajo una referencia de clase base.
+    /// Clase base abstracta Electrodoméstico. Se utiliza XmlInclude para trabajar con instancias derivadas bajo una referencia de clase base.
     /// </summary>
     [XmlInclude(typeof(Horno))]
     [XmlInclude(typeof(Tostadora))]
@@ -17,8 +17,9 @@ namespace Entidades
     [XmlInclude(typeof(Microondas))]
     [XmlInclude(typeof(Heladera))]
     [XmlInclude(typeof(Licuadora))]
+
     public abstract class Electrodomestico
-    {
+    {   
         private string nombre;
         private double precio;
         private int potencia;
@@ -62,28 +63,41 @@ namespace Entidades
                 }               
             }
         }
-        // Es necesario que este vacío para serializar / deserializar
+
+        /// <summary>
+        /// Constructor a elección: necesario que este vacío para serializar / deserializar XML.
+        /// </summary>
         public Electrodomestico() { }
 
-        // Otra sobrecarga a MI ELECCIÓN que reciba dos parámetro menos (sin potencia ni capacidad).
-        public Electrodomestico(string nombre, double precio)
+        /// <summary>
+        /// Constructor que recibe un parámetro menos (sin capacidad).
+        /// </summary>
+        /// <param name="nombre">Nombre del electrodoméstico</param>
+        /// <param name="precio">Precio del electrodoméstico</param>
+        /// <param name="potencia">Potencia del electrodoméstico</param>
+        public Electrodomestico(string nombre, double precio, int potencia)
         {
             this.nombre = nombre;
-            this.precio = precio; // Precio = 0.0; Precio predeterminado?
+            this.precio = precio;
+            this.potencia = potencia;
         }
 
-        // Otra sobrecarga que reciba un parámetro menos (sin capacidad).
-        public Electrodomestico(string nombre, double precio, int potencia) : this(nombre, precio)
-        {          
-            this.potencia = potencia;          
-        }
-
-        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        /// <summary>
+        /// Constructor que recibe tantos parámetros como atributos tenga la clase.
+        /// </summary>
+        /// <param name="nombre">Nombre del electrodoméstico</param>
+        /// <param name="precio">Precio del electrodoméstico</param>
+        /// <param name="potencia">Potencia del electrodoméstico</param>
+        /// <param name="capacidad">Capacidad del electrodoméstico</param>
         public Electrodomestico(string nombre, double precio, int potencia, double capacidad) : this(nombre, precio, potencia)
         {           
             this.capacidad = capacidad;
         }
 
+        /// <summary>
+        /// Devuelve una cadena de caracteres que representa el objeto actual con los atributos correspondientes.
+        /// </summary>
+        /// <returns>Una cadena de texto que contiene la información del electrodoméstico.</returns>
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
@@ -97,41 +111,50 @@ namespace Entidades
         }
 
         /// <summary>
-        /// Método abstracto que debe ser implementado por todas las clases derivadas.
+        /// Método abstracto que debe ser implementado por todas las clases derivadas. Define la funcionalidad específica del electrodoméstico.
         /// </summary>
         public abstract string Funcionalidad();
 
+        /// <summary>
+        /// Proporciona una descripción del electrodoméstico.
+        /// </summary>
+        /// <returns>Una cadena de texto que describe el electrodoméstico.</returns>
         public virtual string Descripcion()
         {
             return "Descripción del electrodoméstico";
         }
 
-
         /// <summary>
-        /// Sobrecarga de operador de igualdad validando si está en la colección o no.
+        /// Compara dos objetos para determinar si son iguales.
         /// </summary>
-        /// <param name="electrodomesticoA"></param>
-        /// <param name="electrodomesticoB"></param>
-        /// <returns></returns>
-
+        /// <param name="electrodomesticoA">El primer objeto a comparar.</param>
+        /// <param name="electrodomesticoB">El segundo objeto a comparar.</param>
+        /// <returns> True si los objetos son iguales de lo contrario False.</returns>
         public static bool operator ==(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
         {
             return electrodomesticoA.Equals(electrodomesticoB); 
-        }      
+        }
+
+        /// <summary>
+        /// Compara dos objetos para determinar si son diferentes.
+        /// </summary>
+        /// <param name="electrodomesticoA">El primer objeto a comparar.</param>
+        /// <param name="electrodomesticoB">El segundo objeto a comparar.</param>
+        /// <returns>True si los objetos son diferentes de lo contrario False.</returns>
         public static bool operator !=(Electrodomestico electrodomesticoA, Electrodomestico electrodomesticoB)
         {
             return !(electrodomesticoA == electrodomesticoB);
         }
+
         /// <summary>
-        /// Compara la instancia de dos electrodomésticos para saber si son iguales por los atributos de la clase base.
+        /// Determina si el objeto especificado es igual al objeto actual para saber si son iguales por los atributos de la clase base.
         /// </summary>
         /// <param name="electro">El objeto a comparar con el objeto actual.</param>
-        /// <returns>retorna un booleano</returns>
+        /// <returns>True si el objeto especificado es igual al objeto actual de lo contrario False</returns>
         public virtual bool Equals(Electrodomestico electro)
         {
             return electro is not null && this.nombre == electro.nombre && this.precio == electro.precio
                                       && this.potencia == electro.potencia && this.capacidad == electro.capacidad;
-        }
-        
+        }        
     }
 }

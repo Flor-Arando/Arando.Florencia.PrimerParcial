@@ -3,6 +3,7 @@ using Entidades;
 using System;
 using System.Collections.Generic;
 using System.Linq;
+using System.Linq.Expressions;
 using System.Text;
 using System.Threading.Tasks;
 
@@ -54,7 +55,7 @@ namespace Entidades
 
         public override string Funcionalidad()
         {
-            return "Funcionalidad: Calentar y descongelar.";
+            return "Funcionalidad: Calentar y descongelar.\n";
         }
 
         public override string Descripcion()
@@ -67,22 +68,36 @@ namespace Entidades
          // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
         public double CalcularTiempoCalentamiento(int cantidadGramos)
         {
-            return cantidadGramos / (double)Potencia * 1.5; // Tiempo de calentamiento básico
+            double resultado = cantidadGramos / (double)Potencia * 1.5;
+            return resultado / 60.0; // Tiempo de calentamiento básico
         }
 
         // Sobrecarga del método para calcular el tiempo de calentamiento con tipo de comida
-        public double CalcularTiempoCalentamiento(int cantidadGramos, string tipoComida)
+        public double CalcularTiempoCalentamiento(int cantidadGramos, EtipoComida eTipoComida)
         {
-            double factorTipoComida = tipoComida.ToLower() switch
-            {
-                "liquido" => 1.2,
-                "solido" => 1.5,
-                "congelado" => 2.0,
-                _ => 1.5
-            };
+            double factorTipoComida;
 
-            return cantidadGramos / (double)Potencia * factorTipoComida;
+            switch (eTipoComida)
+            {
+                case EtipoComida.Líquido:
+                    factorTipoComida = 1.2;
+                    break;
+                case EtipoComida.Solido:
+                    factorTipoComida = 1.5;
+                    break;
+                case EtipoComida.Congelado:
+                    factorTipoComida = 2.0;
+                    break;
+                default:
+                    factorTipoComida = 1.5;
+                    break;
+            }
+
+            double resultado = cantidadGramos / (double)this.Potencia * factorTipoComida;
+
+            return resultado / 60.0;
         }
+
 
         // Sobrecarga del operador ==
         public static bool operator ==(Microondas microondasA, Microondas microondasB)

@@ -12,3 +12,9 @@ public enum EtipoDeUso
     Industrial
 }
 
+public enum EtipoComida
+{
+    Líquido,
+    Solido,
+    Congelado
+}

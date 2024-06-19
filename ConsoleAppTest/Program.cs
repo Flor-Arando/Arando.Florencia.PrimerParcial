@@ -45,6 +45,12 @@ public class Program
         // deposito += licuadora;       
         // deposito += microondas;
         deposito += tostadora;
+       
+        
+        Console.WriteLine("--------------------microondas---------------------");
+        Console.WriteLine($"1 parametro:{microondas.CalcularTiempoCalentamiento(450)}");
+        Console.WriteLine($"2 param: {microondas.CalcularTiempoCalentamiento(500, EtipoComida.Líquido)}");
+        Console.WriteLine("------------------fin--microondas---------------------");
         Console.WriteLine("agregamos cocina1,2 y t:");
         Console.WriteLine(deposito.Mostrar());
 
