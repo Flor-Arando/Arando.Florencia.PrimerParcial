@@ -11,7 +11,7 @@ namespace Entidades
     public class Licuadora : Electrodomestico
     {
         private bool tienePulsador;
-        private int cantNiveles;
+        private int cantVelocidades;
 
         public bool TienePulsador
         {
@@ -19,10 +19,10 @@ namespace Entidades
             set { this.tienePulsador = value; }
         }
 
-        public int CantNiveles
+        public int CantVelocidades
         {
-            get { return this.cantNiveles; }
-            set { this.cantNiveles = value; }
+            get { return this.cantVelocidades; }
+            set { this.cantVelocidades = value; }
         }
         
         public Licuadora() { }
@@ -35,9 +35,9 @@ namespace Entidades
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantNiveles) : this(nombre, precio, potencia, capacidad, tienePulsador)
+        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantVelocidades) : this(nombre, precio, potencia, capacidad, tienePulsador)
         {        
-           this.cantNiveles = cantNiveles;
+           this.cantVelocidades = cantVelocidades;
         }
 
         public override string ToString()
@@ -45,8 +45,9 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
             
             sb.Append(base.ToString());
-            sb.AppendLine($"Cantidad De Niveles: {this.CantNiveles} \n");
+
             sb.AppendLine("Contiene:");
+            sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades} \n");
             sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
 
             return sb.ToString();
@@ -84,7 +85,7 @@ namespace Entidades
             {
                 Licuadora otraLicuadora = electro as Licuadora;
 
-                return otraLicuadora is not null && this.tienePulsador == otraLicuadora.tienePulsador && this.cantNiveles == otraLicuadora.cantNiveles;
+                return otraLicuadora is not null && this.tienePulsador == otraLicuadora.tienePulsador && this.cantVelocidades == otraLicuadora.cantVelocidades;
             }
 
             return false;        

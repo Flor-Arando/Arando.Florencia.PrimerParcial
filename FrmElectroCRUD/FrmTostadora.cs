@@ -31,7 +31,7 @@ namespace FrmElectroCRUD
             this.txtPotencia.Text = t.Potencia.ToString();
             this.txtCapacidad.Text = t.Capacidad.ToString();
             this.checkBoxRanuras.Checked = t.TieneRanuras;
-            this.txtBoxCantNiveles.Text = t.CantNiveles.ToString();
+            this.txtBoxCantNiveles.Text = t.NivelDeTostado.ToString();
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)

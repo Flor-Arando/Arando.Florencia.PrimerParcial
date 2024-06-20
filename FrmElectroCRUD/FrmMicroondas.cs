@@ -21,6 +21,12 @@ namespace FrmElectroCRUD
         public FrmMicroondas()
         {
             InitializeComponent();
+
+            foreach (EtipoComida comida in Enum.GetValues(typeof(EtipoComida)))
+            {
+                this.cmbBxTipoComida.Items.Add(comida);
+            }
+            this.cmbBxTipoComida.SelectedItem = EtipoComida.Líquido;
         }
 
         public FrmMicroondas(Microondas micro) : this ()
@@ -30,16 +36,20 @@ namespace FrmElectroCRUD
             this.txtPrecio.Text = micro.Precio.ToString();
             this.txtPotencia.Text = micro.Potencia.ToString();
             this.txtCapacidad.Text = micro.Capacidad.ToString();
-            this.checkBoxTieneLuz.Checked = micro.TieneLuzInterior;
+            this.checkBoxPantallaTactil.Checked = micro.PantallaTactil;
             this.checkBoxGrill.Checked = micro.GrillElectrico;
+          
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
             if (ValidarTextBoxes())
             {               
-                this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxTieneLuz.Checked, this.checkBoxGrill.Checked);
+                this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxPantallaTactil.Checked, this.checkBoxGrill.Checked);
 
+               
+                //this.microondas.CalcularTiempoCalentamiento(int.Parse(this.txtBxCantGramos.Text), (EtipoComida)this.cmbBxTipoComida.SelectedItem);
+                
                 base.btnAceptar_Click(sender, e);
             }
             

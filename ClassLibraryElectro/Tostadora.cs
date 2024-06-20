@@ -11,7 +11,7 @@ namespace Entidades
     public sealed class Tostadora : Electrodomestico
     {
         private bool tieneRanuras;
-        private int cantNiveles;
+        private int nivelDeTostado;
 
         public bool TieneRanuras
         {
@@ -19,10 +19,10 @@ namespace Entidades
             set { this.tieneRanuras = value;}
         }
 
-        public int CantNiveles
+        public int NivelDeTostado
         {
-            get { return this.cantNiveles;}
-            set { this.cantNiveles = value;}
+            get { return this.nivelDeTostado;}
+            set { this.nivelDeTostado = value;}
         }
         public Tostadora() { }
 
@@ -33,9 +33,9 @@ namespace Entidades
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int cantNiveles) : this(nombre, precio, potencia, capacidad, tieneRanuras)
+        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivelDeTostado) : this(nombre, precio, potencia, capacidad, tieneRanuras)
         {         
-            this.cantNiveles = cantNiveles;
+            this.nivelDeTostado = nivelDeTostado;
         }
 
 
@@ -44,10 +44,9 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.ToString());
-
-            sb.AppendLine("Cantidad De Niveles: " + this.cantNiveles + "\n");
-            sb.AppendLine("Contiene:");
+            sb.AppendLine("Contiene:");      
             sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
+            sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado + "\n");
 
             return sb.ToString();
         }
@@ -83,7 +82,7 @@ namespace Entidades
             {
                 Tostadora otraTostadora = electro as Tostadora;
 
-                return otraTostadora is not null && this.tieneRanuras == otraTostadora.tieneRanuras && this.cantNiveles == otraTostadora.cantNiveles;
+                return otraTostadora is not null && this.tieneRanuras == otraTostadora.tieneRanuras && this.nivelDeTostado == otraTostadora.nivelDeTostado;
 
             }
             return false;

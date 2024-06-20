@@ -155,6 +155,15 @@ namespace Entidades
         {
             return electro is not null && this.nombre == electro.nombre && this.precio == electro.precio
                                       && this.potencia == electro.potencia && this.capacidad == electro.capacidad;
-        }        
+        }
+
+        /// <summary>
+        /// Convierte explícitamente un objeto a un string. Para este caso, con el fin de ser mostrado como parte del título para cada objeto en formularioDetalles.
+        /// </summary>
+        /// <param name="electro">El nombre del electrodoméstico como un string.</param>
+        public static explicit operator string(Electrodomestico electro)
+        {
+            return electro.Nombre;
+        }
     }
 }

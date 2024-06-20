@@ -33,7 +33,7 @@ namespace FrmElectroCRUD
             this.GetComboBoxUso().SelectedItem = h.EtipoDeUso;
             this.GetComboBoxConex().SelectedItem = h.EtipoDeConexion;
             this.checkBoxTemporizador.Checked = h.Temporizador;
-            this.checkBoxLuz.Checked = h.LuzInterior;
+            this.checkBoxTermostato.Checked = h.Termostato;
 
         }
 
@@ -43,7 +43,7 @@ namespace FrmElectroCRUD
             {
                 this.horno = new Horno(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
                                         (EtipoDeUso)GetComboBoxUso().SelectedItem, (EtipoDeConexion)GetComboBoxConex().SelectedItem,
-                                            this.checkBoxTemporizador.Checked, this.checkBoxLuz.Checked);
+                                            this.checkBoxTemporizador.Checked, this.checkBoxTermostato.Checked);
 
                 base.btnAceptar_Click(sender, e);
             }           

@@ -14,11 +14,12 @@ namespace FrmElectroCRUD
 {
     public partial class FrmDetalles : Form
     {
-        public FrmDetalles(string detalle)
+        public FrmDetalles(string detalle, string nombre)
         {
             InitializeComponent();
             StartPosition = FormStartPosition.CenterScreen;
             this.richTextBoxDetalles.Text = detalle;
+            this.lblNombreElectro.Text = nombre;
         }
 
         private void btnVolver_Click(object sender, EventArgs e)

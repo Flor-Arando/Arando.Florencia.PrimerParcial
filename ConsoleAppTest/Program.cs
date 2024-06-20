@@ -31,22 +31,25 @@ public class Program
 
         deposito += cocina1;
         deposito += cocina2;
+
+        string nombre = cocina1;
+
        // deposito += heladera;
-        //  deposito += horno;
+       //  deposito += horno;
        // deposito -= cocina1;
-        //deposito -= licuadora;
+       //deposito -= licuadora;
 
 
         // Intentar agregar un objeto duplicado
-       // deposito += cocina3;
+        // deposito += cocina3;
 
         // deposito += heladera;
         // deposito += heladeraConFreezer;
         // deposito += licuadora;       
         // deposito += microondas;
-        deposito += tostadora;
-       
-        
+        //   deposito += tostadora;
+
+
         Console.WriteLine("--------------------microondas---------------------");
         Console.WriteLine($"1 parametro:{microondas.CalcularTiempoCalentamiento(450)}");
         Console.WriteLine($"2 param: {microondas.CalcularTiempoCalentamiento(500, EtipoComida.Líquido)}");
@@ -57,7 +60,7 @@ public class Program
         
        
 
-        Console.WriteLine("--------------------todo---------------------");
+        Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
        
        
         // Verificar si un objeto está en la colección

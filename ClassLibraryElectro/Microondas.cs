@@ -11,13 +11,13 @@ namespace Entidades
 {
     public class Microondas : Electrodomestico
     {
-        private bool tieneLuzInterior;
+        private bool pantallaTactil;
         private bool grillElectrico;
 
-        public bool TieneLuzInterior
+        public bool PantallaTactil
         {
-            get { return this.tieneLuzInterior; }
-            set { this.tieneLuzInterior = value;}
+            get { return this.pantallaTactil; }
+            set { this.pantallaTactil = value;}
         }
 
         public bool GrillElectrico
@@ -29,13 +29,13 @@ namespace Entidades
         public Microondas() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin grillElectrico).
-        public Microondas(string nombre, double precio, int potencia, double capacidad, bool tieneLuzInterior) : base(nombre, precio, potencia, capacidad)
+        public Microondas(string nombre, double precio, int potencia, double capacidad, bool pantallaTactil) : base(nombre, precio, potencia, capacidad)
         {
-            this.tieneLuzInterior = tieneLuzInterior;
+            this.pantallaTactil = pantallaTactil;
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Microondas(string nombre, double precio, int potencia, double capacidad, bool tieneLuzInterior, bool grillElectrico) : this(nombre, precio, potencia, capacidad, tieneLuzInterior)
+        public Microondas(string nombre, double precio, int potencia, double capacidad, bool pantallaTactil, bool grillElectrico) : this(nombre, precio, potencia, capacidad, pantallaTactil)
         {         
             this.grillElectrico = grillElectrico;
         }
@@ -47,25 +47,16 @@ namespace Entidades
             sb.Append(base.ToString());
 
             sb.AppendLine("Contiene:");
-            sb.AppendLine("Luz Interior: " + (this.tieneLuzInterior ? "SI" : "NO"));
+            sb.AppendLine("Pantalla Táctil: " + (this.pantallaTactil ? "SI" : "NO"));
             sb.AppendLine("Grill Eléctrico: " + (this.grillElectrico ? "SI" : "NO"));
+           //sb.AppendLine($"Función Extra de Calentamiento: {CalcularTiempoCalentamiento()}");
 
             return sb.ToString();
         }
 
-        public override string Funcionalidad()
-        {
-            return "Funcionalidad: Calentar y descongelar.\n";
-        }
-
-        public override string Descripcion()
-        {
-            return "Descripción: Microondas de un diseño clásico. Viene con bandeja giratoria y ventana en la puerta para poder controlar las comidas.";
-        }
-
         // sobrecarga de metodo para calentamiento:
 
-         // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
+        // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
         public double CalcularTiempoCalentamiento(int cantidadGramos)
         {
             double resultado = cantidadGramos / (double)Potencia * 1.5;
@@ -98,6 +89,18 @@ namespace Entidades
             return resultado / 60.0;
         }
 
+        public override string Funcionalidad()
+        {
+            return "Funcionalidad: Calentar y descongelar.\n";
+        }
+
+        public override string Descripcion()
+        {
+            return "Descripción: Microondas de un diseño clásico. Viene con bandeja giratoria y ventana en la puerta para poder controlar las comidas.";
+        }
+
+ 
+
 
         // Sobrecarga del operador ==
         public static bool operator ==(Microondas microondasA, Microondas microondasB)
@@ -116,7 +119,7 @@ namespace Entidades
             {
                 Microondas otroMicroondas = electro as Microondas;
 
-                return otroMicroondas is not null && this.tieneLuzInterior == otroMicroondas.tieneLuzInterior && this.grillElectrico == otroMicroondas.grillElectrico;
+                return otroMicroondas is not null && this.pantallaTactil == otroMicroondas.pantallaTactil && this.grillElectrico == otroMicroondas.grillElectrico;
             }
 
             return false;

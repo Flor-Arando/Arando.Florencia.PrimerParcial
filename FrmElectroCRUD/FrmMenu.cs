@@ -352,12 +352,11 @@ namespace FrmElectroCRUD
         {
             if (this.listBox2.SelectedIndex != -1)
             {
+                Electrodomestico electro = (Electrodomestico)this.deposito.electrodomesticos[this.listBox2.SelectedIndex];              
 
-                //Electrodomestico electro = (Electrodomestico)this.listBox2.SelectedItem;
-                Electrodomestico electro = (Electrodomestico)this.deposito.electrodomesticos[this.listBox2.SelectedIndex];
-                FrmDetalles frmDetalles = new FrmDetalles(electro + electro.Funcionalidad() + electro.Descripcion());
+                FrmDetalles frmDetalles = new FrmDetalles(electro + electro.Funcionalidad() + electro.Descripcion(), (string)electro.Nombre); // casteo a string para usar método explicito               
+
                 frmDetalles.ShowDialog();
-
             }
             else
             {

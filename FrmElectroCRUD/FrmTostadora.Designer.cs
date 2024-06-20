@@ -39,9 +39,9 @@
             lblCantNivel.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCantNivel.Location = new Point(466, 31);
             lblCantNivel.Name = "lblCantNivel";
-            lblCantNivel.Size = new Size(145, 23);
+            lblCantNivel.Size = new Size(157, 23);
             lblCantNivel.TabIndex = 10;
-            lblCantNivel.Text = "Cantidad de Nivel:\r\n";
+            lblCantNivel.Text = "Niveles De Tostado:\r\n";
             // 
             // checkBoxRanuras
             // 

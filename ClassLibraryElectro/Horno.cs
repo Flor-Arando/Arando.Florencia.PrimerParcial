@@ -9,7 +9,7 @@ namespace Entidades
     public class Horno : Cocina
     {
         private bool temporizador { get; set; }
-        private bool luzInterior { get; set; }
+        private bool termostato { get; set; }
        
         public bool Temporizador
         {
@@ -17,16 +17,16 @@ namespace Entidades
             set { this.temporizador = value; }
         }
 
-        public bool LuzInterior
+        public bool Termostato
         {
-            get { return this.luzInterior; }
-            set { this.luzInterior = value; }
+            get { return this.termostato; }
+            set { this.termostato = value; }
         }
         public Horno() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
         public Horno(string nombre, double precio, int potencia, double capacidad,
-           EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso,etipoDeConexion)
+                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso,etipoDeConexion)
         {
             this.temporizador = temporizador;    
             
@@ -34,10 +34,10 @@ namespace Entidades
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
         public Horno(string nombre, double precio, int potencia, double capacidad,
-           EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador,
-           bool luzInterior) : this(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
+                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador,
+                      bool termostato) : this(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
         {           
-            this.luzInterior = luzInterior;
+            this.termostato = termostato;
         }
 
         public override string ToString()
@@ -48,15 +48,11 @@ namespace Entidades
             
             sb.AppendLine("Contiene:");
             sb.AppendLine("Temporizador: " + (this.temporizador ? "SI" : "NO"));
-            sb.AppendLine("Luz Interior: " + (this.luzInterior ? "SI" : "NO"));
+            sb.AppendLine("Termostato: " + (this.termostato ? "SI" : "NO"));
           
             return sb.ToString();
         }
-      /*
-        public override string ToString()
-        {
-            return base.ToString();
-        }*/
+
 
         public override string Funcionalidad()
         {
@@ -89,7 +85,7 @@ namespace Entidades
             {
                 Horno otroHorno = electro as Horno;
 
-                return otroHorno is not null && this.temporizador == otroHorno.temporizador && this.luzInterior == otroHorno.luzInterior;
+                return otroHorno is not null && this.temporizador == otroHorno.temporizador && this.termostato == otroHorno.termostato;
             }
 
             return false;           

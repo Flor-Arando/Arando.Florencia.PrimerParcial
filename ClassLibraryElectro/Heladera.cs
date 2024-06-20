@@ -27,21 +27,43 @@ namespace Entidades
             get { return this.luzInterior; }
             set { this.luzInterior = value; }
         }
-        
+
+        /// <summary>
+        /// Constructor a elección: necesario que este vacío para serializar / deserializar XML.
+        /// </summary>
         public Heladera() { }
 
-        // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
+        /// <summary>
+        /// Constructor que recibe un parámetro menos (sin luzInterior).
+        /// </summary>
+        /// <param name="nombre">Nombre de la heladera.</param>
+        /// <param name="precio">Precio de la heladera.</param>
+        /// <param name="potencia">Potencia de la heladera.</param>
+        /// <param name="capacidad">Capacidadde la heladera.</param>
+        /// <param name="tieneDispenserDeAgua">Indica si la heladera tiene un dispensador de agua.</param>
         public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua) : base (nombre, precio, potencia, capacidad)
         {           
             this.tieneDispenserDeAgua = tieneDispenserDeAgua;
         }
 
-        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        /// <summary>
+        /// Constructor que recibe tantos parámetros como atributos tenga la clase.
+        /// </summary>
+        /// <param name="nombre">Nombre de la heladera.</param>
+        /// <param name="precio">Precio de la heladera.</param>
+        /// <param name="potencia">Potencia de la heladera.</param>
+        /// <param name="capacidad">Capacidadde la heladera.</param>
+        /// <param name="tieneDispenserDeAgua">Indica si la heladera tiene un dispensador de agua.</param>
+        /// <param name="luzInterior">Indica si la heladera tiene incorporada luz interior.</param>
         public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : this(nombre, precio, potencia, capacidad, tieneDispenserDeAgua)
         {
             this.luzInterior = luzInterior;
         }
 
+        /// <summary>
+        /// Muestra información sobre la heladera.
+        /// </summary>
+        /// <returns>Una cadena que contiene información detallada sobre la heladera, incluyendo si tiene dispensador de agua y luz interior.</returns>
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
@@ -54,33 +76,51 @@ namespace Entidades
             return sb.ToString();
         }
 
-        /*
-        public override string ToString()
-        {            
-            return $"{this.Nombre} - {this.Precio} $";
-        }*/
-
+        /// <summary>
+        /// Proporciona la funcionalidad específica de la heladera.
+        /// </summary>
+        /// <returns>Describe la funcionalidad de la heladera.</returns>
         public override string Funcionalidad()
         {
             return "Funcionalidad: Enfriar.\n";
         }
 
+        /// <summary>
+        /// Proporciona una descripción específica de la heladera.
+        /// </summary>
+        /// <returns>Una cadena que describe la heladera.</returns>
         public override string Descripcion()
         {
             return "Descripción: Heladera de un diseño fino e innovador que combina en cualquier tipo de cocina.";
         }
 
-        // Sobrecarga del operador ==
+        /// <summary>
+        /// Compara dos heladeras para determinar si son iguales.
+        /// </summary>
+        /// <param name="heladeraA">Primera heladera a comparar.</param>
+        /// <param name="heladeraB">Segunda heladera a comparar.</param>
+        /// <returns>true si las heladeras son iguales de lo contrario false.</returns>
         public static bool operator ==(Heladera heladeraA, Heladera heladeraB)
         {
             return heladeraA.Equals(heladeraB);
         }
 
-        // Sobrecarga del operador !=
+        /// <summary>
+        /// Compara dos heladeras para determinar si son diferentes.
+        /// </summary>
+        /// <param name="heladeraA">Primera heladera a comparar.</param>
+        /// <param name="heladeraB">Segunda heladera a comparar.</param>
+        /// <returns>true si las heladeras son diferentes de lo contrario false.</returns>
         public static bool operator !=(Heladera heladeraA, Heladera heladeraB)
         {
             return !(heladeraA == heladeraB);
         }
+
+        /// <summary>
+        /// Determina si la heladera especificada es igual a la heladera actual.
+        /// </summary>
+        /// <param name="electro">objeto con el que se va a comparar.</param>
+        /// <returns>true si la heladera especificada es igual a la heladera actual de lo contrario false.</returns>
         public override bool Equals(Electrodomestico electro)
         {
             if (base.Equals(electro))

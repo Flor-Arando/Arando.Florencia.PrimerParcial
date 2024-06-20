@@ -30,7 +30,7 @@
         {
             checkBoxPulsador = new CheckBox();
             label1 = new Label();
-            txtBoxNivelLicuadora = new TextBox();
+            txtBoxCantVelocidad = new TextBox();
             SuspendLayout();
             // 
             // checkBoxPulsador
@@ -48,27 +48,27 @@
             // 
             label1.AutoSize = true;
             label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            label1.Location = new Point(443, 31);
+            label1.Location = new Point(458, 31);
             label1.Name = "label1";
-            label1.Size = new Size(148, 23);
+            label1.Size = new Size(100, 23);
             label1.TabIndex = 11;
-            label1.Text = "Cantidad De Nivel:";
+            label1.Text = "Velocidades:";
             // 
-            // txtBoxNivelLicuadora
+            // txtBoxCantVelocidad
             // 
-            txtBoxNivelLicuadora.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            txtBoxNivelLicuadora.Location = new Point(458, 66);
-            txtBoxNivelLicuadora.Name = "txtBoxNivelLicuadora";
-            txtBoxNivelLicuadora.Size = new Size(136, 30);
-            txtBoxNivelLicuadora.TabIndex = 12;
-            txtBoxNivelLicuadora.TextAlign = HorizontalAlignment.Right;
+            txtBoxCantVelocidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            txtBoxCantVelocidad.Location = new Point(458, 66);
+            txtBoxCantVelocidad.Name = "txtBoxCantVelocidad";
+            txtBoxCantVelocidad.Size = new Size(136, 30);
+            txtBoxCantVelocidad.TabIndex = 12;
+            txtBoxCantVelocidad.TextAlign = HorizontalAlignment.Right;
             // 
             // FrmLicuadora
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
-            Controls.Add(txtBoxNivelLicuadora);
+            Controls.Add(txtBoxCantVelocidad);
             Controls.Add(label1);
             Controls.Add(checkBoxPulsador);
             Name = "FrmLicuadora";
@@ -79,7 +79,7 @@
             Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxPulsador, 0);
             Controls.SetChildIndex(label1, 0);
-            Controls.SetChildIndex(txtBoxNivelLicuadora, 0);
+            Controls.SetChildIndex(txtBoxCantVelocidad, 0);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -88,6 +88,6 @@
 
         private CheckBox checkBoxPulsador;
         private Label label1;
-        private TextBox txtBoxNivelLicuadora;
+        private TextBox txtBoxCantVelocidad;
     }
 }

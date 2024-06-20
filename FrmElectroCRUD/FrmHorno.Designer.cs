@@ -29,7 +29,7 @@
         private void InitializeComponent()
         {
             checkBoxTemporizador = new CheckBox();
-            checkBoxLuz = new CheckBox();
+            checkBoxTermostato = new CheckBox();
             SuspendLayout();
             // 
             // checkBoxTemporizador
@@ -43,23 +43,23 @@
             checkBoxTemporizador.Text = "Temporizador";
             checkBoxTemporizador.UseVisualStyleBackColor = true;
             // 
-            // checkBoxLuz
+            // checkBoxTermostato
             // 
-            checkBoxLuz.AutoSize = true;
-            checkBoxLuz.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            checkBoxLuz.Location = new Point(483, 335);
-            checkBoxLuz.Name = "checkBoxLuz";
-            checkBoxLuz.Size = new Size(121, 27);
-            checkBoxLuz.TabIndex = 11;
-            checkBoxLuz.Text = "Luz Interior";
-            checkBoxLuz.UseVisualStyleBackColor = true;
+            checkBoxTermostato.AutoSize = true;
+            checkBoxTermostato.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            checkBoxTermostato.Location = new Point(483, 335);
+            checkBoxTermostato.Name = "checkBoxTermostato";
+            checkBoxTermostato.Size = new Size(112, 27);
+            checkBoxTermostato.TabIndex = 11;
+            checkBoxTermostato.Text = "Termostato";
+            checkBoxTermostato.UseVisualStyleBackColor = true;
             // 
             // FrmHorno
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
             ClientSize = new Size(688, 557);
-            Controls.Add(checkBoxLuz);
+            Controls.Add(checkBoxTermostato);
             Controls.Add(checkBoxTemporizador);
             Name = "FrmHorno";
             Text = "Horno";
@@ -68,7 +68,7 @@
             Controls.SetChildIndex(txtPotencia, 0);
             Controls.SetChildIndex(txtCapacidad, 0);
             Controls.SetChildIndex(checkBoxTemporizador, 0);
-            Controls.SetChildIndex(checkBoxLuz, 0);
+            Controls.SetChildIndex(checkBoxTermostato, 0);
             ResumeLayout(false);
             PerformLayout();
         }
@@ -76,6 +76,6 @@
         #endregion
 
         private CheckBox checkBoxTemporizador;
-        private CheckBox checkBoxLuz;
+        private CheckBox checkBoxTermostato;
     }
 }
