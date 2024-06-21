@@ -397,7 +397,7 @@ namespace FrmElectroCRUD
             {
                 FileManager fileManager = new FileManager(this.openFileDialog1.FileName);
                 MessageBox.Show($"{this.openFileDialog1.FileName}");
-                this.deposito.electrodomesticos = fileManager.LeerLista();
+                this.deposito.electrodomesticos = fileManager.DeserializarListaXML();
                 Actualizar();
             }
         }
@@ -419,7 +419,7 @@ namespace FrmElectroCRUD
             {
                 FileManager fileManager = new FileManager(this.saveFileDialog1.FileName);
                 MessageBox.Show($"{this.saveFileDialog1.FileName}");
-                fileManager.EscribirLista(this.deposito.electrodomesticos);
+                fileManager.SerializarListaXML(this.deposito.electrodomesticos);
             }
         }
         /// <summary>
@@ -429,13 +429,10 @@ namespace FrmElectroCRUD
         /// <param name="e"></param>
         private void FrmMenu_FormClosing(object sender, FormClosingEventArgs e)
         {
-
-
             DialogResult result = MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
 
             if (result == DialogResult.No)
             {
-
                 e.Cancel = true;
             }
         }
@@ -449,7 +446,6 @@ namespace FrmElectroCRUD
         {
             FrmLog frmLog = new FrmLog();
             frmLog.ShowDialog();
-
         }
         /// <summary>
         /// Método para ordenar la lista por precio de menor a mayor o viceversa de los productos cargados. 
