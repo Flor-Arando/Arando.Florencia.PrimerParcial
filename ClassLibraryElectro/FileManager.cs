@@ -45,7 +45,7 @@ namespace Entidades
         /// <param name="electros"></param>
         /// <exception cref="Exception"></exception>
         public void EscribirLista(List<Electrodomestico> electros)
-        {           
+        {
             using (StreamWriter sw = new StreamWriter(this.path))
             {
                 XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));

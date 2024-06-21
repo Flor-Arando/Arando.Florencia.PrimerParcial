@@ -20,20 +20,36 @@ namespace FrmElectroCRUD
     {
 
         protected Deposito deposito;
-        public int cantidad;
         public Deposito Deposito
         {
             get { return deposito; }
             set { deposito = value; }
         }
-        public FrmMenu(string NombreUsuario)
+
+        public FrmMenu()
         {
             InitializeComponent();
+            this.StartPosition = FormStartPosition.CenterScreen;
+        }
+        public FrmMenu(string NombreUsuario, string rolUsuario) : this()
+        {           
             this.toolStripLabel1.Text = NombreUsuario;
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
-            this.StartPosition = FormStartPosition.CenterScreen;
+           
             this.deposito = new Deposito(14);
-            this.cantidad = this.deposito;
+            this.lblCantidad.Text = this.deposito.capacidad.ToString();
+
+            if (rolUsuario == "supervisor")
+            {
+                this.btnEliminar.Visible = false;
+                
+            }
+            else if(rolUsuario == "vendedor")
+            {
+                this.btnCrear.Visible = false;
+                this.btnEditar.Visible = false;
+                this.btnEliminar.Visible = false;
+            }
 
             foreach (string electrodomestico in electrodomesticos)
             {

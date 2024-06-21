@@ -71,7 +71,7 @@ namespace FrmElectroCRUD
                 {                                  
                     ActualizarTxt();
                     fileManager.Log(item.apellido, item.nombre, item.legajo, item.correo, item.perfil);
-                    FrmMenu formMenu = new FrmMenu(item.nombre);      
+                    FrmMenu formMenu = new FrmMenu(item.nombre, item.perfil);      
                     formMenu.ShowDialog();              
                     esta = true;
                     this.Close();

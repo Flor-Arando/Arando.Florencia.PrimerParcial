@@ -48,7 +48,7 @@
             detallesToolStripMenuItem = new ToolStripMenuItem();
             usuariosToolStripMenuItem = new ToolStripMenuItem();
             listBox2 = new ListBox();
-            label1 = new Label();
+            lblCantidad = new Label();
             openFileDialog1 = new OpenFileDialog();
             saveFileDialog1 = new SaveFileDialog();
             toolTip1 = new ToolTip(components);
@@ -58,6 +58,9 @@
             toolStrip1 = new ToolStrip();
             toolStripLabel1 = new ToolStripLabel();
             toolStripLabel2 = new ToolStripLabel();
+            label2 = new Label();
+            label3 = new Label();
+            label1 = new Label();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
             SuspendLayout();
@@ -109,7 +112,7 @@
             listBox1.ForeColor = SystemColors.InfoText;
             listBox1.FormattingEnabled = true;
             listBox1.ItemHeight = 20;
-            listBox1.Location = new Point(56, 102);
+            listBox1.Location = new Point(56, 97);
             listBox1.Margin = new Padding(3, 2, 3, 2);
             listBox1.Name = "listBox1";
             listBox1.Size = new Size(176, 204);
@@ -151,14 +154,14 @@
             // abrirToolStripMenuItem
             // 
             abrirToolStripMenuItem.Name = "abrirToolStripMenuItem";
-            abrirToolStripMenuItem.Size = new Size(180, 22);
+            abrirToolStripMenuItem.Size = new Size(120, 22);
             abrirToolStripMenuItem.Text = "Abrir";
             abrirToolStripMenuItem.Click += abrirToolStripMenuItem_Click;
             // 
             // guardarToolStripMenuItem1
             // 
             guardarToolStripMenuItem1.Name = "guardarToolStripMenuItem1";
-            guardarToolStripMenuItem1.Size = new Size(180, 22);
+            guardarToolStripMenuItem1.Size = new Size(120, 22);
             guardarToolStripMenuItem1.Text = "Guardar";
             guardarToolStripMenuItem1.Click += guardarToolStripMenuItem1_Click;
             // 
@@ -174,20 +177,20 @@
             // 
             nombreAZToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { ascendenteToolStripMenuItem, descendenteToolStripMenuItem });
             nombreAZToolStripMenuItem.Name = "nombreAZToolStripMenuItem";
-            nombreAZToolStripMenuItem.Size = new Size(180, 22);
+            nombreAZToolStripMenuItem.Size = new Size(118, 22);
             nombreAZToolStripMenuItem.Text = "Nombre";
             // 
             // ascendenteToolStripMenuItem
             // 
             ascendenteToolStripMenuItem.Name = "ascendenteToolStripMenuItem";
-            ascendenteToolStripMenuItem.Size = new Size(180, 22);
+            ascendenteToolStripMenuItem.Size = new Size(145, 22);
             ascendenteToolStripMenuItem.Text = "Ascendente";
             ascendenteToolStripMenuItem.Click += ascendenteToolStripMenuItem_Click;
             // 
             // descendenteToolStripMenuItem
             // 
             descendenteToolStripMenuItem.Name = "descendenteToolStripMenuItem";
-            descendenteToolStripMenuItem.Size = new Size(180, 22);
+            descendenteToolStripMenuItem.Size = new Size(145, 22);
             descendenteToolStripMenuItem.Text = "Descendente";
             descendenteToolStripMenuItem.Click += descendenteToolStripMenuItem_Click;
             // 
@@ -195,20 +198,20 @@
             // 
             menorPrecioToolStripMenuItem.DropDownItems.AddRange(new ToolStripItem[] { menorToolStripMenuItem, mayorToolStripMenuItem });
             menorPrecioToolStripMenuItem.Name = "menorPrecioToolStripMenuItem";
-            menorPrecioToolStripMenuItem.Size = new Size(180, 22);
+            menorPrecioToolStripMenuItem.Size = new Size(118, 22);
             menorPrecioToolStripMenuItem.Text = "Precio";
             // 
             // menorToolStripMenuItem
             // 
             menorToolStripMenuItem.Name = "menorToolStripMenuItem";
-            menorToolStripMenuItem.Size = new Size(180, 22);
+            menorToolStripMenuItem.Size = new Size(110, 22);
             menorToolStripMenuItem.Text = "Menor";
             menorToolStripMenuItem.Click += menorToolStripMenuItem_Click;
             // 
             // mayorToolStripMenuItem
             // 
             mayorToolStripMenuItem.Name = "mayorToolStripMenuItem";
-            mayorToolStripMenuItem.Size = new Size(180, 22);
+            mayorToolStripMenuItem.Size = new Size(110, 22);
             mayorToolStripMenuItem.Text = "Mayor";
             mayorToolStripMenuItem.Click += mayorToolStripMenuItem_Click;
             // 
@@ -232,23 +235,23 @@
             listBox2.Font = new Font("Comic Sans MS", 11F, FontStyle.Regular, GraphicsUnit.Point);
             listBox2.FormattingEnabled = true;
             listBox2.ItemHeight = 20;
-            listBox2.Location = new Point(312, 64);
+            listBox2.Location = new Point(312, 97);
             listBox2.Margin = new Padding(3, 2, 3, 2);
             listBox2.Name = "listBox2";
-            listBox2.Size = new Size(401, 284);
+            listBox2.Size = new Size(401, 264);
             listBox2.TabIndex = 7;
             // 
-            // label1
+            // lblCantidad
             // 
-            label1.AutoSize = true;
-            label1.BackColor = SystemColors.Control;
-            label1.Font = new Font("Comic Sans MS", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            label1.ForeColor = Color.Red;
-            label1.Location = new Point(56, 308);
-            label1.Name = "label1";
-            label1.Size = new Size(141, 19);
-            label1.TabIndex = 8;
-            label1.Text = "Cantidad Máxima: 14";
+            lblCantidad.AutoSize = true;
+            lblCantidad.BackColor = SystemColors.Control;
+            lblCantidad.Font = new Font("Comic Sans MS", 10F, FontStyle.Regular, GraphicsUnit.Point);
+            lblCantidad.ForeColor = Color.Red;
+            lblCantidad.Location = new Point(173, 303);
+            lblCantidad.Name = "lblCantidad";
+            lblCantidad.Size = new Size(71, 19);
+            lblCantidad.TabIndex = 8;
+            lblCantidad.Text = "capacidad";
             // 
             // openFileDialog1
             // 
@@ -297,16 +300,50 @@
             toolStripLabel2.Size = new Size(50, 23);
             toolStripLabel2.Text = "Fecha";
             // 
+            // label2
+            // 
+            label2.AutoSize = true;
+            label2.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label2.Location = new Point(56, 72);
+            label2.Name = "label2";
+            label2.Size = new Size(92, 23);
+            label2.TabIndex = 13;
+            label2.Text = "Disponible:";
+            // 
+            // label3
+            // 
+            label3.AutoSize = true;
+            label3.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label3.Location = new Point(312, 72);
+            label3.Name = "label3";
+            label3.Size = new Size(81, 23);
+            label3.TabIndex = 14;
+            label3.Text = "Cargados:";
+            // 
+            // label1
+            // 
+            label1.AutoSize = true;
+            label1.Font = new Font("Comic Sans MS", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.ForeColor = Color.Red;
+            label1.Location = new Point(56, 304);
+            label1.Name = "label1";
+            label1.Size = new Size(120, 18);
+            label1.TabIndex = 15;
+            label1.Text = "Cantidad Máxima: ";
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 14F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 477);
+            Controls.Add(label1);
+            Controls.Add(label3);
+            Controls.Add(label2);
             Controls.Add(toolStrip1);
             Controls.Add(lblFecha);
             Controls.Add(lblNombreUusario);
-            Controls.Add(label1);
+            Controls.Add(lblCantidad);
             Controls.Add(listBox2);
             Controls.Add(btnDetalle);
             Controls.Add(listBox1);
@@ -343,7 +380,7 @@
         private ToolStripMenuItem abrirToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
         private ListBox listBox2; // cambiar
-        private Label label1;
+        private Label lblCantidad;
         private ToolStripMenuItem verToolStripMenuItem;
         private ToolStripMenuItem nombreAZToolStripMenuItem;
         private ToolStripMenuItem menorPrecioToolStripMenuItem;
@@ -362,5 +399,8 @@
         private ToolStripMenuItem descendenteToolStripMenuItem;
         private ToolStripMenuItem menorToolStripMenuItem;
         private ToolStripMenuItem mayorToolStripMenuItem;
+        private Label label2;
+        private Label label3;
+        private Label label1;
     }
 }

@@ -135,15 +135,6 @@ namespace Entidades
             return listaOrdenada;
         }
 
-        /// <summary>
-        /// Sobrecarga del operador implícito para convertir Deposito a int.
-        /// </summary>
-        /// <param name="deposito"></param>
-        public static implicit operator int(Deposito deposito)
-        {
-            return deposito.capacidad;
-        }
-
         
         public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
         {
