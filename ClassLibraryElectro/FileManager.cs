@@ -31,7 +31,7 @@ namespace Entidades
         /// <returns>Retorna una nueva lista de usuarios</returns>
         public List<UserLogin> DeserializarJSON()
         {
-            string filePath = "MOCK_DATA.json";
+            string filePath = "MOCK_DATAs.json";
             List<UserLogin> listaUsuarios = new List<UserLogin>();
             try
             {
@@ -43,18 +43,15 @@ namespace Entidades
             }
             catch (FileNotFoundException ex)
             {
-                Debug.WriteLine($"El archivo {filePath} no fue encontrado: {ex.Message}");
-                throw;
+                throw new FileNotFoundException($"Error al deserializar el JSON: {ex.Message}");
             }
             catch (IOException ex)
-            {
-                Debug.WriteLine($"Ocurrió un error al leer el archivo {filePath}: {ex.Message}");
-                throw;
+            {             
+                throw new IOException($"Error al deserializar el JSON: {ex.Message}");
             }
             catch (JsonException ex)
-            {
-                Debug.WriteLine($"Error al deserializar el JSON: {ex.Message}");
-                throw;
+            {               
+                throw new JsonException($"Error al deserializar el JSON: {ex.Message}");
             }
             return listaUsuarios;
         }
@@ -62,8 +59,8 @@ namespace Entidades
         /// <summary>
         /// Método para serializar la lista de electrodomésticos en archivo XML.
         /// </summary>
-        /// <param name="electros"></param>
-        /// <exception cref="Exception"></exception>
+        /// <param name="electros">Lista de tipo electrodoméstico</param>
+        /// <exception cref="Exception">Evento que se produce al generar error en la serialización.</exception>
         public void SerializarListaXML(List<Electrodomestico> electros)
         {
             try
@@ -84,8 +81,8 @@ namespace Entidades
         /// <summary>
         /// Método para deserializar la lista de electrodomésticos en archivo XML.
         /// </summary>
-        /// <returns></returns>
-        /// <exception cref="Exception"></exception>
+        /// <returns>Una lista deserializada.</returns>
+        /// <exception cref="Exception">Evento que se produce al generar error en la deserialización.</exception>
         public List<Electrodomestico> DeserializarListaXML()
         {          
             List<Electrodomestico> lista;
