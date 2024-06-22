@@ -21,13 +21,7 @@ namespace FrmElectroCRUD
         }
         public FrmMicroondas()
         {
-            InitializeComponent();
-
-            foreach (EtipoComida comida in Enum.GetValues(typeof(EtipoComida)))
-            {
-                this.cmbBxTipoComida.Items.Add(comida);
-            }
-            this.cmbBxTipoComida.SelectedItem = EtipoComida.Líquido;
+            InitializeComponent();        
         }
 
         public FrmMicroondas(Microondas micro) : this ()
@@ -47,10 +41,6 @@ namespace FrmElectroCRUD
             {               
                 this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxPantallaTactil.Checked, this.checkBoxGrill.Checked);
 
-               
-              //  this.microondas.CalcularTiempoCalentamiento(int.Parse(this.txtBxCantGramos.Text), (EtipoComida)this.cmbBxTipoComida.SelectedItem);
-
-               
                 base.btnAceptar_Click(sender, e);
             }
             

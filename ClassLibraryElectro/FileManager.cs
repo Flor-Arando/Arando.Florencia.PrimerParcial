@@ -31,7 +31,7 @@ namespace Entidades
         /// <returns>Retorna una nueva lista de usuarios</returns>
         public List<UserLogin> DeserializarJSON()
         {
-            string filePath = "MOCK_DATAs.json";
+            string filePath = "MOCK_DATA.json";
             List<UserLogin> listaUsuarios = new List<UserLogin>();
             try
             {

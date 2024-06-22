@@ -98,6 +98,7 @@
             Controls.Add(textBoxPass);
             Controls.Add(labelEmail);
             Controls.Add(btnLogin);
+            MaximizeBox = false;
             Name = "FormEntry";
             ShowIcon = false;
             StartPosition = FormStartPosition.CenterScreen;

@@ -43,10 +43,9 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.ToString());
-            sb.AppendLine("Contiene:");      
+            sb.Append(base.ToString());    
             sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
-            sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado + "\n");
+            sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado);
 
             return sb.ToString();
         }

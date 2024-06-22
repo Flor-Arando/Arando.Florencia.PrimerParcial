@@ -69,7 +69,6 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.ToString());
-            sb.AppendLine("Contiene:");
             sb.AppendLine("Dispenser De Agua: " + (this.tieneDispenserDeAgua ? "SI" : "NO"));
             sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));           
 

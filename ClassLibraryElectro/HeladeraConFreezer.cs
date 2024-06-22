@@ -41,8 +41,8 @@ namespace Entidades
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
-            sb.Append(base.ToString());
 
+            sb.Append(base.ToString());
             sb.AppendLine("Fabrica hielo: " + (this.fabricaHielo ? "SI" : "NO"));
             sb.AppendLine("No Frost: " + (this.noFrost ? "SI" : "NO"));
 

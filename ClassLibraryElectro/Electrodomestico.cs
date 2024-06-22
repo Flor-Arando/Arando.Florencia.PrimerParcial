@@ -105,7 +105,7 @@ namespace Entidades
             sb.AppendLine($"Nombre: {this.nombre}");
             sb.AppendLine($"Precio: {this.precio} $");
             sb.AppendLine($"Potencia: {this.potencia} Watts.");
-            sb.AppendLine($"Capacidad: {this.capacidad} Litros.\n");
+            sb.AppendLine($"Capacidad: {this.capacidad} Litros.");
            
             return sb.ToString();           
         }

@@ -45,19 +45,12 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
             
             sb.Append(base.ToString());
-
             sb.AppendLine("Contiene:");
-            sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades} \n");
+            sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades}");
             sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
 
             return sb.ToString();
         }
-
-        /*
-        public override string ToString()
-        {
-            return $"{this.Nombre} - {this.Precio} $";
-        }*/
 
         public override string Funcionalidad()
         {

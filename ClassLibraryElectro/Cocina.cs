@@ -68,8 +68,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append(base.ToString());
-            
+            sb.Append(base.ToString());           
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
                      

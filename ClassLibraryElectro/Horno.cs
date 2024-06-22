@@ -44,9 +44,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
             
-            sb.Append(base.ToString() + "\n");
-            
-            sb.AppendLine("Contiene:");
+            sb.Append(base.ToString());
             sb.AppendLine("Temporizador: " + (this.temporizador ? "SI" : "NO"));
             sb.AppendLine("Termostato: " + (this.termostato ? "SI" : "NO"));
           
