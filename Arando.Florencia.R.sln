@@ -14,6 +14,8 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución",
 		MOCK_DATA.json = MOCK_DATA.json
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestUnitario", "TestElectrodomestico\TestUnitario.csproj", "{BF43452F-F945-4C65-8579-16F98F467400}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -32,6 +34,10 @@ Global
 		{6868DD4D-3691-4E57-83E3-C0C5F56E6105}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6868DD4D-3691-4E57-83E3-C0C5F56E6105}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6868DD4D-3691-4E57-83E3-C0C5F56E6105}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BF43452F-F945-4C65-8579-16F98F467400}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BF43452F-F945-4C65-8579-16F98F467400}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BF43452F-F945-4C65-8579-16F98F467400}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BF43452F-F945-4C65-8579-16F98F467400}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

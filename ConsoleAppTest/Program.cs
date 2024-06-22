@@ -14,7 +14,7 @@ public class Program
 
         Deposito deposito = new Deposito(5);
         // Convertimos implícitamente el objeto Electrodomestico a int
-        int cantidad = deposito;
+       // int cantidad = deposito;
 
 
         Cocina cocina1 = new Cocina("Cocina", 22, 10, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
@@ -32,7 +32,7 @@ public class Program
         deposito += cocina1;
         deposito += cocina2;
 
-        string nombre = cocina1;
+     //   string nombre = cocina1;
 
        // deposito += heladera;
        //  deposito += horno;
@@ -60,7 +60,7 @@ public class Program
         
        
 
-        Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
+      //  Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
        
        
         // Verificar si un objeto está en la colección
@@ -104,7 +104,7 @@ public class Program
         // deposito.OrdenarPorMenorPrecio();
 
         // Mostramos el resultado
-        Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
+       // Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
         Console.WriteLine("**********************************");
      //   Console.WriteLine($"tostadora.Equals(cocina3): {tostadora.Equals(cocina3)}"); // false xq los 4 atributos no son iguales.
         Console.WriteLine($"cocina1.Equals(cocina2): {cocina1.Equals(cocina2)}");

@@ -2,6 +2,7 @@
 using Entidades;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Linq.Expressions;
 using System.Text;
@@ -39,7 +40,7 @@ namespace Entidades
         {         
             this.grillElectrico = grillElectrico;
         }
-
+            
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
@@ -49,7 +50,8 @@ namespace Entidades
             sb.AppendLine("Contiene:");
             sb.AppendLine("Pantalla Táctil: " + (this.pantallaTactil ? "SI" : "NO"));
             sb.AppendLine("Grill Eléctrico: " + (this.grillElectrico ? "SI" : "NO"));
-           //sb.AppendLine($"Función Extra de Calentamiento: {CalcularTiempoCalentamiento()}");
+         //  sb.AppendLine($"Función Extra de Calentamiento: {CalcularTiempoCalentamiento(this.cantidadGramos, this.etipoComida)}");
+
 
             return sb.ToString();
         }
@@ -59,7 +61,7 @@ namespace Entidades
         // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
         public double CalcularTiempoCalentamiento(int cantidadGramos)
         {
-            double resultado = cantidadGramos / (double)Potencia * 1.5;
+            double resultado = cantidadGramos / (double)this.Potencia * 1.5;
             return resultado / 60.0; // Tiempo de calentamiento básico
         }
 

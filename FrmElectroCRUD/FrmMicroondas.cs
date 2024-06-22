@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -37,8 +38,7 @@ namespace FrmElectroCRUD
             this.txtPotencia.Text = micro.Potencia.ToString();
             this.txtCapacidad.Text = micro.Capacidad.ToString();
             this.checkBoxPantallaTactil.Checked = micro.PantallaTactil;
-            this.checkBoxGrill.Checked = micro.GrillElectrico;
-          
+            this.checkBoxGrill.Checked = micro.GrillElectrico;          
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
@@ -48,8 +48,9 @@ namespace FrmElectroCRUD
                 this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxPantallaTactil.Checked, this.checkBoxGrill.Checked);
 
                
-                //this.microondas.CalcularTiempoCalentamiento(int.Parse(this.txtBxCantGramos.Text), (EtipoComida)this.cmbBxTipoComida.SelectedItem);
-                
+              //  this.microondas.CalcularTiempoCalentamiento(int.Parse(this.txtBxCantGramos.Text), (EtipoComida)this.cmbBxTipoComida.SelectedItem);
+
+               
                 base.btnAceptar_Click(sender, e);
             }
             
