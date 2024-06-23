@@ -46,8 +46,8 @@ namespace Entidades
             sb.Append(base.ToString());    
             sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
             sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado);
-            sb.AppendLine(Encender());
-            sb.AppendLine(Apagar());
+            sb.AppendLine(Encendido());
+            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -89,12 +89,12 @@ namespace Entidades
             return false;
         }
 
-        public string Encender()
+        public string Encendido()
         {
             return "Encendido Manual: Palanca que se baja para iniciar el tostado.";
         }
 
-        public string Apagar()
+        public string Apagado()
         {
             return "Apagado Automático: La tostadora se apaga automáticamente cuando el ciclo de tostado termina.";
         }

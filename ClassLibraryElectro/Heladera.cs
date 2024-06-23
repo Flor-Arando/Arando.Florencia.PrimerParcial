@@ -71,8 +71,8 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine("Dispenser De Agua: " + (this.tieneDispenserDeAgua ? "SI" : "NO"));
             sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));
-            sb.AppendLine(Encender());
-            sb.AppendLine(Apagar());
+            sb.AppendLine(Encendido());
+            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -134,12 +134,12 @@ namespace Entidades
             return false;           
         }
 
-        public string Encender()
+        public string Encendido()
         {
             return "Encendido Automático: Encendido automático al conectarla a la electricidad.";
         }
 
-        public string Apagar()
+        public string Apagado()
         {
             return "Apagado Manual: Desenchufar de la corriente eléctrica.";
         }

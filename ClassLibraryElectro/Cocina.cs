@@ -15,7 +15,7 @@ namespace Entidades
     {
         private EtipoDeUso etipoDeUso;
         private EtipoDeConexion etipoDeConexion;
-       
+    
         public EtipoDeUso EtipoDeUso
         {
             get { return this.etipoDeUso; }
@@ -71,8 +71,8 @@ namespace Entidades
             sb.Append(base.ToString());           
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
-            sb.AppendLine(Encender());
-            sb.AppendLine(Apagar());
+            sb.AppendLine(Encendido());
+            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -133,14 +133,14 @@ namespace Entidades
             return false;
         }
 
-        public string Encender()
+        public virtual string Encendido()
         {
-            return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender.";
+            return "Encendido Manual: Botón giratorio para encender los quemadores.";
         }
 
-        public string Apagar()
+        public virtual string Apagado()
         {
-            return "Apagado Manual/Electrónico: Girar el botón a la posición de apagado o presionar el botón de apagado.";
+            return "Apagado Manual: Girar el botón a la posición de apagado.";
         }
 
 

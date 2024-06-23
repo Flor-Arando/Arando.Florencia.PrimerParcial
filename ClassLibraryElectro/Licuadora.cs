@@ -47,8 +47,8 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades}");
             sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
-            sb.AppendLine(Encender());
-            sb.AppendLine(Apagar());
+            sb.AppendLine(Encendido());
+            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -85,11 +85,11 @@ namespace Entidades
             return false;        
         }
 
-        public string Encender()
+        public string Encendido()
         {
             return "Encendido Electrónico: Botón para encender la licuadora.";
         }
-        public string Apagar()
+        public string Apagado()
         {
             return "Apagado Electrónico: Botón para apagar la licuadora.";
         }

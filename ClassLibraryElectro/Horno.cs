@@ -51,7 +51,6 @@ namespace Entidades
             return sb.ToString();
         }
 
-
         public override string Funcionalidad()
         {
             return "Funcionalidad: Hornear.\n";
@@ -61,7 +60,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append("Descripción: Horno enlozado de uso muy sencillo, con termostato incluido que garantiza la estabilidad de la temperatura y de fácil limpieza.");
+            sb.Append("Descripción: Horno enlozado de uso muy sencillo, práctico y de fácil limpieza.");
 
             return sb.ToString();
         }
@@ -87,6 +86,16 @@ namespace Entidades
             }
 
             return false;
+        }
+
+        public override string Encendido()
+        {
+            return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender el horno.";
+        }
+
+        public override string Apagado()
+        {
+            return "Apagado Manual/Electrónico: Girar el botón a la posición de apagado o presionar el botón de apagado.";
         }
 
     }

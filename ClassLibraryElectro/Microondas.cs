@@ -48,8 +48,8 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine("Pantalla Táctil: " + (this.pantallaTactil ? "SI" : "NO"));
             sb.AppendLine("Grill Eléctrico: " + (this.grillElectrico ? "SI" : "NO"));
-            sb.AppendLine(Encender());
-            sb.AppendLine(Apagar());
+            sb.AppendLine(Encendido());
+            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -140,12 +140,12 @@ namespace Entidades
             return false;           
         }
 
-        public string Encender()
+        public string Encendido()
         {
             return "Encendido Electrónico: Botón pulsador para encender el microondas.";
         }
 
-        public string Apagar()
+        public string Apagado()
         {
             return "Apagado Electrónico: Botón pulsador para apagar el microondas.";
         }

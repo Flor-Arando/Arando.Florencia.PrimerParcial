@@ -18,7 +18,7 @@ namespace Entidades
     [XmlInclude(typeof(Heladera))]
     [XmlInclude(typeof(Licuadora))]
 
-    public abstract class Electrodomestico
+    public abstract class Electrodomestico : IElectrodomestico
     {   
         private string nombre;
         private double precio;
@@ -106,7 +106,7 @@ namespace Entidades
             sb.AppendLine($"Precio: {this.precio} $");
             sb.AppendLine($"Potencia: {this.potencia} Watts.");
             sb.AppendLine($"Capacidad: {this.capacidad} Litros.");
-           
+
             return sb.ToString();           
         }
 
@@ -158,12 +158,21 @@ namespace Entidades
         }
 
         /// <summary>
-        /// Convierte explícitamente un objeto a un string. Para este caso, con el fin de ser mostrado como parte del título para cada objeto en formularioDetalles.
+        /// Convierte explícitamente el electrodoméstico a string. Para este caso, con el fin de ser mostrado como parte del título para cada objeto en formularioDetalles.
         /// </summary>
         /// <param name="electro">El electrodoméstico como un string.</param>
         public static explicit operator string(Electrodomestico electro)
         {
             return electro.Nombre;
+        }
+
+        public string Encendido()
+        {
+            return "Encendido Manual/Electrónico";
+        }
+        public string Apagado()
+        {
+            return "Apagado Manual/Electrónico";
         }
     }
 }
