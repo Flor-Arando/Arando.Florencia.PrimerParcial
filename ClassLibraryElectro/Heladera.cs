@@ -12,7 +12,7 @@ namespace Entidades
     /// <summary>
     /// Clase derivada Heladera que hereda de Clase base Electrodoméstico.
     /// </summary>
-    public class Heladera : Electrodomestico
+    public class Heladera : Electrodomestico, IElectrodomestico
     {
         private bool tieneDispenserDeAgua;
         private bool luzInterior;
@@ -70,7 +70,9 @@ namespace Entidades
 
             sb.Append(base.ToString());
             sb.AppendLine("Dispenser De Agua: " + (this.tieneDispenserDeAgua ? "SI" : "NO"));
-            sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));           
+            sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));
+            sb.AppendLine(Encender());
+            sb.AppendLine(Apagar());
 
             return sb.ToString();
         }
@@ -130,6 +132,16 @@ namespace Entidades
             }
 
             return false;           
+        }
+
+        public string Encender()
+        {
+            return "Encendido Automático: Encendido automático al conectarla a la electricidad.";
+        }
+
+        public string Apagar()
+        {
+            return "Apagado Manual: Desenchufar de la corriente eléctrica.";
         }
 
     }

@@ -160,7 +160,7 @@ namespace Entidades
         /// <summary>
         /// Convierte explícitamente un objeto a un string. Para este caso, con el fin de ser mostrado como parte del título para cada objeto en formularioDetalles.
         /// </summary>
-        /// <param name="electro">El nombre del electrodoméstico como un string.</param>
+        /// <param name="electro">El electrodoméstico como un string.</param>
         public static explicit operator string(Electrodomestico electro)
         {
             return electro.Nombre;

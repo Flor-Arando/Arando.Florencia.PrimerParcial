@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public sealed class Tostadora : Electrodomestico
+    public sealed class Tostadora : Electrodomestico, IElectrodomestico
     {
         private bool tieneRanuras;
         private int nivelDeTostado;
@@ -46,6 +46,8 @@ namespace Entidades
             sb.Append(base.ToString());    
             sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
             sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado);
+            sb.AppendLine(Encender());
+            sb.AppendLine(Apagar());
 
             return sb.ToString();
         }
@@ -85,10 +87,16 @@ namespace Entidades
 
             }
             return false;
+        }
 
+        public string Encender()
+        {
+            return "Encendido Manual: Palanca que se baja para iniciar el tostado.";
+        }
 
-            
-
+        public string Apagar()
+        {
+            return "Apagado Automático: La tostadora se apaga automáticamente cuando el ciclo de tostado termina.";
         }
     }
 }

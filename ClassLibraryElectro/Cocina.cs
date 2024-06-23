@@ -11,7 +11,7 @@ namespace Entidades
     /// <summary>
     /// Clase derivada Cocina que hereda de Clase base Electrodoméstico.
     /// </summary>
-    public class Cocina : Electrodomestico
+    public class Cocina : Electrodomestico , IElectrodomestico
     {
         private EtipoDeUso etipoDeUso;
         private EtipoDeConexion etipoDeConexion;
@@ -71,7 +71,9 @@ namespace Entidades
             sb.Append(base.ToString());           
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
-                     
+            sb.AppendLine(Encender());
+            sb.AppendLine(Apagar());
+
             return sb.ToString();
         }
 
@@ -90,7 +92,7 @@ namespace Entidades
         /// <returns>Una cadena que describe la cocina.</returns>
         public override string Descripcion()
         {
-            return "Descripción: Una cocina de diseño clásico con válvulas de seguridad y de fácil limpieza.";
+            return "Descripción: Una cocina de diseño clásico y de fácil limpieza.";
         }
 
         /// <summary>
@@ -130,5 +132,17 @@ namespace Entidades
             }
             return false;
         }
+
+        public string Encender()
+        {
+            return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender.";
+        }
+
+        public string Apagar()
+        {
+            return "Apagado Manual/Electrónico: Girar el botón a la posición de apagado o presionar el botón de apagado.";
+        }
+
+
     }
 }

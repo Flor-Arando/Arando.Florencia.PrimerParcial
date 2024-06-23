@@ -10,7 +10,7 @@ namespace Entidades
     {
         private bool temporizador { get; set; }
         private bool termostato { get; set; }
-       
+
         public bool Temporizador
         {
             get { return this.temporizador; }
@@ -26,28 +26,28 @@ namespace Entidades
 
         // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
         public Horno(string nombre, double precio, int potencia, double capacidad,
-                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso,etipoDeConexion)
+                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion)
         {
-            this.temporizador = temporizador;    
-            
+            this.temporizador = temporizador;
+
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
         public Horno(string nombre, double precio, int potencia, double capacidad,
                     EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador,
                       bool termostato) : this(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
-        {           
+        {
             this.termostato = termostato;
         }
 
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
-            
+
             sb.Append(base.ToString());
             sb.AppendLine("Temporizador: " + (this.temporizador ? "SI" : "NO"));
             sb.AppendLine("Termostato: " + (this.termostato ? "SI" : "NO"));
-          
+            
             return sb.ToString();
         }
 
@@ -61,7 +61,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append("Descripción: Horno enlozado de uso muy sencillo, con termostato incluido que garantiza la estabilidad de la temperatura y de fácil limpieza.");          
+            sb.Append("Descripción: Horno enlozado de uso muy sencillo, con termostato incluido que garantiza la estabilidad de la temperatura y de fácil limpieza.");
 
             return sb.ToString();
         }
@@ -86,7 +86,8 @@ namespace Entidades
                 return otroHorno is not null && this.temporizador == otroHorno.temporizador && this.termostato == otroHorno.termostato;
             }
 
-            return false;           
+            return false;
         }
+
     }
 }

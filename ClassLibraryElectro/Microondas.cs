@@ -10,7 +10,7 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public class Microondas : Electrodomestico
+    public class Microondas : Electrodomestico, IElectrodomestico
     {
         private bool pantallaTactil;
         private bool grillElectrico;
@@ -48,7 +48,9 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine("Pantalla Táctil: " + (this.pantallaTactil ? "SI" : "NO"));
             sb.AppendLine("Grill Eléctrico: " + (this.grillElectrico ? "SI" : "NO"));
-            
+            sb.AppendLine(Encender());
+            sb.AppendLine(Apagar());
+
             return sb.ToString();
         }
 
@@ -135,9 +137,17 @@ namespace Entidades
                 return otroMicroondas is not null && this.pantallaTactil == otroMicroondas.pantallaTactil && this.grillElectrico == otroMicroondas.grillElectrico;
             }
 
-            return false;
+            return false;           
+        }
 
-            
+        public string Encender()
+        {
+            return "Encendido Electrónico: Botón pulsador para encender el microondas.";
+        }
+
+        public string Apagar()
+        {
+            return "Apagado Electrónico: Botón pulsador para apagar el microondas.";
         }
 
     }

@@ -8,7 +8,7 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
-    public class Licuadora : Electrodomestico
+    public class Licuadora : Electrodomestico, IElectrodomestico
     {
         private bool tienePulsador;
         private int cantVelocidades;
@@ -45,9 +45,10 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
             
             sb.Append(base.ToString());
-            sb.AppendLine("Contiene:");
             sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades}");
             sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
+            sb.AppendLine(Encender());
+            sb.AppendLine(Apagar());
 
             return sb.ToString();
         }
@@ -83,5 +84,16 @@ namespace Entidades
 
             return false;        
         }
+
+        public string Encender()
+        {
+            return "Encendido Electrónico: Botón para encender la licuadora.";
+        }
+        public string Apagar()
+        {
+            return "Apagado Electrónico: Botón para apagar la licuadora.";
+        }
+
+        
     }
 }
