@@ -12,7 +12,7 @@ namespace FrmElectroCRUD
             // see https://aka.ms/applicationconfiguration.
             ApplicationConfiguration.Initialize();
             Application.Run(new FormEntry());
-           // Application.Run(new FrmMenu("Michael"));
+           // Application.Run(new FrmMenu("Michael", "supervisor"));
         }
     }
 }

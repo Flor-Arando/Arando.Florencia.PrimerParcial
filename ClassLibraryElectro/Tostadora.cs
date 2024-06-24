@@ -51,11 +51,7 @@ namespace Entidades
 
             return sb.ToString();
         }
-      /*
-        public override string ToString()
-        {
-            return $"{this.Nombre} - {this.Precio} $";
-        }*/
+
         public override string Funcionalidad()
         {
             return "Funcionalidad: Tostar.";

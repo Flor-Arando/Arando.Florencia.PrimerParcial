@@ -55,10 +55,9 @@ namespace FrmElectroCRUD
         /// aplicación a través de la deserialización del archivo usuarios.json.  
         /// </summary>
         private void AcessoAlUsuario()
-        {
-            //FileManager fileManager = new FileManager(Environment.GetFolderPath(Environment.SpecialFolder.Desktop));
-            FileManager fileManager = new FileManager();
-            List<UserLogin> listaUsuario = fileManager.DeserializarJSON();
+        {            
+            FileManager fileManager = new FileManager();          
+            List<UserLogin> listaUsuario = fileManager.DeserializarUsuarios();
             UserLogin usuarioIngresado = new UserLogin();
             usuarioIngresado.correo = this.CorreoIngresado;
             usuarioIngresado.clave = this.ClaveIngresada;
@@ -80,7 +79,7 @@ namespace FrmElectroCRUD
             }
             if (!esta)
             {
-                MessageBox.Show("Ingrese los datos nuevamente!");
+                MessageBox.Show("¡Ingrese los datos nuevamente!");
                 ActualizarTxt();
             }
         }

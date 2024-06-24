@@ -9,9 +9,9 @@ namespace Entidades
     /// <summary>
     /// Clase que contiene excepciones personalizadas.
     /// </summary>
-    public class ConfigManager : Exception
+    public class Excepciones : Exception
     {
-        public ConfigManager(string message) : base(message) { }
-        public ConfigManager(string message, Exception inner) : base(message, inner) { }
+        public Excepciones(string message) : base(message) { }
+        public Excepciones(string message, Exception inner) : base(message, inner) { }
     }
 }

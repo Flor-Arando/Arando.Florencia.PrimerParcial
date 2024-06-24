@@ -13,23 +13,26 @@ using System.Runtime.CompilerServices;
 namespace Entidades
 {
     /// <summary>
-    /// Clase administrradora de archivos para manejar archivos XML JSON y TXT.
+    /// Clase administradora de archivos XML, JSON y TXT.
     /// </summary>
     public class FileManager
     {
         public string path;
 
-        public FileManager() {}
+        public FileManager() { }
         public FileManager(string path)
-        {         
-            this.path = path;           
+        {
+            this.path = path;
         }
 
         /// <summary>
         /// Método para desearilizar el archivo json de usuarios que esta incluido en el proyecto. 
         /// </summary>
-        /// <returns>Retorna una nueva lista de usuarios</returns>
-        public List<UserLogin> DeserializarJSON()
+        /// <returns>Devuelve una lista de usuarios.</returns>
+        /// <exception cref="FileNotFoundException">Excepción de archivo no encontrado.</exception>
+        /// <exception cref="IOException">Excepción al tener acceso para leer el archivo.</exception>
+        /// <exception cref="JsonException">Excepción que se genera cuando se encuentra texto JSON no válido</exception>
+        public List<UserLogin> DeserializarUsuarios()
         {
             string filePath = "MOCK_DATA.json";
             List<UserLogin> listaUsuarios = new List<UserLogin>();
@@ -43,14 +46,14 @@ namespace Entidades
             }
             catch (FileNotFoundException ex)
             {
-                throw new FileNotFoundException($"Error al deserializar el JSON: {ex.Message}");
+                throw new FileNotFoundException($"El archivo {filePath} no fue encontrado: {ex.Message}");
             }
             catch (IOException ex)
-            {             
-                throw new IOException($"Error al deserializar el JSON: {ex.Message}");
+            {
+                throw new IOException($"Ocurrió un error al leer el archivo {filePath}: {ex.Message}");
             }
             catch (JsonException ex)
-            {               
+            {
                 throw new JsonException($"Error al deserializar el JSON: {ex.Message}");
             }
             return listaUsuarios;
@@ -59,47 +62,23 @@ namespace Entidades
         /// <summary>
         /// Método para serializar la lista de electrodomésticos en archivo XML.
         /// </summary>
-        /// <param name="electros">Lista de tipo electrodoméstico</param>
-        /// <exception cref="Exception">Evento que se produce al generar error en la serialización.</exception>
-        public void SerializarListaXML(List<Electrodomestico> electros)
+        /// <typeparam name="T">Tipo genérico.</typeparam>
+        /// <param name="lista">Lista para serializar.</param>
+        public void SerializarListaXML<T>(List<T> lista)
         {
-            try
-            {
-                using (StreamWriter sw = new StreamWriter(this.path))
-                {
-                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
-                    xmlSerializer.Serialize(sw, electros);
-                }
-            }
-            catch (Exception ex)
-            {
-                throw new ConfigManager("Error al serializar la lista de electrodomésticos en archivo XML.", ex);
-            }
-                     
+            Serializadora<List<T>> serializadora = new Serializadora<List<T>>();          
+            serializadora.Serializar(this.path, lista);
         }
 
         /// <summary>
         /// Método para deserializar la lista de electrodomésticos en archivo XML.
         /// </summary>
-        /// <returns>Una lista deserializada.</returns>
-        /// <exception cref="Exception">Evento que se produce al generar error en la deserialización.</exception>
-        public List<Electrodomestico> DeserializarListaXML()
-        {          
-            List<Electrodomestico> lista;
-
-            try
-            {
-                using (StreamReader sr = new StreamReader(this.path))
-                {
-                    XmlSerializer xmlSerializer = new XmlSerializer(typeof(List<Electrodomestico>));
-                    lista = (List<Electrodomestico>)xmlSerializer.Deserialize(sr);
-                }
-            }
-            catch (Exception ex)
-            {
-                throw new ConfigManager("Error al deserializar la lista de electrodomésticos desde el archivo XML.", ex);
-            }
-            return lista;
+        /// <typeparam name="T">Tipo genérico.</typeparam>
+        /// <returns>>Una lista deserializada.</returns>
+        public List<T> DeserializarListaXML<T>()
+        {
+            Serializadora<List<T>> serializadora = new Serializadora<List<T>>();
+            return serializadora.Deserializar(this.path);
         }
 
         /// <summary>

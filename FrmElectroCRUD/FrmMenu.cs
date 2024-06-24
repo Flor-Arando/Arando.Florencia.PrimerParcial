@@ -395,10 +395,19 @@ namespace FrmElectroCRUD
 
             if (rta == DialogResult.OK)
             {
-                FileManager fileManager = new FileManager(this.openFileDialog1.FileName);
-                MessageBox.Show($"{this.openFileDialog1.FileName}");
-                this.deposito.electrodomesticos = fileManager.DeserializarListaXML();
-                Actualizar();
+                try
+                {
+                    FileManager fileManager = new FileManager(this.openFileDialog1.FileName);
+
+                    MessageBox.Show($"{this.openFileDialog1.FileName}");
+
+                    this.deposito.electrodomesticos = fileManager.DeserializarListaXML<Electrodomestico>();
+                    Actualizar();
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Ocurrió un error al cargar el archivo: {ex.Message}");
+                }              
             }
         }
 
@@ -417,9 +426,16 @@ namespace FrmElectroCRUD
 
             if (rta == DialogResult.OK)
             {
-                FileManager fileManager = new FileManager(this.saveFileDialog1.FileName);
-                MessageBox.Show($"{this.saveFileDialog1.FileName}");
-                fileManager.SerializarListaXML(this.deposito.electrodomesticos);
+                try
+                {
+                    FileManager fileManager = new FileManager(this.saveFileDialog1.FileName);
+                    MessageBox.Show($"{this.saveFileDialog1.FileName}");
+                    fileManager.SerializarListaXML(this.deposito.electrodomesticos);
+                }
+                catch (Exception ex)
+                {
+                    MessageBox.Show($"Ocurrió un error al guardar el archivo: {ex.Message}");
+                }                
             }
         }
         /// <summary>

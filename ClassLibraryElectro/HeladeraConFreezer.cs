@@ -48,17 +48,10 @@ namespace Entidades
 
             return sb.ToString();
         }
-     /*
-        public override string ToString()
-        {          
-            return base.ToString();
-        }*/
-
         public override string Funcionalidad()
         {
             return "Funcionalidad: Enfriar y Congelar.\n";
         }
-
         public override string Descripcion()
         {
             return "Descripción: Heladera con refrigerador elegante y compacto para conservar alimentos y bebidas de forma práctica y organizada.";

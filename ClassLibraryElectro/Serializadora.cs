@@ -1,0 +1,44 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
+using System.Xml.Serialization;
+
+namespace Entidades
+{
+    public class Serializadora<T> : ISerializar<T> where T : class
+    {
+        public void Serializar(string filePath, T obj)
+        {
+            try
+            {
+                XmlSerializer serializer = new XmlSerializer(typeof(T));
+                using (StreamWriter writer = new StreamWriter(filePath))
+                {
+                    serializer.Serialize(writer, obj);
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Excepciones("Error al serializar la lista de electrodomésticos en archivo XML.", ex);
+            }          
+        }
+
+        public T Deserializar(string filePath)
+        {
+            try
+            {
+                XmlSerializer serializer = new XmlSerializer(typeof(T));
+                using (StreamReader reader = new StreamReader(filePath))
+                {
+                    return (T)serializer.Deserialize(reader);
+                }
+            }
+            catch (Exception ex)
+            {
+                throw new Excepciones("Error al deserializar la lista de electrodomésticos desde el archivo XML.", ex);
+            }           
+        }
+    }
+}
