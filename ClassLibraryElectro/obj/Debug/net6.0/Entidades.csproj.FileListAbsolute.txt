@@ -10,3 +10,6 @@ C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\refint\Entidades.dll
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\Entidades.pdb
 C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\ref\Entidades.dll
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\Entidades.csproj.AssemblyReference.cache
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\Entidades.Properties.Resources.resources
+C:\Users\FlorGamer\source\repos\Arando.Florencia.R\ClassLibraryElectro\obj\Debug\net6.0\Entidades.csproj.GenerateResource.cache

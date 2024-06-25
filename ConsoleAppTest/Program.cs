@@ -12,11 +12,11 @@ public class Program
     {
 
 
-        Deposito deposito = new Deposito(5);
+      //  Deposito deposito = new Deposito(5);
         // Convertimos implícitamente el objeto Electrodomestico a int
        // int cantidad = deposito;
 
-
+        /*
         Cocina cocina1 = new Cocina("Cocina", 22, 10, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
         Cocina cocina2 = new Cocina("Cocina", 22, 100, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
         Cocina cocina3 = new Cocina("Cocina", 227, 10, 15.5, EtipoDeUso.Industrial, EtipoDeConexion.MultiGas);
@@ -26,11 +26,11 @@ public class Program
         Licuadora licuadora = new Licuadora("Licuadora", 9000, 220, 100, true, 5);
         Microondas microondas = new Microondas("Micro", 20, 1, 15.7, false, true);
         //  Tostadora tostadora = new Tostadora("Tostadora", 23.4, 220, 35, true, 3);
-        Tostadora tostadora = new Tostadora("Cocina", 22, 10, 125.5, true, 3);
+        Tostadora tostadora = new Tostadora("Cocina", 22, 10, 125.5, true, 3);*/
 
 
-        deposito += cocina1;
-        deposito += cocina2;
+      //  deposito += cocina1;
+      //  deposito += cocina2;
 
      //   string nombre = cocina1;
 
@@ -49,20 +49,20 @@ public class Program
         // deposito += microondas;
         //   deposito += tostadora;
 
-
+        /*
         Console.WriteLine("--------------------microondas---------------------");
         Console.WriteLine($"1 parametro:{microondas.CalcularTiempoCalentamiento(450)}");
         Console.WriteLine($"2 param: {microondas.CalcularTiempoCalentamiento(500, EtipoComida.Líquido)}");
         Console.WriteLine("------------------fin--microondas---------------------");
         Console.WriteLine("agregamos cocina1,2 y t:");
-        Console.WriteLine(deposito.Mostrar());
+        Console.WriteLine(deposito.Mostrar());*/
 
         
        
 
       //  Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
        
-       
+       /*
         // Verificar si un objeto está en la colección
         bool contieneCocina1 = deposito == cocina1;
         bool contieneCocina2 = deposito == cocina2;
@@ -73,7 +73,7 @@ public class Program
         Console.WriteLine($"¿La colección contiene cocina3? {contieneCocina3}");
         Console.WriteLine($"¿La colección contiene tostadora con mismos datos que cocina3? {contieneTostadora}");
         Console.WriteLine(deposito.Mostrar());
-        // Agregar objetos a la colección
+        // Agregar objetos a la colección*/
 
 
         /* Console.WriteLine(deposito.Mostrar());
@@ -107,12 +107,12 @@ public class Program
        // Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
         Console.WriteLine("**********************************");
      //   Console.WriteLine($"tostadora.Equals(cocina3): {tostadora.Equals(cocina3)}"); // false xq los 4 atributos no son iguales.
-        Console.WriteLine($"cocina1.Equals(cocina2): {cocina1.Equals(cocina2)}");
-       // Console.WriteLine($"cocina2.Equals(cocina3): {cocina2.Equals(cocina3)}");
+       // Console.WriteLine($"cocina1.Equals(cocina2): {cocina1.Equals(cocina2)}");
+        // Console.WriteLine($"cocina2.Equals(cocina3): {cocina2.Equals(cocina3)}");
 
-       /* Console.WriteLine(deposito == cocina1);  // True
-        Console.WriteLine(deposito == licuadora); // true
-        Console.WriteLine(deposito == microondas); // true*/
+        /* Console.WriteLine(deposito == cocina1);  // True
+         Console.WriteLine(deposito == licuadora); // true
+         Console.WriteLine(deposito == microondas); // true*/
 
 
         // Deposito deposito2 = new Deposito(7);
@@ -127,7 +127,7 @@ public class Program
         //deposito2 -= microondas;*/
         //Console.WriteLine(deposito2.Mostrar());
 
-        
+
 
         //------------ serializar xml-------------------------------------------------------
 
@@ -139,12 +139,12 @@ public class Program
 
 
         //--------------------- deserializar xml -------------------------
-      /*
-        FileManager fileManager2 = new FileManager();
-        Deposito electrodomestico = fileManager2.DeserializarAXML<Deposito>(rutaArchivo);
+        /*
+          FileManager fileManager2 = new FileManager();
+          Deposito electrodomestico = fileManager2.DeserializarAXML<Deposito>(rutaArchivo);
 
-        Console.WriteLine(electrodomestico);
-        */
+          Console.WriteLine(electrodomestico);
+          */
 
         /* datos login ok
         FileManager fileManager = new FileManager();
@@ -155,7 +155,18 @@ public class Program
         } */
 
         
-       
+        AccederDatos ado = new AccederDatos();
+
+        if (ado.ProbarConexion())
+        {
+            Console.WriteLine("Se conectó!!!");
+        }
+        else
+        {
+            Console.WriteLine("No se conectó.");
+        }
+
+
     }
      
 }
