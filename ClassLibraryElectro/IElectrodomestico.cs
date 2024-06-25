@@ -8,8 +8,8 @@ namespace Entidades
 {
     internal interface IElectrodomestico
     {
-        string Encendido();
-        string Apagado();    
+        string ModoEncendido();
+        string ModoApagado();    
        // string energia { get; set; }
 
     }

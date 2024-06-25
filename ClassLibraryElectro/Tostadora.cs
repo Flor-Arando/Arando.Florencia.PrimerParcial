@@ -46,20 +46,18 @@ namespace Entidades
             sb.Append(base.ToString());    
             sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
             sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado);
-            sb.AppendLine(Encendido());
-            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
 
         public override string Funcionalidad()
         {
-            return "Funcionalidad: Tostar.";
+            return "Funcionalidad: Tostar.\n";
         }
 
         public override string Descripcion()
         {
-            return "Descripción: Tostadora fácil de limpiar ya que viene con bandeja de migas y posee levantamiento de pan automático para retirar el pan de forma rápida y sencilla.";
+            return "Descripción: Tostadora fácil de limpiar ya que viene con bandeja de migas y posee levantamiento de pan automático para retirar el pan de forma rápida y sencilla.\n";
         }
 
         // Sobrecarga del operador ==
@@ -85,12 +83,12 @@ namespace Entidades
             return false;
         }
 
-        public string Encendido()
+        public override string ModoEncendido()
         {
-            return "Encendido Manual: Palanca que se baja para iniciar el tostado.";
+            return "Encendido Manual: Palanca que se baja para iniciar el tostado.\n";
         }
 
-        public string Apagado()
+        public override string ModoApagado()
         {
             return "Apagado Automático: La tostadora se apaga automáticamente cuando el ciclo de tostado termina.";
         }

@@ -60,7 +60,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.Append("Descripción: Horno enlozado de uso muy sencillo, práctico y de fácil limpieza.");
+            sb.Append("Descripción: Horno enlozado de uso muy sencillo, práctico y de fácil limpieza.\n");
 
             return sb.ToString();
         }
@@ -88,12 +88,12 @@ namespace Entidades
             return false;
         }
 
-        public override string Encendido()
+        public override string ModoEncendido()
         {
-            return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender el horno.";
+            return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender el horno.\n";
         }
 
-        public override string Apagado()
+        public override string ModoApagado()
         {
             return "Apagado Manual/Electrónico: Girar el botón a la posición de apagado o presionar el botón de apagado.";
         }

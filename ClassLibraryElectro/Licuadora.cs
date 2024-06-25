@@ -47,8 +47,6 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine($"Cantidad De Velocidades: {this.cantVelocidades}");
             sb.AppendLine("Pulsador: " + (this.tienePulsador ? "SI" : "NO"));
-            sb.AppendLine(Encendido());
-            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -59,7 +57,7 @@ namespace Entidades
         }
         public override string Descripcion()
         {
-            return "Descripción: Licuadora de diseño moderno, fácil de manejar con detalles pulidos y gráficos impresos que le dan un estilo de primera calidad.";
+            return "Descripción: Licuadora de diseño moderno, fácil de manejar con detalles pulidos y gráficos impresos que le dan un estilo de primera calidad.\n";
         }
 
         // Sobrecarga del operador ==
@@ -85,11 +83,11 @@ namespace Entidades
             return false;        
         }
 
-        public string Encendido()
+        public override string ModoEncendido()
         {
-            return "Encendido Electrónico: Botón para encender la licuadora.";
+            return "Encendido Electrónico: Botón para encender la licuadora.\n";
         }
-        public string Apagado()
+        public override string ModoApagado()
         {
             return "Apagado Electrónico: Botón para apagar la licuadora.";
         }

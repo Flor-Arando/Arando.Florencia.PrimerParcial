@@ -71,8 +71,6 @@ namespace Entidades
             sb.Append(base.ToString());
             sb.AppendLine("Dispenser De Agua: " + (this.tieneDispenserDeAgua ? "SI" : "NO"));
             sb.AppendLine("Contiene Luz Interior: " + (this.luzInterior ? "SI" : "NO"));
-            sb.AppendLine(Encendido());
-            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -92,7 +90,7 @@ namespace Entidades
         /// <returns>Una cadena que describe la heladera.</returns>
         public override string Descripcion()
         {
-            return "Descripción: Heladera de un diseño fino e innovador que combina en cualquier tipo de cocina.";
+            return "Descripción: Heladera de un diseño fino e innovador que combina en cualquier tipo de cocina.\n";
         }
 
         /// <summary>
@@ -134,12 +132,12 @@ namespace Entidades
             return false;           
         }
 
-        public string Encendido()
+        public override string ModoEncendido()
         {
-            return "Encendido Automático: Encendido automático al conectarla a la electricidad.";
+            return "Encendido Automático: Encendido automático al conectarla a la electricidad.\n";
         }
 
-        public string Apagado()
+        public override string ModoApagado()
         {
             return "Apagado Manual: Desenchufar de la corriente eléctrica.";
         }

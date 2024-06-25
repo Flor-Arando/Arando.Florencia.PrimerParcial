@@ -93,7 +93,7 @@ namespace Entidades
         /// <returns>Una cadena que describe la heladera con freezer.</returns>
         public override string Descripcion()
         {
-            return "Descripción: Heladera con refrigerador elegante y compacto para conservar alimentos y bebidas de forma práctica y organizada.";
+            return "Descripción: Heladera con refrigerador elegante y compacto para conservar alimentos y bebidas de forma práctica y organizada.\n";
         }
 
         /// <summary>

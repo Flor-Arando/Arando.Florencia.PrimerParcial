@@ -71,8 +71,6 @@ namespace Entidades
             sb.Append(base.ToString());           
             sb.AppendLine("Tipo De Uso: " + this.etipoDeUso);
             sb.AppendLine("Tipo De Conexión: " + this.etipoDeConexion);
-            sb.AppendLine(Encendido());
-            sb.AppendLine(Apagado());
 
             return sb.ToString();
         }
@@ -92,7 +90,7 @@ namespace Entidades
         /// <returns>Una cadena que describe la cocina.</returns>
         public override string Descripcion()
         {
-            return "Descripción: Una cocina de diseño clásico y de fácil limpieza.";
+            return "Descripción: Una cocina de diseño clásico y de fácil limpieza.\n";
         }
 
         /// <summary>
@@ -133,12 +131,12 @@ namespace Entidades
             return false;
         }
 
-        public virtual string Encendido()
+        public override string ModoEncendido()
         {
-            return "Encendido Manual: Botón giratorio para encender los quemadores.";
+            return "Encendido Manual: Botón giratorio para encender los quemadores.\n";
         }
 
-        public virtual string Apagado()
+        public override string ModoApagado()
         {
             return "Apagado Manual: Girar el botón a la posición de apagado.";
         }

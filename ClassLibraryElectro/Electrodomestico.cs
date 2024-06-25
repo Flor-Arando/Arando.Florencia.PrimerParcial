@@ -166,11 +166,11 @@ namespace Entidades
             return electro.Nombre;
         }
 
-        public string Encendido()
+        public virtual string ModoEncendido()
         {
             return "Encendido Manual/Electrónico";
         }
-        public string Apagado()
+        public virtual string ModoApagado()
         {
             return "Apagado Manual/Electrónico";
         }
