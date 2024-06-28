@@ -12,9 +12,9 @@ public class Program
     {
 
 
-      //  Deposito deposito = new Deposito(5);
+        //  Deposito deposito = new Deposito(5);
         // Convertimos implícitamente el objeto Electrodomestico a int
-       // int cantidad = deposito;
+        // int cantidad = deposito;
 
         /*
         Cocina cocina1 = new Cocina("Cocina", 22, 10, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
@@ -29,15 +29,15 @@ public class Program
         Tostadora tostadora = new Tostadora("Cocina", 22, 10, 125.5, true, 3);*/
 
 
-      //  deposito += cocina1;
-      //  deposito += cocina2;
+        //  deposito += cocina1;
+        //  deposito += cocina2;
 
-     //   string nombre = cocina1;
+        //   string nombre = cocina1;
 
-       // deposito += heladera;
-       //  deposito += horno;
-       // deposito -= cocina1;
-       //deposito -= licuadora;
+        // deposito += heladera;
+        //  deposito += horno;
+        // deposito -= cocina1;
+        //deposito -= licuadora;
 
 
         // Intentar agregar un objeto duplicado
@@ -57,23 +57,23 @@ public class Program
         Console.WriteLine("agregamos cocina1,2 y t:");
         Console.WriteLine(deposito.Mostrar());*/
 
-        
-       
 
-      //  Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
-       
-       /*
-        // Verificar si un objeto está en la colección
-        bool contieneCocina1 = deposito == cocina1;
-        bool contieneCocina2 = deposito == cocina2;
-        bool contieneCocina3 = deposito == cocina3;
-        bool contieneTostadora = deposito == tostadora;
-        Console.WriteLine($"¿La colección contiene cocina1? {contieneCocina1}");
-        Console.WriteLine($"¿La colección contiene cocina2? {contieneCocina2}");
-        Console.WriteLine($"¿La colección contiene cocina3? {contieneCocina3}");
-        Console.WriteLine($"¿La colección contiene tostadora con mismos datos que cocina3? {contieneTostadora}");
-        Console.WriteLine(deposito.Mostrar());
-        // Agregar objetos a la colección*/
+
+
+        //  Console.WriteLine($"---------------cocina1: -----{nombre}---------------------");
+
+        /*
+         // Verificar si un objeto está en la colección
+         bool contieneCocina1 = deposito == cocina1;
+         bool contieneCocina2 = deposito == cocina2;
+         bool contieneCocina3 = deposito == cocina3;
+         bool contieneTostadora = deposito == tostadora;
+         Console.WriteLine($"¿La colección contiene cocina1? {contieneCocina1}");
+         Console.WriteLine($"¿La colección contiene cocina2? {contieneCocina2}");
+         Console.WriteLine($"¿La colección contiene cocina3? {contieneCocina3}");
+         Console.WriteLine($"¿La colección contiene tostadora con mismos datos que cocina3? {contieneTostadora}");
+         Console.WriteLine(deposito.Mostrar());
+         // Agregar objetos a la colección*/
 
 
         /* Console.WriteLine(deposito.Mostrar());
@@ -104,10 +104,10 @@ public class Program
         // deposito.OrdenarPorMenorPrecio();
 
         // Mostramos el resultado
-       // Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
+        // Console.WriteLine("Cantidad de electrodomésticos: " + cantidad);
         Console.WriteLine("**********************************");
-     //   Console.WriteLine($"tostadora.Equals(cocina3): {tostadora.Equals(cocina3)}"); // false xq los 4 atributos no son iguales.
-       // Console.WriteLine($"cocina1.Equals(cocina2): {cocina1.Equals(cocina2)}");
+        //   Console.WriteLine($"tostadora.Equals(cocina3): {tostadora.Equals(cocina3)}"); // false xq los 4 atributos no son iguales.
+        // Console.WriteLine($"cocina1.Equals(cocina2): {cocina1.Equals(cocina2)}");
         // Console.WriteLine($"cocina2.Equals(cocina3): {cocina2.Equals(cocina3)}");
 
         /* Console.WriteLine(deposito == cocina1);  // True
@@ -154,7 +154,7 @@ public class Program
             Console.WriteLine(item.Mostrar());
         } */
 
-        
+
         AccederDatos ado = new AccederDatos();
 
         if (ado.ProbarConexion())
@@ -167,6 +167,67 @@ public class Program
         }
 
 
+        Cocina cocina1 = new Cocina("Cocina", 22, 10, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+        Microondas microondas = new Microondas("Micro", 20, 1, 15.7, false, true);
+
+        //microondas.Nombre = "Microondas";
+
+      //  ado.ImprimirElectrodomesticos();
+        //  ado.ObtenerTodosLosElectrodomesticos();
+       // ado.EliminarDato(microondas, 18);
+       // ado.ActualizarDato(microondas, 18);
+        ado.CrearDato(microondas);
+        ado.ImprimirElectrodomesticos();
+
     }
-     
 }
+        
+        
+        
+         
+
+        /*
+        bool elimino = ado.EliminarDato();
+
+        if (elimino)
+        {
+            Console.WriteLine("Se eliminó!!!");
+        }
+        else
+        {
+            Console.WriteLine("No se eliminó.");
+        }
+
+
+        bool agrego = ado.CrearDato(licuadora);
+
+        if (agrego)
+        {
+            Console.WriteLine("Se agregó!!!");
+        }
+        else
+        {
+            Console.WriteLine("No se agregó.");
+        }
+
+        bool modifico = ado.ModificarDato(licuadora);
+
+        if (modifico)
+        {
+            Console.WriteLine("Se modificó!!!");
+        }
+        else
+        {
+            Console.WriteLine("No se modificó.");
+        }
+
+
+
+       
+
+        List<Electrodomestico> lista = ado.ObtenerListaDato();
+
+        foreach (Dato item in lista)
+        {
+            Console.WriteLine(item);
+        }*/

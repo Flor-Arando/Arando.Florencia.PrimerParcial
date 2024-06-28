@@ -12,10 +12,14 @@ namespace Entidades
     /// Clase derivada Cocina que hereda de Clase base Electrodoméstico.
     /// </summary>
     public class Cocina : Electrodomestico , IElectrodomestico
-    {
+    {       
         private EtipoDeUso etipoDeUso;
         private EtipoDeConexion etipoDeConexion;
-    
+
+        public int getId()
+        {
+            return Id;
+        }
         public EtipoDeUso EtipoDeUso
         {
             get { return this.etipoDeUso; }
@@ -58,6 +62,8 @@ namespace Entidades
         public Cocina(string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : this (nombre, precio, potencia, capacidad, etipoDeUso)
         {
             this.etipoDeConexion = etipoDeConexion;
+            this.Id = 0;
+            this.Tipo = "Cocina";
         }
 
         /// <summary>

@@ -61,6 +61,8 @@ namespace Entidades
                                         luzInterior,fabricaHielo)
         {
             this.noFrost = noFrost;
+            this.Id = 0;
+            this.Tipo = "HeladeraConFreezer";
         }
 
         /// <summary>

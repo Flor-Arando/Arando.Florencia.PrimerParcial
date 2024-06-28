@@ -39,6 +39,9 @@ namespace Entidades
         public Microondas(string nombre, double precio, int potencia, double capacidad, bool pantallaTactil, bool grillElectrico) : this(nombre, precio, potencia, capacidad, pantallaTactil)
         {         
             this.grillElectrico = grillElectrico;
+            this.Id = 0;
+            this.Id = 0;
+            this.Tipo = "Microondas";
         }
             
         public override string ToString()

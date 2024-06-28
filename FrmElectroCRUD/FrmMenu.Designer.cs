@@ -60,7 +60,7 @@
             toolStripLabel2 = new ToolStripLabel();
             label2 = new Label();
             label3 = new Label();
-            label1 = new Label();
+            lblcantMax = new Label();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
             SuspendLayout();
@@ -245,13 +245,13 @@
             // 
             lblCantidad.AutoSize = true;
             lblCantidad.BackColor = SystemColors.Control;
-            lblCantidad.Font = new Font("Comic Sans MS", 10F, FontStyle.Regular, GraphicsUnit.Point);
-            lblCantidad.ForeColor = Color.Red;
-            lblCantidad.Location = new Point(173, 303);
+            lblCantidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblCantidad.ForeColor = Color.Black;
+            lblCantidad.Location = new Point(399, 72);
             lblCantidad.Name = "lblCantidad";
-            lblCantidad.Size = new Size(71, 19);
+            lblCantidad.Size = new Size(41, 23);
             lblCantidad.TabIndex = 8;
-            lblCantidad.Text = "capacidad";
+            lblCantidad.Text = "cant";
             // 
             // openFileDialog1
             // 
@@ -320,16 +320,16 @@
             label3.TabIndex = 14;
             label3.Text = "Cargados:";
             // 
-            // label1
+            // lblcantMax
             // 
-            label1.AutoSize = true;
-            label1.Font = new Font("Comic Sans MS", 9.75F, FontStyle.Regular, GraphicsUnit.Point);
-            label1.ForeColor = Color.Red;
-            label1.Location = new Point(56, 304);
-            label1.Name = "label1";
-            label1.Size = new Size(120, 18);
-            label1.TabIndex = 15;
-            label1.Text = "Cantidad Máxima: ";
+            lblcantMax.AutoSize = true;
+            lblcantMax.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            lblcantMax.ForeColor = Color.Black;
+            lblcantMax.Location = new Point(144, 72);
+            lblcantMax.Name = "lblcantMax";
+            lblcantMax.Size = new Size(73, 23);
+            lblcantMax.TabIndex = 15;
+            lblcantMax.Text = "cantMax";
             // 
             // FrmMenu
             // 
@@ -337,7 +337,7 @@
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 477);
-            Controls.Add(label1);
+            Controls.Add(lblcantMax);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(toolStrip1);
@@ -401,6 +401,6 @@
         private ToolStripMenuItem mayorToolStripMenuItem;
         private Label label2;
         private Label label3;
-        private Label label1;
+        private Label lblcantMax;
     }
 }

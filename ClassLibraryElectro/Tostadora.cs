@@ -36,6 +36,8 @@ namespace Entidades
         public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivelDeTostado) : this(nombre, precio, potencia, capacidad, tieneRanuras)
         {         
             this.nivelDeTostado = nivelDeTostado;
+            this.Id = 0;
+            this.Tipo = "Tostadora";
         }
 
 

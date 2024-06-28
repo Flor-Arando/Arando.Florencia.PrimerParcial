@@ -28,16 +28,17 @@ namespace Entidades
         public Horno(string nombre, double precio, int potencia, double capacidad,
                     EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion)
         {
-            this.temporizador = temporizador;
-
+            this.temporizador = temporizador;          
         }
 
-        // Constructor que recibe tantos parámetros como atributos tenga la clase.
+        // Constructor que recibe tantos parámetros como atributos tenga la clase. id
         public Horno(string nombre, double precio, int potencia, double capacidad,
                     EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador,
                       bool termostato) : this(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
         {
             this.termostato = termostato;
+            this.Id = 0;
+            this.Tipo = "Horno";
         }
 
         public override string ToString()

@@ -18,12 +18,13 @@ namespace Entidades
     [XmlInclude(typeof(Heladera))]
     [XmlInclude(typeof(Licuadora))]
 
-    public abstract class Electrodomestico : IElectrodomestico
-    {   
+    public abstract class Electrodomestico : IElectrodomestico // id = 0
+    {   public int Id { get; set; }
         private string nombre;
         private double precio;
         private int potencia;
         private double capacidad;
+        public string Tipo { get; protected set; }
 
         public string Nombre
         {
@@ -92,6 +93,7 @@ namespace Entidades
         public Electrodomestico(string nombre, double precio, int potencia, double capacidad) : this(nombre, precio, potencia)
         {           
             this.capacidad = capacidad;
+            this.Id = 0;
         }
 
         /// <summary>

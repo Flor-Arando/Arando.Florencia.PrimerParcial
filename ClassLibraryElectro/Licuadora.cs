@@ -38,6 +38,9 @@ namespace Entidades
         public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantVelocidades) : this(nombre, precio, potencia, capacidad, tienePulsador)
         {        
            this.cantVelocidades = cantVelocidades;
+           this.Id = 0;
+            this.Id = 0;
+            this.Tipo = "Licuadora";
         }
 
         public override string ToString()

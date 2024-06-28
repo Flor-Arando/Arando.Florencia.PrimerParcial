@@ -58,6 +58,8 @@ namespace Entidades
         public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : this(nombre, precio, potencia, capacidad, tieneDispenserDeAgua)
         {
             this.luzInterior = luzInterior;
+            this.Id = 0;
+            this.Tipo = "Heladera";
         }
 
         /// <summary>

@@ -26,6 +26,7 @@ namespace FrmElectroCRUD
             set { deposito = value; }
         }
 
+        public AccederDatos accederDatos { get; set; }
         public FrmMenu()
         {
             InitializeComponent();
@@ -37,12 +38,14 @@ namespace FrmElectroCRUD
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
            
             this.deposito = new Deposito(14);
-            this.lblCantidad.Text = this.deposito.capacidad.ToString();
+            this.lblcantMax.Text = this.deposito.capacidad.ToString();
+            this.accederDatos = new AccederDatos();
+            Actualizar();
 
             if (rolUsuario == "supervisor")
             {
                 this.btnEliminar.Visible = false;
-                
+                            
             }
             else if(rolUsuario == "vendedor")
             {
@@ -80,6 +83,7 @@ namespace FrmElectroCRUD
             else
             {
                 this.deposito += electrodomestico;
+                accederDatos.CrearDato(electrodomestico); // CREO EL OBJ Y SE CARGA A LA LISTA DEPOSITO ADEMAS SE AGREGA A LA TABLA DE LA BD.
             }
         }
 
@@ -87,7 +91,8 @@ namespace FrmElectroCRUD
         {
             if (this.deposito == electrodomestico)
             {
-                this.deposito -= electrodomestico;
+                this.deposito -= electrodomestico; 
+                accederDatos.EliminarDato(electrodomestico, electrodomestico.Id ); 
             }
         }
         public void VerificarModificacion(Electrodomestico electrodomestico)
@@ -99,6 +104,8 @@ namespace FrmElectroCRUD
             else
             {
                 this.deposito.electrodomesticos[this.listBox2.SelectedIndex] = electrodomestico;
+
+                accederDatos.ActualizarDato(electrodomestico, electrodomestico.Id); // No actualiza no rompe programa
             }
         }
         /// <summary>
@@ -207,7 +214,7 @@ namespace FrmElectroCRUD
         private void btnEditar_Click(object sender, EventArgs e)
         {
             int indice = this.listBox2.SelectedIndex;
-
+            
             if (indice != -1)
             {
                 Electrodomestico item = this.deposito.electrodomesticos[indice];
@@ -299,7 +306,7 @@ namespace FrmElectroCRUD
         /// <param name="e"></param>
         private void btnEliminar_Click(object sender, EventArgs e)
         {
-            int indice = this.listBox2.SelectedIndex;
+            int indice = this.listBox2.SelectedIndex;          
 
             if (indice != -1)
             {
@@ -311,11 +318,14 @@ namespace FrmElectroCRUD
 
                     if (item is HeladeraConFreezer)
                     {
-                        VerificarBaja((HeladeraConFreezer)item);                        
+                        VerificarBaja((HeladeraConFreezer)item);
+                        
+                      //  MessageBox.Show($"item: {item.Id} y el indice es: {indice}");
                     }
                     else if (item is Horno)
                     {
-                        VerificarBaja((Horno)item);                       
+                        VerificarBaja((Horno)item);
+                       
                     }
                     else if (item is Cocina)
                     {
@@ -336,6 +346,7 @@ namespace FrmElectroCRUD
                     else if (item is Tostadora)
                     {   
                         VerificarBaja((Tostadora)item);
+                        //accederDatos.EliminarDato(item, item.Id);
                     }
                     Actualizar();
                 }
@@ -351,12 +362,24 @@ namespace FrmElectroCRUD
         /// </summary>
         public void Actualizar()
         {
-            this.listBox2.Items.Clear();
-
+            /*
             foreach (Electrodomestico item in this.deposito.electrodomesticos)
             {
                 this.listBox2.Items.Add($"{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");
+            }*/
+
+            List<Electrodomestico> electrodomesticos = accederDatos.ObtenerTodosLosElectrodomesticos();
+            this.listBox2.Items.Clear();
+
+            this.deposito.electrodomesticos = electrodomesticos;
+
+            foreach (Electrodomestico item in this.deposito.electrodomesticos)
+            {
+                this.listBox2.Items.Add($"id:{item.Id} -{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");
             }
+            this.lblCantidad.Text = this.deposito.electrodomesticos.Count.ToString();
+
+            //accederDatos.ObtenerTodosLosElectrodomesticos();
         }
 
         /// <summary>
