@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -35,16 +36,19 @@ namespace FrmElectroCRUD
             this.checkBoxTemporizador.Checked = h.Temporizador;
             this.checkBoxTermostato.Checked = h.Termostato;
 
+           
+
         }
 
         protected override void btnAceptar_Click(object sender, EventArgs e)
         {
             if (ValidarTextBoxes())
-            {
-                this.horno = new Horno(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+            {               
+                this.horno = new Horno(0,"Horno", this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
                                         (EtipoDeUso)GetComboBoxUso().SelectedItem, (EtipoDeConexion)GetComboBoxConex().SelectedItem,
                                             this.checkBoxTemporizador.Checked, this.checkBoxTermostato.Checked);
-
+                Debug.WriteLine(this.checkBoxTemporizador.Checked);
+                Debug.WriteLine(this.checkBoxTermostato.Checked);
                 base.btnAceptar_Click(sender, e);
             }           
         }

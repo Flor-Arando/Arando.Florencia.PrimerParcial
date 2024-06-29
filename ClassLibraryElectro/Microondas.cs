@@ -30,18 +30,15 @@ namespace Entidades
         public Microondas() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin grillElectrico).
-        public Microondas(string nombre, double precio, int potencia, double capacidad, bool pantallaTactil) : base(nombre, precio, potencia, capacidad)
+        public Microondas(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool pantallaTactil) : base(id, tipo, nombre, precio, potencia, capacidad)
         {
             this.pantallaTactil = pantallaTactil;
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Microondas(string nombre, double precio, int potencia, double capacidad, bool pantallaTactil, bool grillElectrico) : this(nombre, precio, potencia, capacidad, pantallaTactil)
+        public Microondas(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool pantallaTactil, bool grillElectrico) : this(id, tipo, nombre, precio, potencia, capacidad, pantallaTactil)
         {         
             this.grillElectrico = grillElectrico;
-            this.Id = 0;
-            this.Id = 0;
-            this.Tipo = "Microondas";
         }
             
         public override string ToString()

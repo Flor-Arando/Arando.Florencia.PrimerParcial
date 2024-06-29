@@ -27,17 +27,15 @@ namespace Entidades
         public Tostadora() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin cantNiveles).
-        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras) : base(nombre, precio, potencia, capacidad)
+        public Tostadora(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tieneRanuras) : base(id, tipo, nombre, precio, potencia, capacidad)
         {
             this.tieneRanuras = tieneRanuras;           
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Tostadora(string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivelDeTostado) : this(nombre, precio, potencia, capacidad, tieneRanuras)
+        public Tostadora(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tieneRanuras, int nivelDeTostado) : this(id, tipo, nombre, precio, potencia, capacidad, tieneRanuras)
         {         
             this.nivelDeTostado = nivelDeTostado;
-            this.Id = 0;
-            this.Tipo = "Tostadora";
         }
 
 
@@ -46,7 +44,7 @@ namespace Entidades
             StringBuilder sb = new StringBuilder();
 
             sb.Append(base.ToString());    
-            sb.AppendLine("Ranuras: " + (this.TieneRanuras ? "SI" : "NO"));
+            sb.AppendLine("Ranuras: " + (this.tieneRanuras ? "SI" : "NO"));
             sb.AppendLine("Niveles De Tostado: " + this.nivelDeTostado);
 
             return sb.ToString();

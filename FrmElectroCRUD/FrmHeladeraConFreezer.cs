@@ -41,7 +41,7 @@ namespace FrmElectroCRUD
         {
             if(ValidarTextBoxes())
             {
-                this.heladeraConFreezer = new HeladeraConFreezer(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text),
+                this.heladeraConFreezer = new HeladeraConFreezer(0, "HeladeraConFreezer", this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text),
                     double.Parse(this.txtCapacidad.Text), GetCheckBoxDispenser().Checked, GetCheckBoxLuzI().Checked,
                     this.checkBoxFHielo.Checked, this.checkBoxNoFrost.Checked);
                

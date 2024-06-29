@@ -44,7 +44,7 @@ namespace FrmElectroCRUD
 
             if (int.TryParse(txtNombre.Text, out i) || string.IsNullOrWhiteSpace(txtNombre.Text))
             {
-                MessageBox.Show($"Nombre no puede estar vacío o ser un número.");
+                MessageBox.Show($"Nombre no puede estar vacío o ser solamente un número.");
                 esValido = false;
             }
 

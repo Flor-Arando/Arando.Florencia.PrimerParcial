@@ -39,7 +39,7 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes())
             {               
-                this.microondas = new Microondas(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxPantallaTactil.Checked, this.checkBoxGrill.Checked);
+                this.microondas = new Microondas(0, "Microondas", this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), this.checkBoxPantallaTactil.Checked, this.checkBoxGrill.Checked);
 
                 base.btnAceptar_Click(sender, e);
             }

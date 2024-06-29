@@ -16,10 +16,6 @@ namespace Entidades
         private EtipoDeUso etipoDeUso;
         private EtipoDeConexion etipoDeConexion;
 
-        public int getId()
-        {
-            return Id;
-        }
         public EtipoDeUso EtipoDeUso
         {
             get { return this.etipoDeUso; }
@@ -45,7 +41,8 @@ namespace Entidades
         /// <param name="potencia">Potencia del electrodoméstico Cocina.</param>
         /// <param name="capacidad">Capacidad del electrodoméstico Cocina.</param>
         /// <param name="etipoDeUso">Tipo de uso del electrodoméstico Cocina.</param>
-        public Cocina(string nombre,double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso) : base(nombre, precio, potencia, capacidad)
+        public Cocina(int id, string tipo, string nombre,double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso) 
+                        : base(id, tipo, nombre, precio, potencia, capacidad)
         {
             this.etipoDeUso = etipoDeUso;
         }
@@ -59,11 +56,10 @@ namespace Entidades
         /// <param name="capacidad">Capacidad del electrodoméstico Cocina.</param>
         /// <param name="etipoDeUso">Tipo de uso del electrodoméstico Cocina.</param>
         /// <param name="etipoDeConexion">Tipo de conexión del electrodoméstico Cocina</param>
-        public Cocina(string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion) : this (nombre, precio, potencia, capacidad, etipoDeUso)
+        public Cocina(int id, string tipo, string nombre, double precio, int potencia, double capacidad, EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion)
+                        : this (id, tipo, nombre, precio, potencia, capacidad, etipoDeUso)
         {
             this.etipoDeConexion = etipoDeConexion;
-            this.Id = 0;
-            this.Tipo = "Cocina";
         }
 
         /// <summary>

@@ -48,7 +48,7 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes()) 
             {
-                this.heladera = new Heladera(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                this.heladera = new Heladera(0, "Heladera" ,this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
                     this.checkBoxDispenser.Checked, this.checkBoxTieneLuz.Checked);
 
                 base.btnAceptar_Click(sender, e);

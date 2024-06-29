@@ -28,19 +28,16 @@ namespace Entidades
         public Licuadora() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin cantNiveles).
-        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador) : base(nombre, precio, potencia, capacidad)
+        public Licuadora(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tienePulsador) : base(id, tipo, nombre, precio, potencia, capacidad)
         {
             this.tienePulsador = tienePulsador;
             
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase.
-        public Licuadora(string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantVelocidades) : this(nombre, precio, potencia, capacidad, tienePulsador)
+        public Licuadora(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tienePulsador, int cantVelocidades) : this(id, tipo, nombre, precio, potencia, capacidad, tienePulsador)
         {        
            this.cantVelocidades = cantVelocidades;
-           this.Id = 0;
-            this.Id = 0;
-            this.Tipo = "Licuadora";
         }
 
         public override string ToString()

@@ -41,7 +41,7 @@ namespace Entidades
         /// <param name="potencia">Potencia de la heladera.</param>
         /// <param name="capacidad">Capacidadde la heladera.</param>
         /// <param name="tieneDispenserDeAgua">Indica si la heladera tiene un dispensador de agua.</param>
-        public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua) : base (nombre, precio, potencia, capacidad)
+        public Heladera(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua) : base (id, tipo, nombre, precio, potencia, capacidad)
         {           
             this.tieneDispenserDeAgua = tieneDispenserDeAgua;
         }
@@ -55,11 +55,9 @@ namespace Entidades
         /// <param name="capacidad">Capacidadde la heladera.</param>
         /// <param name="tieneDispenserDeAgua">Indica si la heladera tiene un dispensador de agua.</param>
         /// <param name="luzInterior">Indica si la heladera tiene incorporada luz interior.</param>
-        public Heladera(string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : this(nombre, precio, potencia, capacidad, tieneDispenserDeAgua)
+        public Heladera(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tieneDispenserDeAgua, bool luzInterior) : this(id, tipo, nombre, precio, potencia, capacidad, tieneDispenserDeAgua)
         {
             this.luzInterior = luzInterior;
-            this.Id = 0;
-            this.Tipo = "Heladera";
         }
 
         /// <summary>

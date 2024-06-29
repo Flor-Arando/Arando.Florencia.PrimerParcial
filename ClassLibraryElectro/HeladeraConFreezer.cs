@@ -38,8 +38,8 @@ namespace Entidades
         /// <param name="tieneDispenserDeAgua">Indica si la heladera tiene un dispensador de agua.</param>
         /// <param name="luzInterior">Indica si la heladera tiene incorporada luz interior.</param>
         /// <param name="fabricaHielo">Indica si la heladera fabrica hielo.</param>
-        public HeladeraConFreezer(string nombre, double precio, int potencia, double capacidad, 
-                                    bool tieneDispenserDeAgua, bool luzInterior, bool fabricaHielo) : base(nombre, precio, potencia, capacidad, tieneDispenserDeAgua, luzInterior)
+        public HeladeraConFreezer(int id, string tipo,string nombre, double precio, int potencia, double capacidad, 
+                                    bool tieneDispenserDeAgua, bool luzInterior, bool fabricaHielo) : base(id, tipo, nombre, precio, potencia, capacidad, tieneDispenserDeAgua, luzInterior)
    
         {
             this.fabricaHielo = fabricaHielo;
@@ -56,13 +56,11 @@ namespace Entidades
         /// <param name="luzInterior">Indica si la heladera tiene incorporada luz interior.</param>
         /// <param name="fabricaHielo">Indica si la heladera con freezer fabrica hielo.</param>
         /// <param name="noFrost">Indica si la heladera con freezer tiene tecnología No Frost.</param>
-        public HeladeraConFreezer(string nombre, double precio, int potencia, double capacidad,
-                                    bool tieneDispenserDeAgua, bool luzInterior, bool fabricaHielo, bool noFrost) : this(nombre, precio, potencia, capacidad, tieneDispenserDeAgua,
+        public HeladeraConFreezer(int id, string tipo, string nombre, double precio, int potencia, double capacidad,
+                                    bool tieneDispenserDeAgua, bool luzInterior, bool fabricaHielo, bool noFrost) : this(id, tipo, nombre, precio, potencia, capacidad, tieneDispenserDeAgua,
                                         luzInterior,fabricaHielo)
         {
-            this.noFrost = noFrost;
-            this.Id = 0;
-            this.Tipo = "HeladeraConFreezer";
+            this.noFrost = noFrost;          
         }
 
         /// <summary>

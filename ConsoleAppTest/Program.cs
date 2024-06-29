@@ -167,16 +167,22 @@ public class Program
         }
 
 
-        Cocina cocina1 = new Cocina("Cocina", 22, 10, 125.5, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-        Microondas microondas = new Microondas("Micro", 20, 1, 15.7, false, true);
+        Horno hornito = new Horno(0,"Horno","hornito", 22, 10, 125.5, EtipoDeUso.Profesional, EtipoDeConexion.MultiGas, false, false);
+        Microondas microondas = new Microondas(0,"Microondas", "Micro", 20, 1, 15.7, false, true);
+        HeladeraConFreezer free = new HeladeraConFreezer(0,"HeladeraConFreezer", "freezer solo", 110.5, 500, 300, true, true, true,true);
+       // Console.WriteLine(free.ToString());
+       // Console.WriteLine(microondas.ToString());
 
-        //microondas.Nombre = "Microondas";
+     //  microondas.Nombre = "Microondas";
+       /* hornito.Nombre = "honito";
+        hornito.Temporizador = false;
+        hornito.Termostato = false;*/
 
       //  ado.ImprimirElectrodomesticos();
         //  ado.ObtenerTodosLosElectrodomesticos();
-       // ado.EliminarDato(microondas, 18);
-       // ado.ActualizarDato(microondas, 18);
-        ado.CrearDato(microondas);
+       // ado.EliminarDato(free, 3);
+        ado.ActualizarDato(free, 4);
+     //  ado.CrearDato(free);
         ado.ImprimirElectrodomesticos();
 
     }

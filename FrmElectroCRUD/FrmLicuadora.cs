@@ -37,7 +37,7 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes() && ValidarNiveles())
             {
-                this.licuadora = new Licuadora(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), 
+                this.licuadora = new Licuadora(0,"Licuadora",this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text), 
                                                 checkBoxPulsador.Checked, int.Parse(txtBoxCantVelocidad.Text));
 
                 base.btnAceptar_Click(sender, e);               

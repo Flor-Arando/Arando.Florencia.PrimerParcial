@@ -65,10 +65,11 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes())
             {                
-                this.cocina = new Cocina(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                this.cocina = new Cocina(0,"Cocina",this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
                                         (EtipoDeUso)this.cmbBoxTipoUso.SelectedItem, (EtipoDeConexion)this.cmbBoxConexion.SelectedItem);
                 
                 base.btnAceptar_Click(sender, e);
+                
             }
         }
     }

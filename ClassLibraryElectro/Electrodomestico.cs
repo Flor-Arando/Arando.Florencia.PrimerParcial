@@ -1,4 +1,5 @@
 ﻿using Entidades;
+using System.Diagnostics;
 using System.Reflection;
 using System.Text;
 using System.Text.RegularExpressions;
@@ -19,13 +20,24 @@ namespace Entidades
     [XmlInclude(typeof(Licuadora))]
 
     public abstract class Electrodomestico : IElectrodomestico // id = 0
-    {   public int Id { get; set; }
+    {   
+        private int id;
+        private string tipo;
         private string nombre;
         private double precio;
         private int potencia;
         private double capacidad;
-        public string Tipo { get; protected set; }
 
+        public int Id
+        {
+            get { return this.id; }
+            set { this.id = value; }
+        }
+        public string Tipo
+        {
+            get { return tipo; }
+            set { this.tipo = value; }
+        }      
         public string Nombre
         {
             get { return this.nombre; }
@@ -76,8 +88,10 @@ namespace Entidades
         /// <param name="nombre">Nombre del electrodoméstico</param>
         /// <param name="precio">Precio del electrodoméstico</param>
         /// <param name="potencia">Potencia del electrodoméstico</param>
-        public Electrodomestico(string nombre, double precio, int potencia)
+        public Electrodomestico(int id, string tipo, string nombre, double precio, int potencia)
         {
+            this.Id = id;
+            this.tipo = tipo;
             this.nombre = nombre;
             this.precio = precio;
             this.potencia = potencia;
@@ -90,10 +104,9 @@ namespace Entidades
         /// <param name="precio">Precio del electrodoméstico</param>
         /// <param name="potencia">Potencia del electrodoméstico</param>
         /// <param name="capacidad">Capacidad del electrodoméstico</param>
-        public Electrodomestico(string nombre, double precio, int potencia, double capacidad) : this(nombre, precio, potencia)
+        public Electrodomestico(int id, string tipo, string nombre, double precio, int potencia, double capacidad) : this(id, tipo,nombre, precio, potencia)
         {           
             this.capacidad = capacidad;
-            this.Id = 0;
         }
 
         /// <summary>
@@ -104,6 +117,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
 
+            sb.AppendLine($"Tipo de electrodoméstico: {this.Tipo}");
             sb.AppendLine($"Nombre: {this.nombre}");
             sb.AppendLine($"Precio: {this.precio} $");
             sb.AppendLine($"Potencia: {this.potencia} Watts.");

@@ -58,9 +58,9 @@
             lblNombre.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblNombre.Location = new Point(51, 31);
             lblNombre.Name = "lblNombre";
-            lblNombre.Size = new Size(73, 23);
+            lblNombre.Size = new Size(135, 23);
             lblNombre.TabIndex = 2;
-            lblNombre.Text = "Nombre:\r\n";
+            lblNombre.Text = "Nombre/Modelo:\r\n";
             // 
             // txtNombre
             // 

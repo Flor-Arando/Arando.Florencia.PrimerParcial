@@ -3,6 +3,7 @@ using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
+using System.Diagnostics;
 using System.Drawing;
 using System.Linq;
 using System.Text;
@@ -38,9 +39,8 @@ namespace FrmElectroCRUD
         {
             if (ValidarTextBoxes() && ValidarNiveles())
             {
-                this.tostadora = new Tostadora(this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
+                this.tostadora = new Tostadora(0, "Tostadora", this.txtNombre.Text, double.Parse(this.txtPrecio.Text), int.Parse(this.txtPotencia.Text), double.Parse(this.txtCapacidad.Text),
                                                 this.checkBoxRanuras.Checked, int.Parse(this.txtBoxCantNiveles.Text));
-
                 base.btnAceptar_Click(sender, e);
             }               
         }

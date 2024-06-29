@@ -8,8 +8,8 @@ namespace Entidades
 {
     public class Horno : Cocina
     {
-        private bool temporizador { get; set; }
-        private bool termostato { get; set; }
+        private bool temporizador;
+        private bool termostato;
 
         public bool Temporizador
         {
@@ -25,20 +25,18 @@ namespace Entidades
         public Horno() { }
 
         // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
-        public Horno(string nombre, double precio, int potencia, double capacidad,
-                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion)
+        public Horno(int id, string tipo, string nombre, double precio, int potencia, double capacidad,
+                    EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(id, tipo, nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion)
         {
             this.temporizador = temporizador;          
         }
 
         // Constructor que recibe tantos parámetros como atributos tenga la clase. id
-        public Horno(string nombre, double precio, int potencia, double capacidad,
+        public Horno(int id, string tipo, string nombre, double precio, int potencia, double capacidad,
                     EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador,
-                      bool termostato) : this(nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
+                      bool termostato) : this(id, tipo, nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion, temporizador)
         {
-            this.termostato = termostato;
-            this.Id = 0;
-            this.Tipo = "Horno";
+            this.termostato = termostato;          
         }
 
         public override string ToString()
