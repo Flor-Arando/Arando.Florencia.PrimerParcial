@@ -10,7 +10,7 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina = new Cocina ("Cocina", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Cocina cocina = new Cocina (0,"Cocina", "Cocina Hilux 50" ,10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
 
             //Act
             deposito += cocina;
@@ -24,14 +24,14 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina = new Cocina("Cocina", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Tostadora tostadora = new Tostadora(0, "Tostadora", "Tostadora Philips Acero Inoxidable", 22, 220, 1.5, true, 7);
 
             //Act
-            deposito += cocina;
-            deposito -= cocina;
+            deposito += tostadora;
+            deposito -= tostadora;
 
             //Assert
-            Assert.IsFalse(deposito == cocina);
+            Assert.IsFalse(deposito == tostadora);
         }
 
         [TestMethod]
@@ -39,16 +39,16 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(1);
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Horno horno1 = new Horno("Horno1", 22000, 220, 32, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico, true, true);
+            Cocina cocina = new Cocina(0, "Cocina", "Cocina Hilux 50", 10.500, 220, 150, EtipoDeUso.Profesional, EtipoDeConexion.Gas);
+            Horno horno = new Horno(0,"Horno","Hornito Daewoo" , 22000, 220, 32, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico, true, true);
 
             //Act
-            deposito += cocina1;
-            deposito += horno1;
+            deposito += cocina;
+            deposito += horno;
 
             //Assert
-            Assert.IsTrue(deposito == cocina1);
-            Assert.IsFalse(deposito == horno1);
+            Assert.IsTrue(deposito == cocina);
+            Assert.IsFalse(deposito == horno);
         }
 
         [TestMethod]
@@ -56,11 +56,11 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Cocina cocina1 = new Cocina(0, "Cocina", "Cocina Hilux 50", 10.500, 220, 300, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
+            Cocina cocina2 = new Cocina(0, "Cocina", "Cocina Hilux 50", 10.500, 220, 300, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
 
             //Act
-            deposito += cocina1; //            
+            deposito += cocina1;          
 
             //Assert
             Assert.IsTrue(deposito == cocina2);
@@ -71,8 +71,8 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina2", 30.250, 400, 400, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
+            Cocina cocina1 = new Cocina(0, "Cocina", "Cocina Hilux 50", 10.500, 220, 300, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
+            Cocina cocina2 = new Cocina(0, "Cocina", "Cocina Liliana", 10.500, 220, 300, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
 
             //Act
             deposito += cocina1;
@@ -82,18 +82,18 @@ namespace TestUnitario
         }
 
         [TestMethod]
-        public void Test_Agregar_Repetido()
+        public void Test_Agregar_Cocina_Repetida()
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Cocina cocina = new Cocina(0, "Cocina" ,"Cocina Volcan Familiar", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.MultiGas);
 
             //Act
             deposito += cocina;
             deposito += cocina;
 
             //Assert
-            Assert.AreEqual(1, deposito.electrodomesticos.Count); // ver valores
+            Assert.AreEqual(1, deposito.electrodomesticos.Count);
         }
 
         [TestMethod]
@@ -101,50 +101,49 @@ namespace TestUnitario
         {
             //Arrange
             Deposito deposito = new Deposito(10);
-            Cocina cocina = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            HeladeraConFreezer heladeraConFreezer = new HeladeraConFreezer(0, "HeladeraConFreezer", "Heladera Familiar Premium", 100.5, 220, 150, true, false, true);
 
             //Act
-            deposito -= cocina;
+            deposito -= heladeraConFreezer;
 
             //Assert
             Assert.AreEqual(0, deposito.electrodomesticos.Count);
         }
 
-        // Preg si lo podemos implementar lo siguiente; en esta clase DepositoTest.
         [TestMethod]
-        public void Test_Equals_Cocinas_Iguales()
+        public void Test_Equals_Heladeras_Iguales()
         {
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Heladera heladera1 = new Heladera(0, "Heladera", "Heladera Gafa Familiar", 100.5, 220, 150, true, false);
+            Heladera heladera2 = new Heladera(0, "Heladera", "Heladera Gafa Familiar", 100.5, 220, 150, true, false);
 
-            Assert.IsTrue(cocina1.Equals(cocina2));
+            Assert.IsTrue(heladera1.Equals(heladera2));
            
         }
         [TestMethod]
-        public void Test_Equals_Cocina_Distintas()
+        public void Test_Equals_Licuadoras_Distintas()
         {
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina2", 30.250, 400, 400, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
+            Licuadora licuadora1 = new Licuadora(0, "Licuadora", "Licuadora Philips", 9000, 220, 1.5, true, 5);
+            Licuadora licuadora2 = new Licuadora(0, "Licuadora" ,"Licuadora Philips", 9000, 220, 1.5, false, 15);
 
-            Assert.IsFalse(cocina1.Equals(cocina2));
+            Assert.IsFalse(licuadora1.Equals(licuadora2));
         }
 
         [TestMethod]
         public void Test_Operador_Igualdad_Atributos()
         {
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
+            Microondas microondas1 = new Microondas(0, "Microondas", "Microondas Samsung ", 20, 1, 15.7, false, true);
+            Microondas microondas2 = new Microondas(0, "Microondas", "Microondas Samsung ", 20, 1, 15.7, false, true);
 
-            Assert.IsTrue(cocina1 == cocina2);
+            Assert.IsTrue(microondas1 == microondas2);
         }
 
         [TestMethod]
         public void Test_Operador_Desigualdad_Atributos()
         {
-            Cocina cocina1 = new Cocina("Cocina1", 10.500, 220, 150, EtipoDeUso.Doméstico, EtipoDeConexion.Eléctrico);
-            Cocina cocina2 = new Cocina("Cocina2", 30.250, 400, 400, EtipoDeUso.Industrial, EtipoDeConexion.Gas);
+            Microondas microondas1 = new Microondas(0, "Microondas", "Microondas Samsung ", 20, 1, 15.7, true, true);
+            Microondas microondas2 = new Microondas(0, "Microondas", "Microondas LG ", 20, 1, 15.7, false, true);
 
-            Assert.IsTrue(cocina1 != cocina2);
+            Assert.IsTrue(microondas1 != microondas2);
         }
 
 
