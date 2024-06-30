@@ -29,6 +29,11 @@ namespace Entidades
         // Evento que se dispara cuando esta repetido
         public event EventHandler EstaEnDeposito;
 
+        // Delegados y eventos para FrmElectroCRUD
+        public delegate void ElectrodomesticoEventHandler(Electrodomestico electrodomestico);
+        public event ElectrodomesticoEventHandler ElectrodomesticoAgregado;
+        public event ElectrodomesticoEventHandler ElectrodomesticoEliminado;
+
         /// <summary>
         /// Sobrecarga de operador de adicion verificando a través de la igualdad si está incluido o no.
         /// </summary>
@@ -58,6 +63,7 @@ namespace Entidades
             if (!esta)
             {
                 deposito.electrodomesticos.Add(electrodomestico);
+                deposito.ElectrodomesticoAgregado?.Invoke(electrodomestico);
             }
 
             return deposito;
@@ -76,6 +82,7 @@ namespace Entidades
                 if (item == electrodomestico)
                 {
                     deposito.electrodomesticos.Remove(electrodomestico);
+                    deposito.ElectrodomesticoEliminado?.Invoke(electrodomestico);
                     break;
                 }
             }

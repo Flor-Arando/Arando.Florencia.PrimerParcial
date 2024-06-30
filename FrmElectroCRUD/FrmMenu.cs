@@ -12,6 +12,7 @@ using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static System.ComponentModel.Design.ObjectSelectorEditor;
+using static System.Windows.Forms.VisualStyles.VisualStyleElement;
 
 
 namespace FrmElectroCRUD
@@ -60,17 +61,29 @@ namespace FrmElectroCRUD
             }
 
             CargarVisorFijo();
+
+            // Suscribirse a los eventos
+            this.deposito.ElectrodomesticoAgregado += (electrodomestico) =>
+            {
+                MessageBox.Show($"Se ha agregado: {electrodomestico.Nombre}", "Agregar Electrodoméstico");
+            };
+
+            this.deposito.ElectrodomesticoEliminado += (electrodomestico) =>
+            {
+                MessageBox.Show($"Se ha eliminado: {electrodomestico.Nombre}", "Eliminar Electrodoméstico");
+            };
         }
 
+        // Manejador del evento EstaEnDeposito
         private void Deposito_EstaEnDeposito(object? sender, EventArgs e)
         {
             MessageBox.Show("¡Campos con valores repetidos!", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
         }
 
         // Manejador del evento CapacidadSuperada
-        private void Deposito_CapacidadSuperada(object sender, EventArgs e)
+        private void Deposito_CapacidadSuperada(object? sender, EventArgs e)
         {           
-           MessageBox.Show("¡Superaste la Capacidad del depósito ! Último agregado.", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
+           MessageBox.Show("Último agregado. ¡Capacidad del depósito superada!", "Advertencia", MessageBoxButtons.OK, MessageBoxIcon.Warning);
         }
 
         public void CargarVisorFijo()
@@ -78,18 +91,17 @@ namespace FrmElectroCRUD
             List<string> electrodomesticos = new List<string>
             {
             "Cocina",
-            "Horno",
-            "Heladera sin freezer",
-            "Heladera con Freezer",
+            "Horno",           
             "Licuadora",
             "Microondas",
-            "Tostadora"
+            "Tostadora",
+            "Heladera sin freezer",
+            "Heladera con Freezer"
             };
 
             foreach (string electrodomestico in electrodomesticos)
             {
-                listBox1.Items.Add(electrodomestico);
-                
+                listBox1.Items.Add(electrodomestico);               
             }
         }
 
@@ -120,7 +132,7 @@ namespace FrmElectroCRUD
                 if (this.deposito.electrodomesticos.Count <= deposito.capacidad)
                 {
                     this.deposito += electrodomestico;
-                    accederDatos.CrearDato(electrodomestico);
+                    accederDatos.CrearDato(electrodomestico);                   
                 }
             }
         }
