@@ -21,7 +21,7 @@ namespace Entidades
             }
             catch (Exception ex)
             {
-                throw new Excepciones("Error al serializar la lista de electrodomésticos en archivo XML.", ex);
+                throw new Excepciones($"Error al serializar la lista de electrodomésticos en archivo XML. {ex.Message}");
             }          
         }
 
@@ -37,7 +37,7 @@ namespace Entidades
             }
             catch (Exception ex)
             {
-                throw new Excepciones("Error al deserializar la lista de electrodomésticos desde el archivo XML.", ex);
+                throw new Excepciones($"Error al deserializar la lista de electrodomésticos desde el archivo XML. {ex.Message}");
             }           
         }
     }

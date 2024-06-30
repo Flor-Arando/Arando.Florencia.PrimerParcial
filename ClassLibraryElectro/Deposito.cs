@@ -2,6 +2,7 @@
 using Entidades;
 using System;
 using System.Collections.Generic;
+using System.Diagnostics;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
@@ -22,6 +23,12 @@ namespace Entidades
             this.capacidad = capacidad;
         }
 
+        // Evento que se dispara cuando se supera la capacidad
+        public event EventHandler CapacidadSuperada;
+
+        // Evento que se dispara cuando esta repetido
+        public event EventHandler EstaEnDeposito;
+
         /// <summary>
         /// Sobrecarga de operador de adicion verificando a través de la igualdad si está incluido o no.
         /// </summary>
@@ -30,22 +37,25 @@ namespace Entidades
         /// <returns></returns>
         public static Deposito operator +(Deposito deposito, Electrodomestico electrodomestico)
         {
-            bool esta = false;        
+            bool esta = false;
 
-            if (deposito.electrodomesticos.Count == deposito.capacidad)
-            {                
+            if (deposito.electrodomesticos.Count >= deposito.capacidad)
+            {
+                // Disparar el evento CapacidadSuperada
+                deposito.CapacidadSuperada?.Invoke(deposito, EventArgs.Empty);
+
                 return deposito;
             }
-            
+
             foreach (Electrodomestico item in deposito.electrodomesticos)
-            {                  
+            {
                 if (item == electrodomestico)
                 {
-                    esta = true;                    
-                    break;                        
+                    esta = true;
+                    break;
                 }
-            }           
-            if(!esta)
+            }
+            if (!esta)
             {
                 deposito.electrodomesticos.Add(electrodomestico);
             }
@@ -72,12 +82,12 @@ namespace Entidades
 
             return deposito;
         }
-        
+
         public string Mostrar()
         {
             StringBuilder sb = new StringBuilder();
 
-            sb.AppendLine("Cantidad de productos: " + this.electrodomesticos.Count);        
+            sb.AppendLine("Cantidad de productos: " + this.electrodomesticos.Count);
 
             foreach (Electrodomestico item in this.electrodomesticos)
             {
@@ -94,19 +104,21 @@ namespace Entidades
         public List<Electrodomestico> OrdenarPorPrecio(bool ascendente)
         {
             List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
-            if(ascendente)
+            if (ascendente)
             {
                 this.electrodomesticos.Sort((x, y) => x.Precio.CompareTo(y.Precio));
+
             }
             else
             {
                 this.electrodomesticos.Sort((x, y) => y.Precio.CompareTo(x.Precio));
             }
-            
+
             foreach (Electrodomestico objeto in this.electrodomesticos)
             {
                 listaOrdenada.Add(objeto);
             }
+            Debug.WriteLine(listaOrdenada);
             return listaOrdenada;
         }
 
@@ -118,22 +130,40 @@ namespace Entidades
 
         public List<Electrodomestico> OrdenarPorNombre(bool ascendente)
         {
+            /*
             List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
+
             if (ascendente)
             {
-                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));               
+                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
+                Debug.WriteLine($" vengo de true: {this.electrodomesticos}");
             }
             else
             {
                 this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
             }
-            foreach (Electrodomestico e in this.electrodomesticos)
+
+            foreach (Electrodomestico e in electrodomesticos)
             {
                 listaOrdenada.Add(e);
             }
+            Debug.WriteLine($" vengo de entidadessss: { listaOrdenada}");
+            return listaOrdenada;*/
+            if (ascendente)
+            {
+                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
+                Debug.WriteLine($" vengo de true: {this.electrodomesticos}");
+            }
+            else
+            {
+                this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
+                Debug.WriteLine($" vengo de false: {this.electrodomesticos}");
+            }
 
-            return listaOrdenada;
-        }
+            return (this.electrodomesticos);
+        
+    
+    }
 
         
         public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
@@ -143,6 +173,9 @@ namespace Entidades
             {
                 if (e == electrodomestico)
                 {
+                    // Disparar el evento EstaEnDeposito
+                    deposito.EstaEnDeposito?.Invoke(deposito, EventArgs.Empty);
+
                     esta = true; 
                     break;
                 }          

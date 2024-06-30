@@ -287,7 +287,7 @@ namespace Entidades
 
             try
             {
-                string sql = "DELETE FROM Electrodomestico3 WHERE id = @Id";
+                string sql = "DELETE FROM Electrodomestico7 WHERE id = @Id";
                 using (SqlCommand comando = new SqlCommand(sql))
                 {
                     comando.Parameters.AddWithValue("@Id", electro.Id);
