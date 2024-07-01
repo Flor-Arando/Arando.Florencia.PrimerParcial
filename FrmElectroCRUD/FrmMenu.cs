@@ -9,6 +9,7 @@ using System.Drawing;
 using System.Linq;
 using System.Runtime.CompilerServices;
 using System.Text;
+using System.Threading;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 using static System.ComponentModel.Design.ObjectSelectorEditor;
@@ -28,6 +29,9 @@ namespace FrmElectroCRUD
         }
 
         public AccederDatos accederDatos { get; set; }
+
+        private CancellationTokenSource cancellationTokenSource;
+
         public FrmMenu()
         {
             InitializeComponent();
@@ -37,7 +41,12 @@ namespace FrmElectroCRUD
         {           
             this.toolStripLabel1.Text = NombreUsuario;
             this.toolStripLabel2.Text = DateTime.Now.ToString("dd/MM/yyyy");
-            this.deposito = new Deposito(2); // lo agregue para que lleguen a ser iguales a los cargados ya que arranca en 0 el anterior
+
+            //prog.multihilo:
+            IniciarReloj();
+            this.lblHora.Text = "00:00:00";
+
+            this.deposito = new Deposito(2);
 
             // Suscribirse al evento de CapacidadSuperada
             this.deposito.CapacidadSuperada += Deposito_CapacidadSuperada;
@@ -72,6 +81,8 @@ namespace FrmElectroCRUD
             {
                 MessageBox.Show($"Se ha eliminado: {electrodomestico.Nombre}", "Eliminar Electrodoméstico");
             };
+
+            
         }
 
         // Manejador del evento EstaEnDeposito
@@ -593,9 +604,12 @@ namespace FrmElectroCRUD
         /// <param name="e"></param>
         private void FrmMenu_FormClosing(object sender, FormClosingEventArgs e)
         {
-            DialogResult result = MessageBox.Show("¿Desea salir?", "Aviso", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
-
-            if (result == DialogResult.No)
+            DialogResult result = MessageBox.Show("¿Desea salir?", "Confirmar salida", MessageBoxButtons.YesNo, MessageBoxIcon.Question);
+            if (result == DialogResult.Yes)
+            {
+                cancellationTokenSource.Cancel(); // se cancela la tarea del reloj.
+            }
+            else
             {
                 e.Cancel = true;
             }
@@ -645,6 +659,36 @@ namespace FrmElectroCRUD
            // Debug.WriteLine($"desde forms: {this.deposito.OrdenarPorNombre(false)}");
              this.deposito.OrdenarPorNombre(false);
 
+        }
+
+        private void IniciarReloj()
+        {
+            cancellationTokenSource = new CancellationTokenSource();
+            CancellationToken token = cancellationTokenSource.Token;
+
+            Task.Run(() =>
+            {
+                while (!token.IsCancellationRequested)
+                {
+                    ActualizarReloj();
+                    Thread.Sleep(1000); // Espera 1 segundo antes de actualizar nuevamente
+                }
+            }, token);
+        }
+
+        private void ActualizarReloj()
+        {
+            if (lblHora.InvokeRequired)
+            {
+                lblHora.Invoke(new Action(() =>
+                {
+                    lblHora.Text = DateTime.Now.ToString("HH:mm:ss");
+                }));
+            }
+            else
+            {
+                lblHora.Text = DateTime.Now.ToString("HH:mm:ss");
+            }
         }
     }
 

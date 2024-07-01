@@ -61,6 +61,7 @@
             label2 = new Label();
             label3 = new Label();
             lblcantMax = new Label();
+            lblHora = new Label();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
             SuspendLayout();
@@ -331,12 +332,23 @@
             lblcantMax.TabIndex = 15;
             lblcantMax.Text = "cantMax";
             // 
+            // lblHora
+            // 
+            lblHora.AutoSize = true;
+            lblHora.Font = new Font("Comic Sans MS", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
+            lblHora.Location = new Point(615, 51);
+            lblHora.Name = "lblHora";
+            lblHora.Size = new Size(49, 20);
+            lblHora.TabIndex = 16;
+            lblHora.Text = "label1";
+            // 
             // FrmMenu
             // 
             AutoScaleDimensions = new SizeF(7F, 14F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(785, 477);
+            Controls.Add(lblHora);
             Controls.Add(lblcantMax);
             Controls.Add(label3);
             Controls.Add(label2);
@@ -402,5 +414,6 @@
         private Label label2;
         private Label label3;
         private Label lblcantMax;
+        private Label lblHora;
     }
 }
