@@ -336,7 +336,7 @@
             // 
             lblHora.AutoSize = true;
             lblHora.Font = new Font("Comic Sans MS", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
-            lblHora.Location = new Point(615, 51);
+            lblHora.Location = new Point(703, 448);
             lblHora.Name = "lblHora";
             lblHora.Size = new Size(49, 20);
             lblHora.TabIndex = 16;

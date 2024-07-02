@@ -9,6 +9,9 @@ using System.Threading.Tasks;
 
 namespace Entidades
 {
+    /// <summary>
+    /// Clase contenedora llamada Deposito.
+    /// </summary>
     public class Deposito
     {
         public List<Electrodomestico> electrodomesticos { get; set; }
@@ -23,13 +26,17 @@ namespace Entidades
             this.capacidad = capacidad;
         }
 
-        // Evento que se dispara cuando se supera la capacidad
+        /// <summary>
+        /// Evento que se dispara cuando se supera la capacidad
+        /// </summary>
         public event EventHandler CapacidadSuperada;
 
-        // Evento que se dispara cuando esta repetido
+        /// <summary>
+        /// Evento que se dispara cuando esta repetido
+        /// </summary>
         public event EventHandler EstaEnDeposito;
 
-        // Delegados y eventos para FrmElectroCRUD
+        // Implementación sobre Delegados y eventos para FrmElectroCRUD
         public delegate void ElectrodomesticoEventHandler(Electrodomestico electrodomestico);
         public event ElectrodomesticoEventHandler ElectrodomesticoAgregado;
         public event ElectrodomesticoEventHandler ElectrodomesticoEliminado;
@@ -88,19 +95,6 @@ namespace Entidades
             }
 
             return deposito;
-        }
-
-        public string Mostrar()
-        {
-            StringBuilder sb = new StringBuilder();
-
-            sb.AppendLine("Cantidad de productos: " + this.electrodomesticos.Count);
-
-            foreach (Electrodomestico item in this.electrodomesticos)
-            {
-                sb.AppendLine(item.ToString());
-            }
-            return sb.ToString();
         }
 
         /// <summary>
@@ -168,11 +162,16 @@ namespace Entidades
             }
 
             return (this.electrodomesticos);
-        
+        }
     
-    }
-
+    
         
+        /// <summary>
+        /// Sobrecarga de operador de igualdad.
+        /// </summary>
+        /// <param name="deposito">Objeto de tipo deposito.</param>
+        /// <param name="electrodomestico">Objeto de tipo electrodoméstico.</param>
+        /// <returns>True si el electrodomestico se encuentra en el deposito de lo contrario false.</returns>
         public static bool operator ==(Deposito deposito, Electrodomestico electrodomestico)
         {
             bool esta = false;
@@ -190,9 +189,16 @@ namespace Entidades
             return esta;
         }
 
+        /// <summary>
+        /// Sobrecarga de operador de desigualdad.
+        /// </summary>
+        /// <param name="deposito">Objeto de tipo deposito.</param>
+        /// <param name="electrodomestico">Objeto de tipo electrodoméstico.</param>
+        /// <returns>True si el electrodomestico no se encuentra en el deposito de lo contrario false.</returns>
         public static bool operator !=(Deposito deposito, Electrodomestico electrodomestico)
         {
              return !(deposito == electrodomestico);
         }
     }
 }
+

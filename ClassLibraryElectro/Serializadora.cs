@@ -7,7 +7,11 @@ using System.Xml.Serialization;
 
 namespace Entidades
 {
-    public class Serializadora<T> : ISerializar<T> where T : class
+    /// <summary>
+    /// Clase generica serializadora con restricciones para archivos xml.
+    /// </summary>
+    /// <typeparam name="T"></typeparam>
+    public class Serializadora<T> : ISerializa<T> where T : class
     {
         public void Serializar(string filePath, T obj)
         {

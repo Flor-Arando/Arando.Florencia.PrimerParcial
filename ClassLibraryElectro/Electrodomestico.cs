@@ -19,7 +19,7 @@ namespace Entidades
     [XmlInclude(typeof(Heladera))]
     [XmlInclude(typeof(Licuadora))]
 
-    public abstract class Electrodomestico : IElectrodomestico // id = 0
+    public abstract class Electrodomestico : IElectrodomestico
     {   
         private int id;
         private string tipo;
@@ -116,12 +116,12 @@ namespace Entidades
         public override string ToString()
         {
             StringBuilder sb = new StringBuilder();
-
-            sb.AppendLine($"Tipo de electrodoméstico: {this.Tipo}");
+            
             sb.AppendLine($"Nombre: {this.nombre}");
             sb.AppendLine($"Precio: {this.precio} $");
             sb.AppendLine($"Potencia: {this.potencia} Watts.");
             sb.AppendLine($"Capacidad: {this.capacidad} Litros.");
+            sb.AppendLine($"Tipo de electrodoméstico: {this.Tipo}");
 
             return sb.ToString();           
         }

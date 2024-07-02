@@ -49,7 +49,7 @@ namespace Entidades
             return estado;
         }
       
-        public bool CrearDato(Electrodomestico electro) // no le paso id porq sino no me lo toma en la tabla aunque no deba ir en insert
+        public bool CrearDato(Electrodomestico electro)
         {
             bool estado = true;
             string sql;
@@ -165,7 +165,7 @@ namespace Entidades
         }
 
 
-        public bool ActualizarDato(Electrodomestico electro, int id) //ok 
+        public bool ActualizarDato(Electrodomestico electro, int id)
         {   
             electro.Id = id;
             bool estado = true;
@@ -319,9 +319,8 @@ namespace Entidades
             List<Electrodomestico> lista = new List<Electrodomestico>();
 
             try
-            {
-                string sql = "SELECT id, tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, fabricaHielo, noFrost, temporizador, termostato, tienePulsador, cantVelocidades, pantallaTactil, grillElectrico, tieneRanuras, nivelDeTostado FROM Electrodomestico7";
-
+            {               
+                string sql = "SELECT * FROM Electrodomestico7";
                 using (SqlCommand comando = new SqlCommand(sql, this.conexion))
                 {
                     this.conexion.Open();
@@ -329,19 +328,25 @@ namespace Entidades
                     {
                         while (lector.Read())
                         {
+                            int id = Convert.ToInt32(lector["id"]);
                             string tipo = lector["tipo"].ToString();
+                            string nombre = lector["nombre"].ToString();
+                            double precio = Convert.ToDouble(lector["precio"]);
+                            int potencia = Convert.ToInt32(lector["potencia"]);
+                            double capacidad = Convert.ToDouble(lector["capacidad"]);
                             Electrodomestico electrodomestico = null;
+
 
                             switch (tipo)
                             {
                                 case "Horno":
                                     electrodomestico = new Horno(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["tipoDeUso"] != DBNull.Value ? (EtipoDeUso)Enum.Parse(typeof(EtipoDeUso), lector["tipoDeUso"].ToString()) : default(EtipoDeUso),
                                         lector["tipoDeConexion"] != DBNull.Value ? (EtipoDeConexion)Enum.Parse(typeof(EtipoDeConexion), lector["tipoDeConexion"].ToString()) : default(EtipoDeConexion),
                                         lector["temporizador"] != DBNull.Value ? Convert.ToBoolean(lector["temporizador"]) : false,
@@ -351,12 +356,12 @@ namespace Entidades
 
                                 case "HeladeraConFreezer":
                                     electrodomestico = new HeladeraConFreezer(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["dispenserDeAgua"] != DBNull.Value ? Convert.ToBoolean(lector["dispenserDeAgua"]) : false,
                                         lector["luzInterior"] != DBNull.Value ? Convert.ToBoolean(lector["luzInterior"]) : false,
                                         lector["fabricaHielo"] != DBNull.Value ? Convert.ToBoolean(lector["fabricaHielo"]) : false,
@@ -366,12 +371,12 @@ namespace Entidades
 
                                 case "Licuadora":
                                     electrodomestico = new Licuadora(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["tienePulsador"] != DBNull.Value ? Convert.ToBoolean(lector["tienePulsador"]) : false,
                                         lector["cantVelocidades"] != DBNull.Value ? Convert.ToInt32(lector["cantVelocidades"]) : 0
                                     );
@@ -379,12 +384,12 @@ namespace Entidades
 
                                 case "Cocina":
                                     electrodomestico = new Cocina(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["tipoDeUso"] != DBNull.Value ? (EtipoDeUso)Enum.Parse(typeof(EtipoDeUso), lector["tipoDeUso"].ToString()) : default(EtipoDeUso),
                                         lector["tipoDeConexion"] != DBNull.Value ? (EtipoDeConexion)Enum.Parse(typeof(EtipoDeConexion), lector["tipoDeConexion"].ToString()) : default(EtipoDeConexion)
 
@@ -394,12 +399,12 @@ namespace Entidades
 
                                 case "Microondas":
                                     electrodomestico = new Microondas(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["pantallaTactil"] != DBNull.Value ? Convert.ToBoolean(lector["pantallaTactil"]) : false,
                                         lector["grillElectrico"] != DBNull.Value ? Convert.ToBoolean(lector["grillElectrico"]) : false
                                     );
@@ -408,12 +413,12 @@ namespace Entidades
 
                                 case "Tostadora":
                                     electrodomestico = new Tostadora(
-                                        lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["tieneRanuras"] != DBNull.Value ? Convert.ToBoolean(lector["tieneRanuras"]) : false,
                                         lector["nivelDeTostado"] != DBNull.Value ? Convert.ToInt32(lector["nivelDeTostado"]) : 0
                                     ); ;
@@ -422,19 +427,18 @@ namespace Entidades
 
                                 case "Heladera":
                                     electrodomestico = new Heladera(
-                                       lector["id"] != DBNull.Value ? Convert.ToInt32(lector["id"]) : 0,
-                                        lector["tipo"].ToString(),
-                                        lector["nombre"] != DBNull.Value ? Convert.ToString(lector["nombre"]) : string.Empty,
-                                        lector["precio"] != DBNull.Value ? Convert.ToDouble(lector["precio"]) : 0.0,
-                                        lector["potencia"] != DBNull.Value ? Convert.ToInt32(lector["potencia"]) : 0,
-                                        lector["capacidad"] != DBNull.Value ? Convert.ToDouble(lector["capacidad"]) : 0.0,
+                                        id,
+                                        tipo,
+                                        nombre,
+                                        precio,
+                                        potencia,
+                                        capacidad,
                                         lector["dispenserDeAgua"] != DBNull.Value ? Convert.ToBoolean(lector["dispenserDeAgua"]) : false,
                                         lector["luzInterior"] != DBNull.Value ? Convert.ToBoolean(lector["luzInterior"]) : false
                                     );
 
                                     break;
-
-                                    
+                                   
                             }
 
                             if (electrodomestico != null)
