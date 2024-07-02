@@ -554,9 +554,10 @@ namespace FrmElectroCRUD
 
                     MessageBox.Show($"{this.openFileDialog1.FileName}");
 
+                    accederDatos.RefrescarDatos(); // para leer el archivo es necesario refrescar/limpiar el visor ya que la app funciona con la base de datos por default.
+
                     this.deposito.electrodomesticos = fileManager.DeserializarListaXML<Electrodomestico>();
-                    // para traer el archivo es necesario cargarlo a la lista deposito, además la app funciona con la base de datos.
-                    // si el ID del electro del archivo también esta en la base de datos, no se carga, sino existe ese ID lo agrega y muestra.
+                    
                     foreach (Electrodomestico item in this.deposito.electrodomesticos)
                     {
                         accederDatos.CrearDato(item);

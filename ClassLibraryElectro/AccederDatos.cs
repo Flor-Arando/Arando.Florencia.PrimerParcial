@@ -314,6 +314,31 @@ namespace Entidades
             return estado;
         }
 
+        public bool RefrescarDatos()
+        {
+            try
+            {
+                string sql = "DELETE FROM Electrodomestico7";
+                using (SqlCommand comando = new SqlCommand(sql, this.conexion))
+                {
+                    this.conexion.Open();
+                    comando.ExecuteNonQuery();
+                }
+                return true;
+            }
+            catch (Exception ex)
+            {
+                throw new Exception($"No se pudieron refrescar los datos del electrodoméstico: {ex.Message}");
+            }
+            finally
+            {
+                if (this.conexion.State == ConnectionState.Open)
+                {
+                    this.conexion.Close();
+                }
+            }
+        }
+
         public List<Electrodomestico> ObtenerTodosLosElectrodomesticos()
         {
             List<Electrodomestico> lista = new List<Electrodomestico>();
