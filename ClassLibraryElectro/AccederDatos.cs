@@ -51,35 +51,19 @@ namespace Entidades
       
         public bool CrearDato(Electrodomestico electro)
         {
-            bool estado = true;
-            string sql;
+            bool estado = true;           
             try
-            {
-                if(electro.Id == 0)
-                {
-
-                    sql = "INSERT INTO Electrodomestico7 (tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, " +
-                     "fabricaHielo, noFrost, temporizador, termostato, tienePulsador, cantVelocidades, pantallaTactil, grillElectrico, " +
-                     "tieneRanuras, nivelDeTostado) " +
-                     "VALUES (@Tipo, @Nombre, @Precio, @Potencia, @Capacidad, @TipoDeUso, @TipoDeConexion, @DispenserDeAgua, @LuzInterior, @FabricaHielo, " +
-                     "@NoFrost, @Temporizador, @Termostato, @TienePulsador, @CantVelocidades, @PantallaTactil, @GrillElectrico, @TieneRanuras, @NivelDeTostado)";
-                }
-                else
-                {
-                     sql = "SET IDENTITY_INSERT dbo.Electrodomestico7 ON; INSERT INTO Electrodomestico7 (id, tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, " +
-                     "fabricaHielo, noFrost, temporizador, termostato, tienePulsador, cantVelocidades, pantallaTactil, grillElectrico, " +
-                     "tieneRanuras, nivelDeTostado) " +
-                     "VALUES (@Id, @Tipo, @Nombre, @Precio, @Potencia, @Capacidad, @TipoDeUso, @TipoDeConexion, @DispenserDeAgua, @LuzInterior, @FabricaHielo, " +
-                     "@NoFrost, @Temporizador, @Termostato, @TienePulsador, @CantVelocidades, @PantallaTactil, @GrillElectrico, @TieneRanuras, @NivelDeTostado)";
-                   
-                }
-                
+            {               
+                string sql = "INSERT INTO Electrodomestico7 (tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, " +
+                    "fabricaHielo, noFrost, temporizador, termostato, tienePulsador, cantVelocidades, pantallaTactil, grillElectrico, " +
+                    "tieneRanuras, nivelDeTostado) " +
+                    "VALUES (@Tipo, @Nombre, @Precio, @Potencia, @Capacidad, @TipoDeUso, @TipoDeConexion, @DispenserDeAgua, @LuzInterior, @FabricaHielo, " +
+                    "@NoFrost, @Temporizador, @Termostato, @TienePulsador, @CantVelocidades, @PantallaTactil, @GrillElectrico, @TieneRanuras, @NivelDeTostado)";
+               
                 using (SqlCommand comando = new SqlCommand(sql))
                 {
-                    if (electro.Id > 0)
-                    {
-                        comando.Parameters.AddWithValue("@Id", electro.Id);
-                    }
+                    
+                    comando.Parameters.AddWithValue("@Id", electro.Id);
                     comando.Parameters.AddWithValue("@Tipo", electro.GetType().Name);
                     comando.Parameters.AddWithValue("@Nombre", electro.Nombre);
                     comando.Parameters.AddWithValue("@Precio", electro.Precio);
