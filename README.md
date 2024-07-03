@@ -56,7 +56,7 @@ Un administrador nota que un electrodoméstico tiene un error en su información
 
 ![Captura de pantalla 2024-07-03 022356](https://github.com/Flor-Arando/Arando.Florencia.PrimerParcial/assets/99928254/c8c5216f-02a9-4d7f-a2db-19ef82e1b62d)
 
-## Script sobre la base de datos: 
+## Script sobre la base de datos: descargado el proyecto de la rama segundaParte hay una carpeta llamada "elementos de la solución" abrir y seleccionar "ScriptSql.txt". También el script figura a continuacion:
 
 USE [master]
 GO
