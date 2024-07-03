@@ -17,7 +17,7 @@ namespace Entidades
 
         static AccederDatos()
         {
-            AccederDatos.cadenaConexion = Properties.Resources.miConexion;
+            AccederDatos.cadenaConexion = Properties.Resources.miConexion; // Data Source=DESKTOP-HESOEVP\SQLEXPRESS;Initial Catalog=electrodomesticos;Integrated Security=True;Encrypt=False          
         }
 
         public AccederDatos()
@@ -54,7 +54,7 @@ namespace Entidades
             bool estado = true;           
             try
             {               
-                string sql = "INSERT INTO Electrodomestico7 (tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, " +
+                string sql = "INSERT INTO Electrodomestico (tipo, nombre, precio, potencia, capacidad, tipoDeUso, tipoDeConexion, dispenserDeAgua, luzInterior, " +
                     "fabricaHielo, noFrost, temporizador, termostato, tienePulsador, cantVelocidades, pantallaTactil, grillElectrico, " +
                     "tieneRanuras, nivelDeTostado) " +
                     "VALUES (@Tipo, @Nombre, @Precio, @Potencia, @Capacidad, @TipoDeUso, @TipoDeConexion, @DispenserDeAgua, @LuzInterior, @FabricaHielo, " +
@@ -155,7 +155,7 @@ namespace Entidades
             bool estado = true;
             try
             {
-                string sql = "UPDATE Electrodomestico7 SET " +
+                string sql = "UPDATE Electrodomestico SET " +
                      "tipo = @Tipo, " +
                      "nombre = @Nombre, " +
                      "precio = @Precio, " +
@@ -271,7 +271,7 @@ namespace Entidades
 
             try
             {
-                string sql = "DELETE FROM Electrodomestico7 WHERE id = @Id";
+                string sql = "DELETE FROM Electrodomestico WHERE id = @Id";
                 using (SqlCommand comando = new SqlCommand(sql))
                 {
                     comando.Parameters.AddWithValue("@Id", electro.Id);
@@ -302,7 +302,7 @@ namespace Entidades
         {
             try
             {
-                string sql = "DELETE FROM Electrodomestico7";
+                string sql = "DELETE FROM Electrodomestico";
                 using (SqlCommand comando = new SqlCommand(sql, this.conexion))
                 {
                     this.conexion.Open();
@@ -329,7 +329,7 @@ namespace Entidades
 
             try
             {               
-                string sql = "SELECT * FROM Electrodomestico7";
+                string sql = "SELECT * FROM Electrodomestico";
                 using (SqlCommand comando = new SqlCommand(sql, this.conexion))
                 {
                     this.conexion.Open();
@@ -490,8 +490,5 @@ namespace Entidades
                 }
             }
         }
-
-        
-
     }
 }

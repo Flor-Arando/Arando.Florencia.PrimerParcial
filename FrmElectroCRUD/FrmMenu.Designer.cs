@@ -245,7 +245,7 @@
             // lblCantidad
             // 
             lblCantidad.AutoSize = true;
-            lblCantidad.BackColor = SystemColors.Control;
+            lblCantidad.BackColor = SystemColors.GradientInactiveCaption;
             lblCantidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblCantidad.ForeColor = Color.Black;
             lblCantidad.Location = new Point(399, 72);
@@ -307,9 +307,9 @@
             label2.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             label2.Location = new Point(56, 72);
             label2.Name = "label2";
-            label2.Size = new Size(92, 23);
+            label2.Size = new Size(99, 23);
             label2.TabIndex = 13;
-            label2.Text = "Disponible:";
+            label2.Text = "Disponibles:";
             // 
             // label3
             // 
@@ -335,10 +335,10 @@
             // lblHora
             // 
             lblHora.AutoSize = true;
-            lblHora.Font = new Font("Comic Sans MS", 11.25F, FontStyle.Regular, GraphicsUnit.Point);
-            lblHora.Location = new Point(703, 448);
+            lblHora.Font = new Font("Comic Sans MS", 12F, FontStyle.Bold, GraphicsUnit.Point);
+            lblHora.Location = new Point(697, 436);
             lblHora.Name = "lblHora";
-            lblHora.Size = new Size(49, 20);
+            lblHora.Size = new Size(56, 23);
             lblHora.TabIndex = 16;
             lblHora.Text = "label1";
             // 
@@ -346,7 +346,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 14F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = SystemColors.ButtonFace;
+            BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(785, 477);
             Controls.Add(lblHora);
             Controls.Add(lblcantMax);

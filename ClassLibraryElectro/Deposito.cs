@@ -96,76 +96,7 @@ namespace Entidades
 
             return deposito;
         }
-
-        /// <summary>
-        /// Método que ordenada los precios de una lista de menor a mayor o viceversa.
-        /// </summary>
-        /// <param name="lista"></param>
-        /// <returns></returns>
-        public List<Electrodomestico> OrdenarPorPrecio(bool ascendente)
-        {
-            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
-            if (ascendente)
-            {
-                this.electrodomesticos.Sort((x, y) => x.Precio.CompareTo(y.Precio));
-
-            }
-            else
-            {
-                this.electrodomesticos.Sort((x, y) => y.Precio.CompareTo(x.Precio));
-            }
-
-            foreach (Electrodomestico objeto in this.electrodomesticos)
-            {
-                listaOrdenada.Add(objeto);
-            }
-            Debug.WriteLine(listaOrdenada);
-            return listaOrdenada;
-        }
-
-        /// <summary>
-        /// Método que ordenada los nombres de una lista por ordén alfabético de forma ascendente o descendente.
-        /// </summary>
-        /// <param name="lista"></param>
-        /// <returns></returns>
-
-        public List<Electrodomestico> OrdenarPorNombre(bool ascendente)
-        {
-            /*
-            List<Electrodomestico> listaOrdenada = new List<Electrodomestico>();
-
-            if (ascendente)
-            {
-                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
-                Debug.WriteLine($" vengo de true: {this.electrodomesticos}");
-            }
-            else
-            {
-                this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
-            }
-
-            foreach (Electrodomestico e in electrodomesticos)
-            {
-                listaOrdenada.Add(e);
-            }
-            Debug.WriteLine($" vengo de entidadessss: { listaOrdenada}");
-            return listaOrdenada;*/
-            if (ascendente)
-            {
-                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
-                Debug.WriteLine($" vengo de true: {this.electrodomesticos}");
-            }
-            else
-            {
-                this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
-                Debug.WriteLine($" vengo de false: {this.electrodomesticos}");
-            }
-
-            return (this.electrodomesticos);
-        }
-    
-    
-        
+              
         /// <summary>
         /// Sobrecarga de operador de igualdad.
         /// </summary>
@@ -198,6 +129,44 @@ namespace Entidades
         public static bool operator !=(Deposito deposito, Electrodomestico electrodomestico)
         {
              return !(deposito == electrodomestico);
+        }
+
+        /// <summary>
+        /// Método que ordenada los precios de una lista de menor a mayor o viceversa.
+        /// </summary>
+        /// <param name="lista"></param>
+        /// <returns></returns>
+        public List<Electrodomestico> OrdenarPorPrecio(bool ascendente)
+        {
+            if (ascendente)
+            {
+                this.electrodomesticos.Sort((x, y) => x.Precio.CompareTo(y.Precio));
+            }
+            else
+            {
+                this.electrodomesticos.Sort((x, y) => y.Precio.CompareTo(x.Precio));
+            }
+
+            return this.electrodomesticos;
+        }
+
+        /// <summary>
+        /// Método que ordenada los nombres de una lista por ordén alfabético de forma ascendente o descendente.
+        /// </summary>
+        /// <param name="lista"></param>
+        /// <returns></returns>
+        public List<Electrodomestico> OrdenarPorNombre(bool ascendente)
+        {
+            if (ascendente)
+            {
+                this.electrodomesticos.Sort((x, y) => x.Nombre.CompareTo(y.Nombre));
+            }
+            else
+            {
+                this.electrodomesticos.Sort((x, y) => y.Nombre.CompareTo(x.Nombre));
+            }
+
+            return this.electrodomesticos;
         }
     }
 }
