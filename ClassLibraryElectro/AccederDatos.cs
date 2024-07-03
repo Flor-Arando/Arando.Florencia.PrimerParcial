@@ -471,24 +471,6 @@ namespace Entidades
             }
 
             return lista;
-        }
-
-
-        public void ImprimirElectrodomesticos() // prueba para verificar la consulta select nada más.
-        {
-            List<Electrodomestico> listaElectrodomesticos = ObtenerTodosLosElectrodomesticos();
-
-            if (listaElectrodomesticos.Count == 0)
-            {
-                Console.WriteLine("No se encontraron electrodomésticos LISTA VACÍA.");
-            }
-            else
-            {
-                foreach (var electro in listaElectrodomesticos)
-                {
-                    Console.WriteLine(electro.ToString());
-                }
-            }
-        }
+        }     
     }
 }
