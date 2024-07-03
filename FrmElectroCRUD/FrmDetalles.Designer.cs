@@ -37,8 +37,8 @@
             // lblNombreElectro
             // 
             lblNombreElectro.AutoSize = true;
-            lblNombreElectro.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            lblNombreElectro.Location = new Point(284, 50);
+            lblNombreElectro.Font = new Font("Comic Sans MS", 12F, FontStyle.Underline, GraphicsUnit.Point);
+            lblNombreElectro.Location = new Point(261, 50);
             lblNombreElectro.Name = "lblNombreElectro";
             lblNombreElectro.Size = new Size(63, 23);
             lblNombreElectro.TabIndex = 1;
@@ -56,29 +56,31 @@
             // 
             // btnVolver
             // 
+            btnVolver.BackColor = SystemColors.ButtonShadow;
             btnVolver.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnVolver.Location = new Point(262, 485);
             btnVolver.Name = "btnVolver";
             btnVolver.Size = new Size(141, 30);
             btnVolver.TabIndex = 6;
             btnVolver.Text = "Volver a Menú";
-            btnVolver.UseVisualStyleBackColor = true;
+            btnVolver.UseVisualStyleBackColor = false;
             btnVolver.Click += btnVolver_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            label1.Location = new Point(248, 18);
+            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Underline, GraphicsUnit.Point);
+            label1.Location = new Point(110, 50);
             label1.Name = "label1";
-            label1.Size = new Size(155, 23);
+            label1.Size = new Size(150, 23);
             label1.TabIndex = 7;
-            label1.Text = "Información sobre: ";
+            label1.Text = "Información sobre:";
             // 
             // FrmDetalles
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(688, 557);
             Controls.Add(label1);
             Controls.Add(btnVolver);

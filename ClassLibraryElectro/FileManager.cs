@@ -92,10 +92,10 @@ namespace Entidades
         /// <returns>información con los datos del usario en el hoario actual.</returns>
         public string Log(string apellido, string nombre, int legajo, string correo, string perfil)
         {           
-            string logFilePath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "usuariosE.log.txt");
+            string rutaArchivo = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "usuariosE.log.txt");
             string info = $"{DateTime.Now:yyyy-MM-dd HH:mm:ss} - {apellido} - {nombre} - {legajo} - {correo} - {perfil}";
           
-            File.AppendAllText(logFilePath, info + Environment.NewLine); // Escribe el mensaje de log en el archivo
+            File.AppendAllText(rutaArchivo, info + Environment.NewLine); // Escribe el mensaje de log en el archivo
 
             return info;
         }

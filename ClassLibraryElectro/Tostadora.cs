@@ -57,7 +57,7 @@ namespace Entidades
 
         public override string Descripcion()
         {
-            return "Descripción: Tostadora fácil de limpiar ya que viene con bandeja de migas y posee levantamiento de pan automático para retirar el pan de forma rápida y sencilla.\n";
+            return "Descripción: Tostadora fácil de limpiar con bandeja de migas incluida y levantamiento de pan automático para retirar el pan de forma rápida y sencilla.\n";
         }
 
         // Sobrecarga del operador ==

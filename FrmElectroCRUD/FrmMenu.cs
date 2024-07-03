@@ -55,7 +55,6 @@ namespace FrmElectroCRUD
             // Suscribirse al evento de EstaEnDeposito
             this.deposito.EstaEnDeposito += Deposito_EstaEnDeposito;
 
-            this.lblcantMax.Text = this.deposito.capacidad.ToString();
             this.accederDatos = new AccederDatos();
             Actualizar();
          
@@ -397,22 +396,13 @@ namespace FrmElectroCRUD
         /// </summary>
         public void Actualizar()
         {
-            /*
-            foreach (Electrodomestico item in this.deposito.electrodomesticos)
-            {
-                this.listBox2.Items.Add($"{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");
-            }*/
-
             this.listBox2.Items.Clear();
             this.deposito.electrodomesticos = accederDatos.ObtenerTodosLosElectrodomesticos();
 
-
             foreach (Electrodomestico item in this.deposito.electrodomesticos)
             {
-                this.listBox2.Items.Add($"id:{item.Id} -{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");                           
+                this.listBox2.Items.Add($"{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");                           
             }
-
-            this.lblCantidad.Text = this.deposito.electrodomesticos.Count.ToString();
         }
 
         /// <summary>
@@ -598,7 +588,7 @@ namespace FrmElectroCRUD
 
             foreach (Electrodomestico item in this.deposito.electrodomesticos)
             {
-                this.listBox2.Items.Add($"id: {item.Id} -{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");
+                this.listBox2.Items.Add($"{item.Nombre} - {item.Precio} $ - {item.Potencia} Watts - {item.Capacidad}Lts");
             }
         }
     }

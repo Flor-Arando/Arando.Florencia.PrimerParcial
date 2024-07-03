@@ -58,9 +58,9 @@
             lblNombre.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             lblNombre.Location = new Point(51, 31);
             lblNombre.Name = "lblNombre";
-            lblNombre.Size = new Size(135, 23);
+            lblNombre.Size = new Size(162, 23);
             lblNombre.TabIndex = 2;
-            lblNombre.Text = "Nombre/Modelo:\r\n";
+            lblNombre.Text = "Nombre y/o Modelo:\r\n";
             // 
             // txtNombre
             // 
@@ -140,6 +140,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(688, 557);
             Controls.Add(btnCancelar);
             Controls.Add(lblCapacidad);

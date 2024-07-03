@@ -45,19 +45,20 @@
             // 
             // btnVolver
             // 
+            btnVolver.BackColor = Color.Silver;
             btnVolver.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnVolver.Location = new Point(268, 466);
             btnVolver.Name = "btnVolver";
             btnVolver.Size = new Size(131, 40);
             btnVolver.TabIndex = 1;
             btnVolver.Text = "Volver a Menú";
-            btnVolver.UseVisualStyleBackColor = true;
+            btnVolver.UseVisualStyleBackColor = false;
             btnVolver.Click += btnVolver_Click;
             // 
             // label1
             // 
             label1.AutoSize = true;
-            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
+            label1.Font = new Font("Comic Sans MS", 12F, FontStyle.Underline, GraphicsUnit.Point);
             label1.Location = new Point(225, 42);
             label1.Name = "label1";
             label1.Size = new Size(259, 23);
@@ -68,6 +69,7 @@
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
+            BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(688, 557);
             Controls.Add(label1);
             Controls.Add(btnVolver);

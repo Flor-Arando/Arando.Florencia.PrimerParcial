@@ -15,7 +15,7 @@ namespace FrmElectroCRUD
         public FrmLog()
         {
             InitializeComponent();
-            LoadLog();
+            CargarLog();
         }
 
         private void btnVolver_Click(object sender, EventArgs e)
@@ -24,11 +24,11 @@ namespace FrmElectroCRUD
         }
 
         /// <summary>
-        /// Muestra el visualizador de archivo usaurios.log
+        /// Muestra en el visor el log de usaurios
         /// </summary>
-        private void LoadLog()
+        private void CargarLog()
         {
-            string logPath = Path.Combine(Environment.GetFolderPath(Environment.SpecialFolder.MyDocuments), "usuarios.log.txt");
+            string logPath = Path.Combine(AppDomain.CurrentDomain.BaseDirectory, "usuariosE.log.txt");
             if (File.Exists(logPath))
             {
                 string logContent = File.ReadAllText(logPath);

@@ -48,7 +48,6 @@
             detallesToolStripMenuItem = new ToolStripMenuItem();
             usuariosToolStripMenuItem = new ToolStripMenuItem();
             listBox2 = new ListBox();
-            lblCantidad = new Label();
             openFileDialog1 = new OpenFileDialog();
             saveFileDialog1 = new SaveFileDialog();
             toolTip1 = new ToolTip(components);
@@ -60,7 +59,6 @@
             toolStripLabel2 = new ToolStripLabel();
             label2 = new Label();
             label3 = new Label();
-            lblcantMax = new Label();
             lblHora = new Label();
             menuStrip1.SuspendLayout();
             toolStrip1.SuspendLayout();
@@ -242,18 +240,6 @@
             listBox2.Size = new Size(401, 264);
             listBox2.TabIndex = 7;
             // 
-            // lblCantidad
-            // 
-            lblCantidad.AutoSize = true;
-            lblCantidad.BackColor = SystemColors.GradientInactiveCaption;
-            lblCantidad.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            lblCantidad.ForeColor = Color.Black;
-            lblCantidad.Location = new Point(399, 72);
-            lblCantidad.Name = "lblCantidad";
-            lblCantidad.Size = new Size(41, 23);
-            lblCantidad.TabIndex = 8;
-            lblCantidad.Text = "cant";
-            // 
             // openFileDialog1
             // 
             openFileDialog1.FileName = "openFileDialog1";
@@ -321,17 +307,6 @@
             label3.TabIndex = 14;
             label3.Text = "Cargados:";
             // 
-            // lblcantMax
-            // 
-            lblcantMax.AutoSize = true;
-            lblcantMax.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
-            lblcantMax.ForeColor = Color.Black;
-            lblcantMax.Location = new Point(144, 72);
-            lblcantMax.Name = "lblcantMax";
-            lblcantMax.Size = new Size(73, 23);
-            lblcantMax.TabIndex = 15;
-            lblcantMax.Text = "cantMax";
-            // 
             // lblHora
             // 
             lblHora.AutoSize = true;
@@ -349,13 +324,11 @@
             BackColor = SystemColors.GradientInactiveCaption;
             ClientSize = new Size(785, 477);
             Controls.Add(lblHora);
-            Controls.Add(lblcantMax);
             Controls.Add(label3);
             Controls.Add(label2);
             Controls.Add(toolStrip1);
             Controls.Add(lblFecha);
             Controls.Add(lblNombreUusario);
-            Controls.Add(lblCantidad);
             Controls.Add(listBox2);
             Controls.Add(btnDetalle);
             Controls.Add(listBox1);
@@ -392,7 +365,6 @@
         private ToolStripMenuItem abrirToolStripMenuItem;
         private ToolStripMenuItem guardarToolStripMenuItem1;
         private ListBox listBox2; // cambiar
-        private Label lblCantidad;
         private ToolStripMenuItem verToolStripMenuItem;
         private ToolStripMenuItem nombreAZToolStripMenuItem;
         private ToolStripMenuItem menorPrecioToolStripMenuItem;
@@ -413,7 +385,6 @@
         private ToolStripMenuItem mayorToolStripMenuItem;
         private Label label2;
         private Label label3;
-        private Label lblcantMax;
         private Label lblHora;
     }
 }

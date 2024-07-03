@@ -117,7 +117,7 @@ namespace Entidades
         {
             StringBuilder sb = new StringBuilder();
             
-            sb.AppendLine($"Nombre: {this.nombre}");
+            sb.AppendLine($"Nombreo: {this.nombre}");
             sb.AppendLine($"Precio: {this.precio} $");
             sb.AppendLine($"Potencia: {this.potencia} Watts.");
             sb.AppendLine($"Capacidad: {this.capacidad} Litros.");

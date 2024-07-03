@@ -37,13 +37,13 @@
             // 
             // btnLogin
             // 
-            btnLogin.BackColor = SystemColors.ScrollBar;
+            btnLogin.BackColor = Color.DodgerBlue;
             btnLogin.Font = new Font("Comic Sans MS", 12F, FontStyle.Regular, GraphicsUnit.Point);
             btnLogin.Location = new Point(55, 333);
             btnLogin.Name = "btnLogin";
             btnLogin.Size = new Size(239, 30);
             btnLogin.TabIndex = 0;
-            btnLogin.Text = "LOGIN";
+            btnLogin.Text = "INICIAR SESIÓN";
             btnLogin.UseVisualStyleBackColor = false;
             btnLogin.Click += btnLogin_Click;
             // 
@@ -65,7 +65,6 @@
             textBoxPass.Name = "textBoxPass";
             textBoxPass.Size = new Size(239, 30);
             textBoxPass.TabIndex = 3;
-            textBoxPass.Text = "12345678";
             // 
             // labelPassword
             // 
@@ -85,13 +84,12 @@
             txtBoxCorreo.Name = "txtBoxCorreo";
             txtBoxCorreo.Size = new Size(239, 30);
             txtBoxCorreo.TabIndex = 5;
-            txtBoxCorreo.Text = "admin@admin.com";
             // 
             // FormEntry
             // 
             AutoScaleDimensions = new SizeF(7F, 15F);
             AutoScaleMode = AutoScaleMode.Font;
-            BackColor = Color.WhiteSmoke;
+            BackColor = SystemColors.ButtonFace;
             ClientSize = new Size(351, 419);
             Controls.Add(txtBoxCorreo);
             Controls.Add(labelPassword);
