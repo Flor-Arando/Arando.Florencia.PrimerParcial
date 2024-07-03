@@ -10,6 +10,7 @@ EndProject
 Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Elementos de la solución", "Elementos de la solución", "{747D24BA-F59B-42A0-97A1-F7D4E74D2DA7}"
 	ProjectSection(SolutionItems) = preProject
 		MOCK_DATA.json = MOCK_DATA.json
+		sql.txt = sql.txt
 	EndProjectSection
 EndProject
 Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TestUnitario", "TestElectrodomestico\TestUnitario.csproj", "{BF43452F-F945-4C65-8579-16F98F467400}"

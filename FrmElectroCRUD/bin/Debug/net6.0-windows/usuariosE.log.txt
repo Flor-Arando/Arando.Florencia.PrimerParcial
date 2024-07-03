@@ -7,3 +7,5 @@
 2024-07-03 00:28:02 - Jordan - Michael - 5 - admin@admin.com - administrador
 2024-07-03 00:39:49 - Robinson - Tilda - 4 - trobinson@super.com - supervisor
 2024-07-03 00:40:22 - Harris - Steve - 3 - sharris@maiden.com.uk - vendedor
+2024-07-03 02:41:21 - Jordan - Michael - 5 - admin@admin.com - administrador
+2024-07-03 03:06:02 - Jordan - Michael - 5 - admin@admin.com - administrador
