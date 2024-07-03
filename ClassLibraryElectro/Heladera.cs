@@ -36,6 +36,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe un parámetro menos (sin luzInterior).
         /// </summary>
+        ///  /// <param name="id">Identificador de la heladera</param>
+        /// <param name="tipo">Tipo heladera</param>
         /// <param name="nombre">Nombre de la heladera.</param>
         /// <param name="precio">Precio de la heladera.</param>
         /// <param name="potencia">Potencia de la heladera.</param>
@@ -49,6 +51,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe tantos parámetros como atributos tenga la clase.
         /// </summary>
+        /// <param name="id">Identificador de la heladera</param>
+        /// <param name="tipo">Tipo heladera</param>
         /// <param name="nombre">Nombre de la heladera.</param>
         /// <param name="precio">Precio de la heladera.</param>
         /// <param name="potencia">Potencia de la heladera.</param>
@@ -132,6 +136,7 @@ namespace Entidades
             return false;           
         }
 
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Automático: Encendido automático al conectarla a la electricidad.\n";

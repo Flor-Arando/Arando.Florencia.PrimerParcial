@@ -31,6 +31,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe un parámetro menos (sin noFrost).
         /// </summary>
+        /// <param name="id">Identificador de la heladera con freezer.</param>
+        /// <param name="tipo">Tipo heladera con freezero</param>
         /// <param name="nombre">Nombre de la heladera con freezer.</param>
         /// <param name="precio">Precio de la heladera con freezer.</param>
         /// <param name="potencia">Potencia de la heladera con freezer.</param>
@@ -48,6 +50,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe tantos parámetros como atributos tenga la clase.
         /// </summary>
+        /// <param name="id">Identificador de la heladera con freezer.</param>
+        /// <param name="tipo">Tipo heladera con freezero</param>
         /// <param name="nombre">Nombre de la heladera con freezer.</param>
         /// <param name="precio">Precio de la heladera con freezer.</param>
         /// <param name="potencia">Potencia de la heladera con freezer.</param>

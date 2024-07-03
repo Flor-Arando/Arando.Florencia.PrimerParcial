@@ -52,7 +52,6 @@ namespace Entidades
             return sb.ToString();
         }
 
-        // sobrecarga de metodo para calentamiento:
 
         // Método para calcular el tiempo de calentamiento basado en la cantidad de comida (en gramos)
         public double CalcularTiempoCalentamiento(int cantidadGramos)
@@ -63,7 +62,7 @@ namespace Entidades
             return Math.Round(resultadoEnMin, 2); // Tiempo de calentamiento básico
         }
 
-        // Sobrecarga del método para calcular el tiempo de calentamiento con tipo de comida
+        // Sobrecarga de método para calcular el tiempo de calentamiento con tipo de comida
         public double CalcularTiempoCalentamiento(int cantidadGramos, EtipoComida eTipoComida)
         {
             double factorTipoComida;
@@ -100,6 +99,7 @@ namespace Entidades
             return $"Descripción: Microondas de un diseño clásico. Viene con bandeja giratoria y ventana en la puerta para poder controlar las comidas.\n{DemoCalentamiento()}";
         }
 
+        // Demostración de los tiempos de calentamiento:
         public string DemoCalentamiento()
         {
             StringBuilder sb = new StringBuilder();
@@ -138,6 +138,7 @@ namespace Entidades
             return false;           
         }
 
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Electrónico: Botón pulsador para encender el microondas.\n";

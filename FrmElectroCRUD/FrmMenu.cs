@@ -44,11 +44,9 @@ namespace FrmElectroCRUD
 
             //prog.multihilo:
             IniciarReloj();
-
-
             this.lblHora.Text = "00:00:00";
 
-            this.deposito = new Deposito(3);
+            this.deposito = new Deposito(14);
 
             // Suscribirse al evento de CapacidadSuperada
             this.deposito.CapacidadSuperada += Deposito_CapacidadSuperada;
@@ -58,7 +56,6 @@ namespace FrmElectroCRUD
             this.accederDatos = new AccederDatos();
             Actualizar();
          
-
             if (rolUsuario == "supervisor")
             {
                 this.btnEliminar.Visible = false;
@@ -82,9 +79,7 @@ namespace FrmElectroCRUD
             this.deposito.ElectrodomesticoEliminado += (electrodomestico) =>
             {
                 MessageBox.Show($"Se ha eliminado: {electrodomestico.Nombre}", "Eliminar Electrodoméstico");
-            };
-
-            
+            };           
         }
 
         // Manejador del evento EstaEnDeposito
@@ -133,22 +128,9 @@ namespace FrmElectroCRUD
             this.deposito -= electrodomestico;
             accederDatos.EliminarDato(electrodomestico, electrodomestico.Id);           
         }
-
-        /*
-        public void VerificarModificacion(Electrodomestico electrodomestico)
-        {                       
-            if (this.deposito == electrodomestico)
-            {
-                MessageBox.Show(repetido);
-            }
-            else
-            {
-                this.deposito.electrodomesticos[this.listBox2.SelectedIndex] = electrodomestico;                              
-            }
-        }*/
-
+       
         /// <summary>
-        /// Ingresa objetos a la colección mediante la sobrecarga del operador de adición.
+        /// Ingresa objetos a la colección.
         /// </summary>
         /// <param name="sender"></param>
         /// <param name="e"></param>
@@ -448,7 +430,7 @@ namespace FrmElectroCRUD
 
                     MessageBox.Show($"{this.openFileDialog1.FileName}");
 
-                    accederDatos.RefrescarDatos(); // para leer el archivo es necesario refrescar/limpiar el visor ya que la app funciona con la base de datos por default.
+                    accederDatos.RefrescarDatos(); // se refresca el visor para leer el archivo y mostrarlo. También se carga en la base de datos.
 
                     this.deposito.electrodomesticos = fileManager.DeserializarListaXML<Electrodomestico>();
                     

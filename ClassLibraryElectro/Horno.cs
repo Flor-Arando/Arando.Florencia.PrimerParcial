@@ -22,9 +22,11 @@ namespace Entidades
             get { return this.termostato; }
             set { this.termostato = value; }
         }
+
+        // Constructor a elección: necesario que este vacío para serializar / deserializar XML.
         public Horno() { }
 
-        // Otra sobrecarga que reciba un parámetro menos (sin luzInterior).
+        // Constructor que recibe un parámetro menos (sin luzInterior).
         public Horno(int id, string tipo, string nombre, double precio, int potencia, double capacidad,
                     EtipoDeUso etipoDeUso, EtipoDeConexion etipoDeConexion, bool temporizador) : base(id, tipo, nombre, precio, potencia, capacidad, etipoDeUso, etipoDeConexion)
         {
@@ -86,7 +88,7 @@ namespace Entidades
 
             return false;
         }
-
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Manual/Electrónico: Botón giratorio o botón electrónico para encender el horno.\n";

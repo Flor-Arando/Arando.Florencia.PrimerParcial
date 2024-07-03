@@ -36,6 +36,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe un parámetro menos (sin conexión).
         /// </summary>
+        /// <param name="id">Identificador del electrodoméstico</param>
+        /// <param name="tipo">Tipo del electrodoméstico</param>
         /// <param name="nombre">Nombre del electrodoméstico Cocina.</param>
         /// <param name="precio">Precio del electrodoméstico Cocina.</param>
         /// <param name="potencia">Potencia del electrodoméstico Cocina.</param>
@@ -50,6 +52,8 @@ namespace Entidades
         /// <summary>
         /// Constructor que recibe tantos parámetros como atributos tenga la clase.
         /// </summary>
+        /// <param name="id">Identificador del electrodoméstico</param>
+        /// <param name="tipo">Tipo del electrodoméstico</param>
         /// <param name="nombre">Nombre del electrodoméstico Cocina.</param>
         /// <param name="precio">Precio del electrodoméstico Cocina.</param>
         /// <param name="potencia">Potencia del electrodoméstico Cocina.</param>
@@ -133,6 +137,7 @@ namespace Entidades
             return false;
         }
 
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Manual: Botón giratorio para encender los quemadores.\n";

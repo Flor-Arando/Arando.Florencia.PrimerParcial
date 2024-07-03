@@ -26,7 +26,7 @@ namespace Entidades
         }
         public Tostadora() { }
 
-        // Otra sobrecarga que reciba un parámetro menos (sin cantNiveles).
+        // Constructor que recibe un parámetro menos (sin cantNiveles).
         public Tostadora(int id, string tipo, string nombre, double precio, int potencia, double capacidad, bool tieneRanuras) : base(id, tipo, nombre, precio, potencia, capacidad)
         {
             this.tieneRanuras = tieneRanuras;           
@@ -83,6 +83,7 @@ namespace Entidades
             return false;
         }
 
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Manual: Palanca que se baja para iniciar el tostado.\n";

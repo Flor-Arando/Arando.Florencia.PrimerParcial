@@ -83,6 +83,7 @@ namespace Entidades
             return false;        
         }
 
+        // IMPLEMENTACIÓN DE INTERFACES
         public override string ModoEncendido()
         {
             return "Encendido Electrónico: Botón para encender la licuadora.\n";
